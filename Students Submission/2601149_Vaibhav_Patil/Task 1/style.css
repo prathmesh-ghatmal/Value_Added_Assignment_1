@@ -1,0 +1,696 @@
+/* ==========================================================
+   DSA Tracker - Main Stylesheet
+   Contains all website design and styling
+   ========================================================== */
+
+
+/* ================= CSS VARIABLES ================= */
+
+/* Stores reusable colours, sizes and other values */
+:root {
+
+    /* Main purple colour used throughout the website */
+    --primary-purple: #5E3AEE;
+
+    /* Purple colour used when hovering over buttons */
+    --primary-hover: #4D29DF;
+
+    /* Main text colour */
+    --text-dark: #0F172A;
+
+    /* Secondary text colour */
+    --text-muted: #64748B;
+
+    /* Light text colour */
+    --text-subtle: #94A3B8;
+
+    /* Main website background colour */
+    --bg-page: #FAFAFD;
+
+    /* Background colour of feature cards */
+    --card-bg: #FFFFFF;
+
+    /* Light border colour */
+    --border-light: #F0EFF8;
+
+    /* Border colour used when hovering over cards */
+    --border-focus: #DDD7FC;
+
+    /* Small border radius */
+    --radius-sm: 8px;
+
+    /* Medium border radius */
+    --radius-md: 12px;
+
+    /* Large border radius */
+    --radius-lg: 20px;
+
+    /* Default font family */
+    --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+
+    /* Light shadow used for cards */
+    --shadow-subtle: 0 4px 20px rgba(0, 0, 0, 0.02);
+
+    /* Purple shadow used for primary buttons */
+    --shadow-purple: 0 6px 18px rgba(94, 58, 238, 0.25);
+
+    /* Smooth transition effect */
+    --transition-fast: all 0.2s ease-in-out;
+}
+
+
+/* ================= RESET AND BASE STYLES ================= */
+
+/* Removes default browser spacing and applies box sizing */
+*,
+*::before,
+*::after {
+
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+
+/* Default styling applied to the entire webpage */
+body {
+
+    /* Sets the default font */
+    font-family: var(--font-family);
+
+    /* Sets the page background */
+    background-color: var(--bg-page);
+
+    /* Sets the default text colour */
+    color: var(--text-dark);
+
+    /* Controls spacing between lines */
+    line-height: 1.5;
+
+    /* Makes fonts look smoother */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+
+}
+
+
+/* ================= CONTAINER ================= */
+
+/* Keeps content centered with equal spacing on both sides */
+.container {
+
+    width: 100%;
+
+    /* Maximum width of the content */
+    max-width: 1320px;
+
+    /* Centers the container horizontally */
+    margin-left: auto;
+    margin-right: auto;
+
+    /* Adds space inside the left and right sides */
+    padding-left: 32px;
+    padding-right: 32px;
+
+}
+
+
+/* ================= NAVIGATION BAR ================= */
+
+/* Main navigation bar wrapper */
+.navbar-wrapper {
+
+    /* White background for navigation */
+    background-color: #FFFFFF;
+
+    /* Adds a light bottom border */
+    border-bottom: 1px solid var(--border-light);
+
+    /* Keeps navigation visible while scrolling */
+    position: sticky;
+    top: 0;
+
+    /* Keeps navigation above other elements */
+    z-index: 100;
+
+}
+
+
+/* Arranges logo, links and button in one row */
+.navbar {
+
+    display: flex;
+
+    /* Aligns all items vertically */
+    align-items: center;
+
+    /* Creates equal space between navigation items */
+    justify-content: space-between;
+
+    /* Sets navigation bar height */
+    height: 80px;
+
+}
+
+
+/* ================= LOGO STYLING ================= */
+
+/* Arranges logo image and website name */
+.brand-logo {
+
+    display: flex;
+    align-items: center;
+
+    /* Adds space between logo and text */
+    gap: 12px;
+
+    /* Removes default link underline */
+    text-decoration: none;
+
+    color: var(--text-dark);
+
+}
+
+
+/* Controls the logo image size */
+.logo-icon {
+
+    height: 38px;
+    width: auto;
+
+    /* Removes extra image spacing */
+    display: block;
+
+}
+
+
+/* Styles the website name beside the logo */
+.logo-text {
+
+    font-size: 22px;
+
+    /* Makes the logo text bold */
+    font-weight: 800;
+
+    letter-spacing: -0.02em;
+
+    color: var(--text-dark);
+
+}
+
+
+/* ================= NAVIGATION LINKS ================= */
+
+/* Arranges navigation links horizontally */
+.nav-links {
+
+    display: flex;
+    align-items: center;
+
+    /* Removes bullet points from the list */
+    list-style: none;
+
+    /* Adds space between navigation links */
+    gap: 36px;
+
+}
+
+
+/* Common styling for navigation links */
+.nav-link {
+
+    /* Removes underline from links */
+    text-decoration: none;
+
+    font-size: 15px;
+    font-weight: 500;
+
+    color: #475569;
+
+    /* Allows positioning of the active indicator */
+    position: relative;
+
+    padding: 8px 2px;
+
+    /* Adds a smooth hover effect */
+    transition: var(--transition-fast);
+
+}
+
+
+/* Changes link colour when the mouse moves over it */
+.nav-link:hover {
+
+    color: var(--primary-purple);
+
+}
+
+
+/* Highlights the currently active navigation link */
+.nav-link.active {
+
+    color: var(--primary-purple);
+    font-weight: 700;
+
+}
+
+
+/* Adds a small purple line below the active link */
+.nav-link.active::after {
+
+    /* Creates the indicator line */
+    content: '';
+
+    position: absolute;
+
+    /* Positions the line below the link */
+    bottom: -4px;
+    left: 0;
+
+    width: 100%;
+    height: 3px;
+
+    background-color: var(--primary-purple);
+
+    /* Rounds the indicator line */
+    border-radius: 4px;
+
+}
+
+
+/* ================= BUTTON STYLES ================= */
+
+/* Common styling shared by all buttons */
+.btn {
+
+    /* Uses flexbox to center button content */
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    /* Removes default link underline */
+    text-decoration: none;
+
+    font-weight: 600;
+
+    /* Rounds button corners */
+    border-radius: var(--radius-md);
+
+    /* Shows pointer cursor on hover */
+    cursor: pointer;
+
+    /* Adds smooth hover animation */
+    transition: var(--transition-fast);
+
+    /* Removes default border */
+    border: none;
+
+}
+
+
+/* Primary purple button */
+.btn-primary {
+
+    background-color: var(--primary-purple);
+    color: #FFFFFF;
+
+    /* Adds space inside the button */
+    padding: 13px 28px;
+
+    font-size: 15px;
+
+    /* Adds a purple shadow */
+    box-shadow: var(--shadow-purple);
+
+}
+
+
+/* Changes button appearance on hover */
+.btn-primary:hover {
+
+    background-color: var(--primary-hover);
+
+    /* Moves button slightly upward */
+    transform: translateY(-1px);
+
+}
+
+
+/* Smaller button used in the navigation bar */
+.btn-sm {
+
+    padding: 10px 22px;
+    font-size: 14px;
+
+    border-radius: 10px;
+
+}
+
+
+/* Secondary button with a transparent background */
+.btn-outline {
+
+    background-color: #FFFFFF;
+    color: var(--primary-purple);
+
+    /* Adds a purple border */
+    border: 1.5px solid var(--primary-purple);
+
+    padding: 11.5px 28px;
+
+    font-size: 15px;
+
+}
+
+
+/* Hover effect for the outline button */
+.btn-outline:hover {
+
+    background-color: #F7F5FE;
+
+    /* Moves button slightly upward */
+    transform: translateY(-1px);
+
+}
+
+
+/* ================= HERO SECTION ================= */
+
+/* Main section containing text and illustration */
+.hero-section {
+
+    /* Places text and image side by side */
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    /* Adds space above and below the hero section */
+    padding-top: 50px;
+    padding-bottom: 50px;
+
+    /* Adds space between text and image */
+    gap: 40px;
+
+}
+
+
+/* Controls the left side text area */
+.hero-text-content {
+
+    /* Allows the text area to grow */
+    flex: 1;
+
+    /* Limits the maximum text width */
+    max-width: 580px;
+
+}
+
+
+/* Main heading of the hero section */
+.hero-title {
+
+    font-size: 52px;
+
+    /* Controls spacing between heading lines */
+    line-height: 1.15;
+
+    font-weight: 800;
+
+    /* Adjusts spacing between letters */
+    letter-spacing: -0.03em;
+
+    color: var(--text-dark);
+
+}
+
+
+/* Highlights selected heading text in purple */
+.text-purple {
+
+    color: var(--primary-purple);
+
+}
+
+
+/* Short description below the main heading */
+.hero-description {
+
+    font-size: 17px;
+    line-height: 1.6;
+
+    color: var(--text-muted);
+
+    /* Adds space above and below the description */
+    margin-top: 20px;
+    margin-bottom: 34px;
+
+}
+
+
+/* Arranges hero buttons in one row */
+.hero-actions {
+
+    display: flex;
+    align-items: center;
+
+    /* Adds space between the two buttons */
+    gap: 16px;
+
+}
+
+
+/* ================= HERO IMAGE ================= */
+
+/* Controls the right side illustration area */
+.hero-media {
+
+    /* Allows the image area to grow */
+    flex: 1;
+
+    display: flex;
+
+    /* Aligns the image to the right */
+    justify-content: flex-end;
+
+    align-items: center;
+
+}
+
+
+/* Controls the size of the hero illustration */
+.hero-illustration {
+
+    /* Prevents image overflow */
+    max-width: 100%;
+
+    width: 610px;
+
+    /* Maintains the original image proportions */
+    height: auto;
+
+    display: block;
+
+}
+
+
+/* ================= FEATURE CARDS ================= */
+
+/* Main section containing all feature cards */
+.features-section {
+
+    /* Adds spacing above and below the cards */
+    padding-top: 10px;
+    padding-bottom: 60px;
+
+}
+
+
+/* Creates a three-column layout for feature cards */
+.features-grid {
+
+    display: grid;
+
+    /* Divides available space into three equal columns */
+    grid-template-columns: repeat(3, 1fr);
+
+    /* Adds space between cards */
+    gap: 24px;
+
+}
+
+
+/* Common design for all feature cards */
+.feature-card {
+
+    background-color: var(--card-bg);
+
+    /* Adds a light border around the card */
+    border: 1.5px solid var(--border-light);
+
+    /* Rounds the card corners */
+    border-radius: var(--radius-lg);
+
+    /* Adds space inside the card */
+    padding: 36px 28px;
+
+    /* Centers card content */
+    text-align: center;
+
+    /* Adds a light shadow */
+    box-shadow: var(--shadow-subtle);
+
+    /* Makes hover effects smooth */
+    transition: var(--transition-fast);
+
+}
+
+
+/* Hover effect applied to feature cards */
+.feature-card:hover {
+
+    /* Moves the card slightly upward */
+    transform: translateY(-3px);
+
+    /* Changes border colour */
+    border-color: var(--border-focus);
+
+    /* Adds a stronger purple shadow */
+    box-shadow: 0 8px 24px rgba(94, 58, 238, 0.08);
+
+}
+
+
+/* Controls the area containing each card icon */
+.card-icon-container {
+
+    height: 52px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    /* Adds space below the icon */
+    margin-bottom: 18px;
+
+}
+
+
+/* Controls the size and appearance of card icons */
+.card-icon {
+
+    height: 48px;
+    width: auto;
+
+    display: block;
+
+    /* Keeps the image inside its container */
+    object-fit: contain;
+
+}
+
+
+/* Feature card heading */
+.card-title {
+
+    font-size: 20px;
+    font-weight: 700;
+
+    color: var(--text-dark);
+
+    /* Adds space below the heading */
+    margin-bottom: 8px;
+
+    letter-spacing: -0.01em;
+
+}
+
+
+/* Description displayed below each card heading */
+.card-description {
+
+    font-size: 15px;
+
+    color: var(--text-muted);
+
+    /* Controls spacing between description lines */
+    line-height: 1.4;
+
+}
+
+
+/* ================= RESPONSIVE DESIGN ================= */
+
+/* Applies these styles on screens up to 1024px */
+@media (max-width: 1024px) {
+
+    /* Reduces heading size on smaller screens */
+    .hero-title {
+
+        font-size: 42px;
+
+    }
+
+    /* Reduces illustration width */
+    .hero-illustration {
+
+        width: 480px;
+
+    }
+
+}
+
+
+/* Applies these styles on screens up to 768px */
+@media (max-width: 768px) {
+
+    /* Reduces navigation bar height */
+    .navbar {
+
+        height: 70px;
+
+    }
+
+    /* Hides navigation links on mobile screens */
+    .nav-links {
+
+        display: none;
+
+    }
+
+    /* Changes hero section into a vertical layout */
+    .hero-section {
+
+        /* Places image above text */
+        flex-direction: column-reverse;
+
+        /* Centers hero content */
+        text-align: center;
+
+        padding-top: 30px;
+
+    }
+
+    /* Allows text to use the full available width */
+    .hero-text-content {
+
+        max-width: 100%;
+
+    }
+
+    /* Centers hero buttons */
+    .hero-actions {
+
+        justify-content: center;
+
+    }
+
+    /* Displays feature cards in a single column */
+    .features-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
