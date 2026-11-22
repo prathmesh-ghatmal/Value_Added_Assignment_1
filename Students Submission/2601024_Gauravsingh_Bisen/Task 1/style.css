@@ -1,0 +1,187 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: #151525;
+}
+
+/* menu */
+
+.menu {
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 88px;
+    border-bottom: 1px solid #eeeeF5;
+}
+
+.dsa_tracker_logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.dsa_tracker_logo img {
+    width: 62px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.dsa_tracker_logo h2 {
+    font-size: 32px;
+    color: #171b40;
+}
+
+.menu_list {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    height: 100%;
+}
+
+.menu_list a {
+    text-decoration: none;
+    color: #42445d;
+    font-size: 21px;
+    padding: 35px 5px;
+}
+
+.menu_list .highlight {
+    color: #5725d5;
+    border-bottom: 4px solid #5725d5;
+}
+
+.get_started_btn {
+    background-color: #592bd0;
+    color: white;
+    border: none;
+    padding: 17px 25px;
+    font-size: 20px;
+    border-radius: 16px;
+    cursor: pointer;
+}
+
+
+/* container Section */
+
+.container {
+    height: 610px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 88px;
+}
+
+.left-text {
+    width: 50%;
+}
+
+.left-text h1 {
+    font-size: 60px;
+    line-height: 1.17;
+    color: #11121c;
+    margin-bottom: 22px;
+}
+
+.left-text h1 span {
+    color: #592bd0;
+}
+
+.left-text p {
+    font-size: 25px;
+    line-height: 1.5;
+    color: #626985;
+}
+
+.buttons {
+    display: flex;
+    gap: 30px;
+    margin-top: 38px;
+}
+
+.start-button {
+    background-color: #592bd0;
+    color: white;
+    border: 2px solid #592bd0;
+    border-radius: 15px;
+    padding: 18px 35px;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+.view-button {
+    background-color: white;
+    color: #592bd0;
+    border: 2px solid #7545f2;
+    border-radius: 15px;
+    padding: 18px 35px;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+
+/* Student Image */
+
+.student-img {
+    width: 50%;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.student-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+/*tracking*/
+
+.tracking {
+    height: 316px;
+    background-color: #f8f6ff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 60px;
+    gap: 25px;
+}
+
+.cards {
+    width: 33.33%;
+    height: 218px;
+    background-color: white;
+    border: 1px solid #e5e3f1;
+    border-radius: 20px;
+    box-shadow: 0 5px 10px rgba(40, 30, 80, 0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.cards img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.cards h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+    color: #15151d;
+}
+
+.cards p {
+    font-size: 22px;
+    color: #44444d;
+}
