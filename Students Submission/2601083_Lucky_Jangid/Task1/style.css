@@ -1,0 +1,170 @@
+*{  
+    /*universal changes*/
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0;
+}
+.header{
+     /*flex is flexible hence we can do three sections and give spaces between them*/
+    background-color:white;
+    display: flex;
+    justify-content: space-between; /*gives spaces between divs*/
+    padding:3px;
+}
+
+.main{
+    display: flex;
+    justify-content:space-evenly;
+    align-items: center;
+    flex-direction: row;
+    padding: 20px 20px;
+    
+}
+.footer{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    gap:20px;
+    background-color: #f6f5fc;
+
+}
+
+.section1{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    padding:10px 10px;
+    gap: 9px;
+
+}
+#trophy{
+    height: 50px;
+    width: 50px;
+    
+}
+#headsec1{
+    vertical-align:middle;
+    font-size: 20px;
+    font-weight: bolder;
+    color: #161747;
+}
+
+.section2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 32px;
+}
+
+.section2nav{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    font-size:22px;
+   
+
+}
+.section3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+#getStarted{
+    height: 40px;
+    width :110px;
+    color: white;
+    background-color: #6135C9;
+    border:none;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 8px;
+    text-align: center;
+    margin-right: 30px;
+}
+
+.active{
+    color:#6033CA;
+    font-weight:bold;
+    border-bottom: 3px solid #6033CA;
+}
+
+#mainsection1para1{
+    color:#0D0F1C;
+    font-size: 50px;
+
+}
+
+#mainbutton1{
+    height: 40px;
+    width :200px;
+    color: white;
+    background-color: #6135C9;
+    border:none;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 8px;
+    text-align: center;
+
+}
+#mainbutton2{
+    height: 40px;
+    width :200px;
+    color: #6135C9;
+    background-color:white;
+    border:1px solid #6135C9;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 8px;
+    text-align: center;
+}
+#mainsection1para2{
+    color: gray;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.footersection{  
+    border-radius: 15px;
+    background-color:white;
+    text-align: center;
+    margin-left:10px;
+    margin-right:10px;
+    margin-top: 20px;
+    margin-bottom:20px;
+    flex:1;
+    padding: 32px 24px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    width:300px;
+
+}
+#boyimg{
+    height: 400px;
+    width: 600px;
+}
+
+.footimg{
+    padding-top:30px;
+    width:40px;
+    height:40px;
+}
+
+.footerparatype1{
+    font-weight: bolder;
+    font-size: 22px;
+}
+.footerparatype2{
+    color: gray;
+}
+.mainbutton{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    gap: 20px;
+}
+
+
+
+
+
