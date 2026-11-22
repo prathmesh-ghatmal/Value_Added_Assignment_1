@@ -1,0 +1,342 @@
+/* Remove default spacing */
+* {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+}
+
+body {
+        font-family: Arial, sans-serif;
+        background-color: #f8f8fc;
+}
+
+/* Main */
+.main {
+        display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+        width: 270px;
+        min-height: 100vh;
+        background-color: #24204e;
+        color: white;
+        padding: 25px 15px;
+}
+
+/* Logo */
+.logo {
+        margin-bottom: 55px;
+        padding: 10px;
+}
+
+.logo h2 {
+        font-size: 25px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+}
+
+.logo img {
+        width: 40px;
+        height: 40px;
+        object-fit: contain;
+}
+
+/* Sidebar Menu */
+.sidebar ul {
+        list-style: none;
+}
+
+.sidebar li {
+        display: flex;
+        align-items: center;
+        padding: 18px;
+        margin-bottom: 10px;
+        font-size: 18px;
+        border-radius: 10px;
+        cursor: pointer;
+}
+
+.sidebar li img {
+        width: 25px;
+        height: 25px;
+        object-fit: contain;
+        margin-right: 15px;
+}
+
+.sidebar li:hover,
+.sidebar .active {
+        background-color: #6844d0;
+}
+
+/* Logout */
+.logout {
+        display: flex;
+        align-items: center;
+        margin-top: 45px;
+        padding: 20px;
+        border-top: 1px solid #777;
+        font-size: 18px;
+}
+
+.logout img {
+        width: 25px;
+        height: 25px;
+        object-fit: contain;
+        margin-right: 15px;
+}
+
+/* Main Content */
+.content {
+        width: calc(100% - 270px);
+}
+
+/* Navbar */
+.navbar {
+        height: 95px;
+        background-color: white;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 20px 35px;
+        border-bottom: 1px solid #eee;
+}
+
+.navbar h1 {
+        font-size: 32px;
+        color: #17172b;
+}
+
+/* Profile */
+.profile {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+}
+
+.profile img {
+        width: 35px;
+        height: 35px;
+        object-fit: contain;
+}
+
+.profile h3 {
+        font-size: 18px;
+}
+
+.profile span {
+        font-size: 22px;
+}
+
+/* Welcome Section */
+.welcome {
+        margin: 30px;
+        padding: 40px;
+        background-color: #eee9ff;
+        border-radius: 15px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 250px;
+}
+
+.welcome h1 {
+        font-size: 35px;
+        color: #17172b;
+        margin-bottom: 15px;
+}
+
+.welcome p {
+        font-size: 19px;
+        color: #555;
+        line-height: 1.6;
+}
+
+.welcome-img img {
+        width: 350px;
+        height: 180px;
+        object-fit: contain;
+}
+
+/* Dashboard Cards */
+.cards {
+        display: flex;
+        gap: 25px;
+        margin: 30px;
+}
+
+.card {
+        flex: 1;
+        padding: 25px;
+        border-radius: 15px;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+}
+
+.card img {
+        width: 45px;
+        height: 45px;
+        object-fit: contain;
+}
+
+.card h2 {
+        font-size: 30px;
+        color: #17172b;
+}
+
+.card p {
+        font-size: 18px;
+        color: #45465a;
+        margin-top: 5px;
+}
+
+/* Card Background Colors */
+.card1 {
+        background-color: #e9e2ff;
+}
+
+.card2 {
+        background-color: #dff6e9;
+}
+
+.card3 {
+        background-color: #fff3d9;
+}
+
+.card4 {
+        background-color: #ffe5eb;
+}
+
+/* Bottom Section */
+.bottom {
+        display: flex;
+        gap: 25px;
+        margin: 30px;
+}
+
+/* Courses */
+.courses {
+        flex: 1;
+        background-color: white;
+        padding: 25px;
+        border: 1px solid #e5e2ee;
+        border-radius: 15px;
+}
+
+.courses h2,
+.assignments h2 {
+        font-size: 25px;
+        margin-bottom: 25px;
+        color: #17172b;
+}
+
+.course {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        padding: 15px 0;
+        border-bottom: 1px solid #eee;
+}
+
+.course-icon img {
+        width: 45px;
+        height: 45px;
+        object-fit: contain;
+}
+
+.course-info {
+        flex: 1;
+}
+
+.course-info h3 {
+        font-size: 18px;
+        margin-bottom: 8px;
+}
+
+.course-info p {
+        color: #666;
+        font-size: 15px;
+}
+
+/* Progress Bar */
+.progress {
+        width: 130px;
+        text-align: right;
+}
+
+.progress p {
+        margin-bottom: 8px;
+        font-weight: bold;
+}
+
+.bar {
+        width: 100%;
+        height: 10px;
+        background-color: #e5e3ee;
+        border-radius: 10px;
+}
+
+.fill {
+        height: 10px;
+        background-color: #6844d0;
+        border-radius: 10px;
+}
+
+.fill1 {
+        width: 80%;
+}
+
+.fill2 {
+        width: 70%;
+}
+
+.fill3 {
+        width: 85%;
+}
+
+/* Assignments */
+.assignments {
+        flex: 1;
+        background-color: white;
+        padding: 25px;
+        border: 1px solid #e5e2ee;
+        border-radius: 15px;
+}
+
+.task {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 20px 0;
+        border-bottom: 1px solid #eee;
+}
+
+.task img {
+        width: 30px;
+        height: 30px;
+        object-fit: contain;
+}
+
+.task div {
+        flex: 1;
+}
+
+.task h3 {
+        font-size: 17px;
+        margin-bottom: 8px;
+}
+
+.task p {
+        color: #666;
+}
+
+/* Pending Status */
+.pending {
+        background-color: #ffe1e7;
+        color: #d52d50;
+        padding: 10px;
+        border-radius: 10px;
+        font-size: 14px;
+}
