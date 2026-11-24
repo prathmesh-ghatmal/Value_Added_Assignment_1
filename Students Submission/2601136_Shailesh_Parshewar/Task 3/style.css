@@ -1,4 +1,4 @@
- /* I've reused the styles from task 1 since they were pretty much identical except the app logo which had to be skewed to match task 3*/
+/* I've reused the styles from task 1 since they were pretty much identical except the app logo which had to be skewed to match task 3*/
 * {
   margin: 0;
   padding: 0;
@@ -76,26 +76,26 @@ header nav div {
 /* hero section css ahead */
 
 .hero {
-    background-image: url("../../../Task 3/Assets/07.png");
-    background-size: cover;
-    height: 32rem;
+  background-image: url("../../../Task 3/Assets/07.png");
+  background-size: cover;
+  height: 32rem;
 }
 .hero > div {
-    padding-left: 4rem;
+  padding-left: 4rem;
 }
 
 .hero-text h1 {
-    padding-top: 4rem;
-    color: white;
-    font-size: 4rem;
+  padding-top: 4rem;
+  color: white;
+  font-size: 4rem;
 }
 .hero-text p {
-    font-size: 1.4rem;
-    color: rgb(214, 199, 199);
+  font-size: 1.4rem;
+  color: rgb(214, 199, 199);
 }
 
 .btn-group {
-    margin-top: 2rem;
+  margin-top: 2rem;
   display: flex;
   align-items: center;
   gap: 2rem;
@@ -105,17 +105,31 @@ header nav div {
   border-radius: 0.8rem;
   padding: 12px 32px;
   font-size: 1.2rem;
-  height: 3rem;
 }
 
-.btn-group button:first-of-type {
+.btn-group button:first-of-type,
+.btn-active {
+  height: 3rem;
   background: var(--primary-color);
   color: white;
   display: flex;
   align-items: center;
   gap: 1rem;
+  border: none;
+  padding: 0.8rem 2rem;
+  border-radius: 1rem;
 }
+.btn-active {
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
+}
+.btn-active img {
+    object-fit: contain;
+    height: 1.5rem;
+}
+
 .btn-group button:last-of-type {
+  height: 3rem;
   border: 0.1rem solid white;
   color: white;
   background: transparent;
@@ -123,4 +137,118 @@ header nav div {
 .btn-group button img {
   object-fit: contain;
   height: 100%;
+}
+
+.interest-form {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  height: 8rem;
+  width: 75%;
+  margin: 0rem 12rem;
+  padding: 2rem;
+  border-radius: 2rem;
+  background: white;
+  transform: translateY(-50%);
+  box-shadow: 0rem 0rem 1rem rgba(125, 125, 125, 0.615);
+}
+
+.form-item {
+  display: flex;
+  height: 100%;
+  gap: 1rem;
+}
+.form-item img {
+  height: inherit;
+  padding: 0.5rem;
+  object-fit: contain;
+}
+.form-item div {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  font-size: 1rem;
+}
+
+.form-item p {
+  color: gray;
+}
+
+.interest-form hr {
+  height: 100%;
+  width: 0.1rem;
+  background: gray;
+}
+
+.cards-heading {
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ gap: 1rem;
+}
+.cards-heading span {
+    height: 0.2rem;
+    width: 4rem;
+    background: var(--primary-color);
+}
+
+.cards {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    padding: 2rem ;
+}
+
+.card {
+    height: 18rem;
+    width: 24rem;
+    border-radius: 1.5rem;
+    overflow: hidden;
+
+    position: relative;
+}
+.card > img {
+    z-index: -1;
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.card-text {
+    bottom: 0;
+    left: 0;
+    padding: 0.5rem 2rem;
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    color: white;
+}
+.card-text > h4 {
+    font-size: 1.5rem;
+}
+.location {
+    height: 2rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.2rem;
+    font-size: 0.9rem;
+}
+.location img {
+    height: 2rem;
+    object-fit: contain;
+}
+
+.price-tag {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    margin: 1rem 2rem; 
+    background: white;
+    display: inline;
+    padding: .5rem;
+    border-radius: 1.5rem;
 }
