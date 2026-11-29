@@ -1,0 +1,385 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #fafaff;
+    color: #11152e;
+}
+
+.dashboard {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+
+.sidebar {
+    width: 287px;
+    min-width: 287px;
+    background: linear-gradient(150deg, #202044, #24234e);
+    color: white;
+    padding: 30px 13px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 0 22px;
+    margin-bottom: 55px;
+}
+
+.logo img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.logo h2 {
+    font-size: 27px;
+    line-height: 1.15;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.menu a,
+.logout a {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 19px 23px;
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 600;
+    border-radius: 13px;
+    transition: 0.3s;
+}
+
+.menu a img,
+.logout a img {
+    width: 29px;
+    height: 29px;
+    object-fit: contain;
+}
+
+.menu a:hover,
+.menu a.active {
+    background: linear-gradient(90deg, #7046d7, #6545c5);
+}
+
+.logout {
+    border-top: 2px solid #514f80;
+    margin: 25px 17px;
+    padding-top: 20px;
+}
+
+/* Top Header */
+
+.main {
+    flex: 1;
+    min-width: 0;
+}
+
+.topbar {
+    height: 95px;
+    background: #ffffff;
+    border-bottom: 1px solid #e5e5f2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 32px;
+}
+
+.topbar h1 {
+    font-size: 37px;
+}
+
+.user-section {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+}
+
+.notification {
+    width: 45px;
+    height: 45px;
+    position: relative;
+    margin-right: 30px;
+}
+
+.notification img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.notification-dot {
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background: #f04461;
+    border-radius: 50%;
+    top: 0;
+    right: 0;
+}
+
+.user-image {
+    width: 53px;
+    height: 53px;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+.user-section h3 {
+    font-size: 20px;
+}
+
+.arrow {
+    width: 10px;
+    height: 10px;
+    border-right: 2px solid #555;
+    border-bottom: 2px solid #555;
+    transform: rotate(45deg);
+    margin-left: 5px;
+    margin-top: -5px;
+}
+
+/* Main Content */
+
+.content {
+    padding: 32px;
+}
+
+/* Welcome Banner */
+
+.welcome {
+    min-height: 258px;
+    border-radius: 17px;
+    background: linear-gradient(110deg, #ece8ff, #f1efff);
+    padding: 35px 42px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    overflow: hidden;
+}
+
+.welcome-text {
+    flex: 1;
+}
+
+.welcome-text h1 {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.welcome-text p {
+    color: #555b7b;
+    font-size: 24px;
+    line-height: 1.6;
+}
+
+.welcome-image {
+    width: 42%;
+    height: 225px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.welcome-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Statistics */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 28px;
+    margin: 32px 0;
+}
+
+.stat-card {
+    min-height: 124px;
+    border-radius: 17px;
+    display: flex;
+    align-items: center;
+    gap: 23px;
+    padding: 25px;
+    border: 1px solid transparent;
+}
+
+.stat-card img {
+    width: 52px;
+    height: 52px;
+    object-fit: contain;
+}
+
+.purple-card {
+    background: #ece8ff;
+    border-color: #ddd4ff;
+}
+
+.green-card {
+    background: #e1f8eb;
+    border-color: #cff0dc;
+}
+
+.yellow-card {
+    background: #fff6df;
+    border-color: #ffebbb;
+}
+
+.pink-card {
+    background: #ffeaee;
+    border-color: #ffd7df;
+}
+
+.stat-card h2 {
+    font-size: 35px;
+    color: #11152d;
+    margin-bottom: 5px;
+}
+
+.stat-card p {
+    font-size: 20px;
+    color: #38405f;
+}
+
+/* Bottom Section */
+
+.bottom {
+    display: flex;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.panel {
+    width: 50%;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    padding: 25px;
+}
+
+/* Panel Heading */
+
+.panel-title {
+    font-size: 24px;
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+/* Courses */
+
+.course {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 18px 5px;
+    border-bottom: 1px solid #eee;
+}
+
+.course img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.course-info {
+    flex: 1;
+}
+
+.course-info h3 {
+    font-size: 18px;
+    margin-bottom: 7px;
+}
+
+.course-info p {
+    color: #555;
+    font-size: 15px;
+}
+
+.progress-info {
+    width: 120px;
+    text-align: right;
+}
+
+.progress-info strong {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.progress-bar {
+    height: 10px;
+    background: #ddd;
+    border-radius: 10px;
+}
+
+.progress {
+    height: 10px;
+    background: #7046d7;
+    border-radius: 10px;
+}
+
+.progress-80 {
+    width: 80%;
+}
+
+.progress-70 {
+    width: 70%;
+}
+
+.progress-85 {
+    width: 85%;
+}
+
+/* Assignments */
+
+.assignment {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 22px 5px;
+    border-bottom: 1px solid #eee;
+}
+
+.assignment img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+
+.assignment-info {
+    flex: 1;
+}
+
+.assignment-info h3 {
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.assignment-info p {
+    color: #555;
+    font-size: 15px;
+}
+
+.pending {
+    background: #ffe4e9;
+    color: red;
+    padding: 8px 12px;
+    border-radius: 10px;
+    font-size: 14px;
+}
