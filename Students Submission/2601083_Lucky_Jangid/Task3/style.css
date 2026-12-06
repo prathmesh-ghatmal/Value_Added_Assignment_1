@@ -1,7 +1,8 @@
 *{
     margin:0;
     padding:0;
-    box-sizing: 0;
+    box-sizing:border-box;
+    /*let the extra paddin becomes part of the element rathen than sitting over it */
     font-family: Arial, Helvetica, sans-serif;
 }
 .header{
@@ -9,7 +10,7 @@
     flex-direction:row;
     justify-content: space-between;
     align-items: center;
-    margin-top:10px ;
+    margin-top:10px;
 
 }
 .headerpart1{
@@ -65,7 +66,9 @@
 .middle{
     background-image: url("07.png");
     background-size:cover;
+    /*cover the whole img */
     background-position: center;
+    /*bring the img into focus*/
     padding: 70px 50px;
     margin-top: 5px;
 }

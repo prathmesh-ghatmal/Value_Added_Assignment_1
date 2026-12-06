@@ -7,11 +7,19 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    
+    <!--The body is divided into three section header, mid , bar(floating) and footer-->
+
+
+
+
     <div class="header">
+        <!--Used flexbox and justify content space between to give respective location-->
             <div class="headerpart1">
                 <img id="flight" src="04.png" alt="">
                 <span id="LOGO">Skilli Travel</span>
             </div>
+
             <div class="headerpart2">
                 <p class="headerpart2child" id="homeactive">Home</p>
                 <p class="headerpart2child">Destinations</p>
@@ -19,11 +27,19 @@
                 <p class="headerpart2child">About</p>
                 <p class="headerpart2child">Contact</p>
             </div>
+
             <div class="headerpart3">
                 <button id="headerpart3child">Book now</button>
             </div>
     </div>
+
+    <!--header section done-->
+
+
+
+
     <div class="middle">
+        <!--(new concept)used the background image to let the title float over the img-->
         <h1 style="color:white;">Explore the world <br>with Skilli Travel</h1>
 
         <h3 style="color: white;">Discover amazing destinations, curated travel <br>
@@ -33,7 +49,13 @@
 
         <button id="Contactus">Contact us </button>
     </div>
+
+    <!--The floating bar (here used the margin -45px and position :overidde)-->
     <div class="bar">
+        <!--used flexbox (space between)-->
+
+
+        <!--here made img and a div and used flexbox on them-->
         <div class="barchild">
             <img src="03.png" width="25px" alt="">
             <div class="bartitle">
@@ -63,6 +85,8 @@
         </div>
     </div>
     <div>
+
+
         <div class="suggestion">
             <hr class="line">
             <h2 style="font-family: Arial Black;">Popular Destinations </h2>
@@ -70,9 +94,9 @@
         </div>
     </div>
     <div class="footer">
-  
+        <!--treated img as divs rather than created more divs -->
             <div class="footerimg1">
-            
+            <!--used background img properties-->
                     <div>
                         <p style="color: white; font-size:25px;padding-bottom:5px; padding-left: 10px;" >Lonavala</p>
                         <p style="color: white;padding-bottom:10px; padding-left: 10px;">Maharastra</p>
