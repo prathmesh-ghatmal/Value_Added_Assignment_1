@@ -3,13 +3,16 @@
     margin: 0;
     font-family: Arial, Helvetica, sans-serif;
     padding: 0;
+    /*let the padding absorb not ontop padding*/
+    box-sizing: border-box;
 }
 .header{
      /*flex is flexible hence we can do three sections and give spaces between them*/
     background-color:white;
     display: flex;
     justify-content: space-between; /*gives spaces between divs*/
-    padding:3px;
+    margin-top:20px;
+
 }
 
 .main{
@@ -17,7 +20,8 @@
     justify-content:space-evenly;
     align-items: center;
     flex-direction: row;
-    padding: 20px 20px;
+    padding: 25px 10px;
+
     
 }
 .footer{
@@ -25,6 +29,7 @@
     justify-content: space-between;
     align-items: center;
     gap:20px;
+    padding: 20px 30px;
     background-color: #f6f5fc;
 
 }
@@ -33,13 +38,14 @@
     display:flex;
     justify-content: center;
     align-items: center;
-    padding:10px 10px;
+    padding:6px 10px;
     gap: 9px;
+    
 
 }
 #trophy{
-    height: 50px;
-    width: 50px;
+    height: 36px;
+    width: 36px;
     
 }
 #headsec1{
@@ -82,6 +88,7 @@
     border-radius: 8px;
     text-align: center;
     margin-right: 30px;
+    margin-bottom: 10px;
 }
 
 .active{
@@ -122,7 +129,7 @@
 #mainsection1para2{
     color: gray;
     font-size: 15px;
-    margin-bottom: 15px;
+    margin-bottom: 10px;
 }
 
 .footersection{  
@@ -131,21 +138,21 @@
     text-align: center;
     margin-left:10px;
     margin-right:10px;
-    margin-top: 20px;
-    margin-bottom:20px;
+    margin-top: 10px;
+    margin-bottom:10px;
     flex:1;
-    padding: 32px 24px;
+    padding:26px 24px;
     box-shadow: 0 4px 12px rgba(0,0,0,0.06);
     width:300px;
 
 }
 #boyimg{
-    height: 400px;
-    width: 600px;
+    height: 345px;
+    width: auto;
 }
 
 .footimg{
-    padding-top:30px;
+    padding-top:0px;
     width:40px;
     height:40px;
 }
