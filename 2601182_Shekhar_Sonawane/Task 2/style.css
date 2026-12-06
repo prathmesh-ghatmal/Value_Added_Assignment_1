@@ -1,33 +1,25 @@
 
-/* GOOGLE FONT */
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
 
-
-/* UNIVERSAL SELECTOR */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-
-/* BODY */
 body {
     font-family: 'Poppins', sans-serif;
     background-color: #f4f3fa;
     color: #17172e;
 }
 
-
-/* MAIN DASHBOARD */
 .dashboard {
     display: flex;
     min-height: 100vh;
     background-color: #ffffff;
 }
 
-
-/* SIDEBAR */
+/* Sidebar */
 .sidebar {
     width: 212px;
     min-width: 212px;
@@ -38,8 +30,6 @@ body {
     flex-direction: column;
 }
 
-
-/* LOGO */
 .logo {
     display: flex;
     align-items: center;
@@ -60,8 +50,6 @@ body {
     font-weight: 700;
 }
 
-
-/* SIDEBAR MENU */
 .sidebar-menu {
     display: flex;
     flex-direction: column;
@@ -75,7 +63,7 @@ body {
     height: 51px;
     padding: 0 16px;
     border-radius: 10px;
-    color: #ffffff;
+    color: white;
     text-decoration: none;
     font-size: 14px;
     font-weight: 500;
@@ -99,16 +87,13 @@ body {
     border-top: 1px solid #514e7f;
 }
 
-
-/* MAIN CONTENT */
+/* Main Content */
 .main-content {
     flex: 1;
     min-width: 0;
-    background-color: #ffffff;
+    background-color: white;
 }
 
-
-/* TOP HEADER */
 .top-header {
     height: 72px;
     padding: 0 25px;
@@ -124,8 +109,6 @@ body {
     color: #17172e;
 }
 
-
-/* HEADER RIGHT */
 .header-right {
     display: flex;
     align-items: center;
@@ -157,16 +140,13 @@ body {
     color: #565477;
 }
 
-
-/* CONTENT AREA */
+/* Content Area */
 .content-area {
     padding: 24px 25px;
     background-color: #fcfbff;
     min-height: calc(100vh - 72px);
 }
 
-
-/* WELCOME BANNER */
 .welcome-banner {
     min-height: 195px;
     padding: 20px 30px;
@@ -179,8 +159,6 @@ body {
     margin-bottom: 23px;
 }
 
-
-/* WELCOME TEXT */
 .welcome-text {
     flex: 1;
 }
@@ -198,8 +176,6 @@ body {
     color: #5e6280;
 }
 
-
-/* WELCOME IMAGE */
 .welcome-image {
     width: 42%;
     height: 175px;
@@ -214,8 +190,7 @@ body {
     object-fit: contain;
 }
 
-
-/* STATISTICS SECTION */
+/* Statistics */
 .stats-container {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -223,8 +198,6 @@ body {
     margin-bottom: 24px;
 }
 
-
-/* STATISTICS CARD */
 .stat-card {
     min-height: 93px;
     border-radius: 13px;
@@ -243,7 +216,6 @@ body {
 .stat-card h2 {
     font-size: 24px;
     font-weight: 700;
-    margin-bottom: 0;
 }
 
 .stat-card p {
@@ -251,8 +223,6 @@ body {
     color: #454665;
 }
 
-
-/* INDIVIDUAL CARD COLORS */
 .courses-stat {
     background-color: #ece7ff;
 }
@@ -269,21 +239,18 @@ body {
     background-color: #ffe8ed;
 }
 
-
-/* BOTTOM SECTION */
+/* Bottom Section */
 .bottom-container {
     display: grid;
     grid-template-columns: 1fr 1.05fr;
     gap: 22px;
 }
 
-
-/* CONTENT CARDS */
 .content-card {
     border: 1px solid #e6e4f2;
     border-radius: 14px;
     padding: 17px 20px;
-    background-color: #ffffff;
+    background-color: white;
     box-shadow: 0 2px 5px rgba(34, 30, 80, 0.06);
 }
 
@@ -295,8 +262,7 @@ body {
     margin-bottom: 3px;
 }
 
-
-/* COURSE ITEM */
+/* Courses */
 .course-item {
     display: flex;
     align-items: center;
@@ -315,8 +281,6 @@ body {
     object-fit: contain;
 }
 
-
-/* COURSE INFORMATION */
 .course-info {
     flex: 1;
     min-width: 0;
@@ -333,8 +297,6 @@ body {
     color: #626585;
 }
 
-
-/* COURSE PROGRESS */
 .course-progress {
     width: 135px;
     text-align: right;
@@ -373,8 +335,7 @@ body {
     width: 85%;
 }
 
-
-/* ASSIGNMENTS */
+/* Assignments */
 .assignment-item {
     display: flex;
     align-items: center;
@@ -393,8 +354,6 @@ body {
     object-fit: contain;
 }
 
-
-/* ASSIGNMENT INFORMATION */
 .assignment-info {
     flex: 1;
     min-width: 0;
@@ -411,8 +370,6 @@ body {
     color: #626585;
 }
 
-
-/* PENDING STATUS */
 .status {
     padding: 5px 11px;
     background-color: #ffe2e8;
@@ -422,10 +379,8 @@ body {
     border-radius: 8px;
 }
 
-
-/* RESPONSIVE DESIGN */
+/* Responsive Design */
 @media (max-width: 1050px) {
-
     .sidebar {
         width: 185px;
         min-width: 185px;
@@ -444,10 +399,7 @@ body {
     }
 }
 
-
-/* TABLET AND MOBILE */
 @media (max-width: 650px) {
-
     .dashboard {
         flex-direction: column;
     }
@@ -567,10 +519,7 @@ body {
     }
 }
 
-
-/* SMALL MOBILE */
 @media (max-width: 380px) {
-
     .stats-container {
         grid-template-columns: 1fr;
     }

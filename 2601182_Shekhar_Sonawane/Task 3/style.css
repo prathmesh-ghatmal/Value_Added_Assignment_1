@@ -1,9 +1,6 @@
 
-/* GOOGLE FONT */
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
 
-
-/* UNIVERSAL SELECTOR */
 * {
     margin: 0;
     padding: 0;
@@ -20,8 +17,6 @@ body {
     color: #17172e;
 }
 
-
-/* MAIN WEBSITE */
 .website {
     max-width: 1400px;
     margin: 18px auto;
@@ -29,19 +24,16 @@ body {
     overflow: hidden;
 }
 
-
-/* NAVBAR */
+/* Navbar */
 .navbar {
     height: 80px;
     padding: 0 5.5%;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background-color: #ffffff;
+    background-color: white;
 }
 
-
-/* LOGO */
 .logo {
     display: flex;
     align-items: center;
@@ -60,8 +52,6 @@ body {
     color: #17172e;
 }
 
-
-/* NAVIGATION */
 .nav-links {
     display: flex;
     align-items: center;
@@ -86,8 +76,6 @@ body {
     border-bottom: 3px solid #7139e7;
 }
 
-
-/* BOOK NOW BUTTON */
 .book-btn {
     text-decoration: none;
     background: linear-gradient(135deg, #7541eb, #6232d4);
@@ -98,8 +86,7 @@ body {
     font-weight: 600;
 }
 
-
-/* HERO SECTION */
+/* Hero Section */
 .hero {
     height: 402px;
     background-image: url("Assets/07.png");
@@ -111,8 +98,6 @@ body {
     padding: 40px 5.5%;
 }
 
-
-/* HERO OVERLAY */
 .hero::before {
     content: "";
     position: absolute;
@@ -125,8 +110,6 @@ body {
     );
 }
 
-
-/* HERO CONTENT */
 .hero-content {
     position: relative;
     z-index: 1;
@@ -147,8 +130,6 @@ body {
     margin-bottom: 23px;
 }
 
-
-/* HERO BUTTONS */
 .hero-buttons {
     display: flex;
     align-items: center;
@@ -184,8 +165,7 @@ body {
     color: #6335d8;
 }
 
-
-/* SEARCH SECTION */
+/* Search Section */
 .search-section {
     position: relative;
     z-index: 2;
@@ -193,11 +173,9 @@ body {
     padding: 0 8.2%;
 }
 
-
-/* SEARCH BOX */
 .search-box {
     min-height: 96px;
-    background-color: #ffffff;
+    background-color: white;
     border-radius: 22px;
     box-shadow: 0 8px 22px rgba(30, 25, 60, 0.16);
     display: flex;
@@ -207,8 +185,6 @@ body {
     gap: 18px;
 }
 
-
-/* SEARCH ITEMS */
 .search-item {
     display: flex;
     align-items: center;
@@ -239,8 +215,6 @@ body {
     white-space: nowrap;
 }
 
-
-/* SEARCH BUTTON */
 .search-btn {
     min-width: 148px;
     height: 52px;
@@ -267,15 +241,12 @@ body {
     object-fit: contain;
 }
 
-
-/* DESTINATIONS SECTION */
+/* Destinations */
 .destinations {
     padding: 45px 3.5% 30px;
-    background-color: #ffffff;
+    background-color: white;
 }
 
-
-/* SECTION HEADING */
 .section-heading {
     display: flex;
     align-items: center;
@@ -297,16 +268,12 @@ body {
     border-radius: 5px;
 }
 
-
-/* DESTINATION CONTAINER */
 .destination-container {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 23px;
 }
 
-
-/* DESTINATION CARD */
 .destination-card {
     height: 220px;
     border-radius: 20px;
@@ -327,15 +294,13 @@ body {
     display: block;
 }
 
-
-/* DESTINATION OVERLAY */
 .destination-overlay {
     position: absolute;
     inset: 0;
     display: flex;
     align-items: flex-end;
     justify-content: space-between;
-    padding: 15px 15px;
+    padding: 15px;
     background: linear-gradient(
         to top,
         rgba(0, 0, 0, 0.75),
@@ -343,8 +308,6 @@ body {
     );
 }
 
-
-/* DESTINATION TEXT */
 .destination-info h2 {
     color: white;
     font-size: 25px;
@@ -366,8 +329,6 @@ body {
     object-fit: contain;
 }
 
-
-/* PRICE */
 .price {
     background-color: white;
     color: #17172e;
@@ -379,10 +340,8 @@ body {
     white-space: nowrap;
 }
 
-
-/* RESPONSIVE DESIGN */
+/* Responsive Design */
 @media (max-width: 1050px) {
-
     .navbar {
         padding: 0 3%;
     }
@@ -431,10 +390,7 @@ body {
     }
 }
 
-
-/* TABLET */
 @media (max-width: 768px) {
-
     .website {
         margin: 0;
     }
@@ -512,10 +468,7 @@ body {
     }
 }
 
-
-/* MOBILE */
 @media (max-width: 480px) {
-
     .logo img {
         width: 35px;
         height: 35px;
