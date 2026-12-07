@@ -1,0 +1,534 @@
+
+/* styling is applied on every element of html page */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:Arial, sans-serif;
+
+    color: #1a1a35;
+
+    background:#fafaff;
+}
+
+
+/* NAVBAR */
+
+.navbar {
+    height: 54px;
+
+    background: white;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 0 34px;
+}
+
+
+/* Logo section */
+.brand {
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    font-size: 20px;
+
+    font-weight: 700;
+}
+
+/* Logo image */
+.brand img {
+    width: 25px;
+
+    height: 25px;
+
+    object-fit: contain;
+}
+
+
+/* Navigation links */
+.menu {
+    display: flex;
+
+    gap: 26px;
+}
+
+.menu a {
+    position: relative;
+
+    text-decoration: none;
+
+    color: #1a1a35;
+
+    font-size: 15px;
+
+    padding: 14px 0;
+}
+
+
+/* Active link with purple underline */
+.menu a.selected {
+    color:#6d3fdc;
+
+    font-weight: 600;
+    border-bottom: 2px solid #7c54cd;
+}
+
+.menu a.selected::after {
+
+    position: absolute;
+
+    left: 0;
+
+    bottom: 0;
+
+    width: 100%;
+
+    height: 2px;
+
+    background:#6d3fdc;
+}
+
+
+/* Book now button */
+.book-btn {
+    background:#6d3fdc;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    padding: 7px 12px;
+
+    border-radius: 6px;
+}
+
+
+/* HERO SECTION */
+
+.main{
+    position: relative;
+
+    height: 280px;
+
+    padding: 21px 35px;
+
+    color: white;
+
+    overflow: hidden;
+}
+
+/* Hero background image */
+.main-bg {
+    position: absolute;
+
+    top: 0;
+
+    left: 0;
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    z-index: 0;
+}
+
+/* Dark gradient on left so the text is readable */
+.main::before {
+    
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(rgba(40, 30, 90, 0.55), rgba(0, 0, 0, 0.05));
+
+    z-index: 1;
+}
+
+/* Text stays above image and gradient */
+.main-text {
+    position: relative;
+
+    z-index: 2;
+}
+
+
+/* Hero heading */
+.main h1 {
+    font-size: 30px;
+
+    line-height: 30px;
+
+    font-weight: 700;
+
+    margin-bottom: 9px;
+}
+
+
+/* Hero description */
+.main p {
+    font-size: 15px;
+
+    line-height: 16px;
+
+    margin-bottom: 14px;
+}
+
+
+/* Hero buttons */
+.main-buttons {
+    display: flex;
+
+    gap: 10px;
+}
+
+.main-buttons a {
+    display: flex;
+
+    align-items: center;
+
+    gap: 6px;
+
+    text-decoration: none;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    padding: 8px 14px;
+
+    border-radius: 6px;
+}
+
+/* Arrow image inside button */
+.main-buttons a img {
+    width: 10px;
+
+    height: 10px;
+
+    object-fit: contain;
+}
+
+.btn-primary {
+    background:#6d3fdc;
+
+    color: white;
+}
+
+.btn-outline {
+    border: 1px solid white;
+
+    color: white;
+}
+
+
+/* SEARCH BOX */
+
+.search-box {
+    width: 700px;
+
+    max-width: 90%;
+
+    height: 60px;
+
+    /* negative margin pulls the box up over the hero image */
+    margin: -22px auto 0;
+
+    position: relative;
+
+    z-index: 3;
+
+    background: white;
+
+    border-radius: 10px;
+
+    box-shadow: 0 4px 14px rgba(40, 30, 90, 0.15);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 0 12px 0 20px;
+}
+
+
+/* Each field in the search box */
+.search-item {
+    flex: 1;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+/* Divider lines between fields */
+.search-item:not(:first-child) {
+    border-left: 1px solid white;
+
+    padding-left: 18px;
+}
+
+/* Field icons */
+.search-item img {
+    width: 25px;
+
+    height: 25px;
+
+    object-fit: contain;
+}
+
+.search-item h4 {
+    font-size: 12px;
+
+    font-weight: 700;
+}
+
+.search-item p {
+    font-size: 8.5px;
+
+    color:#6b6b85;
+
+    margin-top: 2px;
+}
+
+
+/* Search button */
+.search-btn {
+    display: flex;
+
+    align-items: center;
+
+    gap: 6px;
+
+    background: #6d3fdc;
+
+    color: white;
+
+    border: none;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    padding: 8px 16px;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+}
+
+/* Search icon */
+.search-btn img {
+    width: 11px;
+
+    height: 11px;
+
+    object-fit: contain;
+}
+
+
+/* POPULAR DESTINATIONS */
+
+.destinations {
+    padding: 25px 22px 15px;
+}
+
+
+/* Section heading */
+.section-title {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    margin-bottom: 20px;
+}
+
+.line {
+    width: 24px;
+
+    height: 2px;
+
+    background:#6d3fdc;
+}
+
+
+/* Cards layout */
+.cards {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 10px;
+}
+
+
+/* Individual card */
+.card {
+    position: relative;
+
+    height: 200px;
+
+    border-radius: 8px;
+
+    overflow: hidden;
+
+    color: white;
+}
+
+/* Card background image */
+.card-bg {
+    position: absolute;
+
+    top: 0;
+
+    left: 0;
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+}
+
+/* Dark gradient at the bottom for readable text */
+.card::after {
+
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(transparent 40%, rgba(0, 0, 0, 0.6));
+}
+
+
+/* Card text at bottom left (above the gradient) */
+.card-info {
+    position: absolute;
+
+    left: 12px;
+
+    bottom: 9px;
+
+    z-index: 2;
+}
+
+.card-info h3 {
+    font-size: 20px;
+
+    font-weight: 700;
+}
+
+.card-info p {
+    display: flex;
+
+    align-items: center;
+
+    gap: 3px;
+
+    font-size: 12px;
+
+    margin-top: 2px;
+}
+
+/* Small location pin image */
+.card-info p img {
+    width: 8px;
+
+    height: 8px;
+
+    object-fit: contain;
+}
+
+
+/* Price tag at bottom right */
+.price {
+    position: absolute;
+
+    right: 10px;
+
+    bottom: 9px;
+
+    z-index: 2;
+
+    background: white;
+
+    color:#1a1a35;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    padding: 3px 8px;
+
+    border-radius: 10px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    .menu {
+        display: none;
+    }
+
+    .navbar {
+        padding: 0 14px;
+    }
+
+    .hero h1 {
+        font-size: 20px;
+
+        line-height: 24px;
+    }
+
+    .search-box {
+        height: auto;
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 10px;
+
+        padding: 12px;
+    }
+
+    .search-item:not(:first-child) {
+        border-left: none;
+
+        padding-left: 0;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+}
