@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal Dashboard</title>
+
+  <!-- 1. Load a clean font from Google Fonts -->
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+
+  <!-- 2. Connect our separate CSS file here -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LEFT SIDEBAR -->
+  <nav class="sidebar">
+    <div>
+      <!-- Brand Logo -->
+      <div class="logo-section">
+        <span>🎓</span>
+        <div>Student<br>Portal</div>
+      </div>
+
+      <!-- Menu Links -->
+      <div class="nav-links">
+        <a class="nav-item active">🏠 Dashboard</a>
+        <a class="nav-item">📚 My Courses</a>
+        <a class="nav-item">📝 Assignments</a>
+        <a class="nav-item">📊 Grades</a>
+        <a class="nav-item">⚙️ Settings</a>
+      </div>
+    </div>
+
+    <!-- Bottom Logout Button -->
+    <div class="logout-section">
+      <a class="nav-item">🚪 Logout</a>
+    </div>
+  </nav>
+
+  <!-- TOP HEADER -->
+  <header class="header">
+    <div class="page-title">Dashboard</div>
+
+    <div class="header-right">
+      <!-- Bell icon with red notification dot -->
+      <div class="notification-container">
+        🔔
+        <span class="notification-dot"></span>
+      </div>
+
+      <!-- User Profile -->
+      <div class="user-profile">
+        <div class="avatar">A</div>
+        <span>Alex Rivera</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN PAGE CONTENT -->
+  <main class="main-content">
+
+    <!-- Welcome Banner -->
+    <section class="welcome-banner">
+      <div class="welcome-text">
+        <h1>Welcome back, Alex! 👋</h1>
+        <p>You have completed 75% of your weekly study goals. Keep up the great work!</p>
+      </div>
+      <div class="banner-graphic">🚀</div>
+    </section>
+
+    <!-- 4 Colorful Stat Cards -->
+    <section class="stats-grid">
+      <div class="stat-card purple">
+        <div class="stat-icon">📘</div>
+        <div class="stat-info">
+          <h2>6</h2>
+          <p>Enrolled Courses</p>
+        </div>
+      </div>
+
+      <div class="stat-card green">
+        <div class="stat-icon">✅</div>
+        <div class="stat-info">
+          <h2>18</h2>
+          <p>Completed Tasks</p>
+        </div>
+      </div>
+
+      <div class="stat-card yellow">
+        <div class="stat-icon">⏳</div>
+        <div class="stat-info">
+          <h2>3</h2>
+          <p>Pending Tasks</p>
+        </div>
+      </div>
+
+      <div class="stat-card red">
+        <div class="stat-icon">🏆</div>
+        <div class="stat-info">
+          <h2>3.8</h2>
+          <p>Current GPA</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom 2-Column Section -->
+    <section class="bottom-grid">
+
+      <!-- Left Panel: Course Progress -->
+      <div class="panel">
+        <h3 class="panel-title">Current Courses</h3>
+
+        <!-- Course 1 -->
+        <div class="course-item">
+          <div class="course-left">
+            <div class="course-badge badge-web">WEB</div>
+            <div class="course-details">
+              <h4>Web Development</h4>
+              <p>HTML, CSS & JavaScript</p>
+            </div>
+          </div>
+          <div class="course-progress">
+            <span class="progress-text">80%</span>
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill" style="width: 80%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Course 2 -->
+        <div class="course-item">
+          <div class="course-left">
+            <div class="course-badge badge-py">PY</div>
+            <div class="course-details">
+              <h4>Python Programming</h4>
+              <p>Data Structures & Logic</p>
+            </div>
+          </div>
+          <div class="course-progress">
+            <span class="progress-text">60%</span>
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill" style="width: 60%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Course 3 -->
+        <div class="course-item">
+          <div class="course-left">
+            <div class="course-badge badge-db">SQL</div>
+            <div class="course-details">
+              <h4>Database Systems</h4>
+              <p>Relational Design</p>
+            </div>
+          </div>
+          <div class="course-progress">
+            <span class="progress-text">45%</span>
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill" style="width: 45%;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Panel: Upcoming Assignments -->
+      <div class="panel">
+        <h3 class="panel-title">Upcoming Assignments</h3>
+
+        <!-- Assignment 1 -->
+        <div class="assignment-item">
+          <div class="assignment-left">
+            <div class="doc-icon">📄</div>
+            <div class="assignment-info">
+              <h4>CSS Grid Layout Project</h4>
+              <p>Web Development</p>
+            </div>
+          </div>
+          <span class="status-pill">Due Tomorrow</span>
+        </div>
+
+        <!-- Assignment 2 -->
+        <div class="assignment-item">
+          <div class="assignment-left">
+            <div class="doc-icon">📄</div>
+            <div class="assignment-info">
+              <h4>Python Loops Quiz</h4>
+              <p>Python Programming</p>
+            </div>
+          </div>
+          <span class="status-pill">Due Friday</span>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+</body>
+</html>

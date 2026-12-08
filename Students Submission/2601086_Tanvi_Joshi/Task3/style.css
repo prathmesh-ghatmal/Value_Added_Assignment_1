@@ -1,0 +1,318 @@
+/* General Reset & Inheritance (Lesson 17) */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', Arial, sans-serif;
+  background-color: #f8f9fc;
+  color: #1f2937;
+}
+
+/* Header & Navigation (Lesson 12: Flexbox) */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 75px;
+  padding: 0 60px;
+  background-color: #ffffff;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.nav-links {
+  display: flex;
+  gap: 32px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #4b5563;
+  font-size: 15px;
+  font-weight: 500;
+  padding-bottom: 6px;
+  transition: color 0.15s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #6d4aff;
+  border-bottom: 2px solid #6d4aff;
+}
+
+/* Buttons & Hover Transitions (Lessons 2 & 3) */
+.btn-primary {
+  background-color: #6d4aff;
+  color: #ffffff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+.btn-outline {
+  background-color: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.btn-outline:hover {
+  background-color: rgba(255, 255, 255, 0.25);
+}
+
+/* Hero Section (Lesson 15: Position Relative) */
+.main {
+  position: relative;
+  overflow: hidden;
+  
+}
+.hiker{
+    position: absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+
+}
+.main-content {
+  max-width: 520px;
+}
+
+.main-content h1 {
+  font-size: 46px;
+  font-weight: 700;
+  line-height: 1.15;
+  margin-bottom: 16px;
+}
+
+.main-content p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #e5e7eb;
+  margin-bottom: 28px;
+}
+
+.center-buttons {
+  display: flex;
+  gap: 16px;
+}
+
+/* Floating Search Bar (Lesson 15: Position Absolute + Box Shadow) */
+.search-bar {
+  position: absolute;
+  bottom: -42px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 85%;
+  max-width: 1050px;
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 18px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.search-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+}
+
+.search-icon {
+  font-size: 20px;
+}
+
+.search-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.search-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 2px;
+}
+
+.search-text input {
+  border: none;
+  outline: none;
+  font-size: 14px;
+  color: #6b7280;
+  font-family: inherit;
+}
+
+.search-value {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.divider {
+  width: 1px;
+  height: 36px;
+  background-color: #e5e7eb;
+  margin: 0 20px;
+}
+
+.btn-search {
+  background-color: #6d4aff;
+  color: #ffffff;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Popular Destinations Section */
+.destinations-section {
+  max-width: 1200px;
+  margin: 95px auto 60px auto;
+  padding: 0 40px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.section-heading h2 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.heading-line {
+  width: 36px;
+  height: 2px;
+  background-color: #6d4aff;
+}
+
+/* CSS Grid for Cards (Lesson 11: CSS Grid) */
+.destinations-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  column-gap: 24px;
+  row-gap: 24px;
+}
+
+.destination-card {
+  position: relative;
+  height: 200px;
+  width:300px;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow:white;
+}
+
+.destination-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.destination-card:hover img {
+  transform: scale(1.05);
+}
+
+/* Card Text & Price Overlay (Position Absolute) */
+.card-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 20px;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.75), transparent);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  color: #ffffff;
+}
+
+.card-info h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.card-info p {
+  font-size: 13px;
+  color: #e5e7eb;
+}
+
+.price-badge {
+  background-color: #ffffff;
+  color: #111827;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 12px;
+}
+.location-icon{
+    width:16px;
+    height:16px;
+    object-fit:contain;
+    vertical-align:middle;
+    margin-right:4px;
+}
+/* Responsive Media Query (Lesson 17) */
+@media (max-width: 900px) {
+  .destinations-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .search-bar {
+    flex-direction: column;
+    position: static;
+    transform: none;
+    width: 100%;
+    margin-top: 24px;
+    gap: 16px;
+  }
+  .divider {
+    display: none;
+  }
+  .hero {
+    height: auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .destinations-grid {
+    grid-template-columns: 1fr;
+  }
+  .nav-links {
+    display: none;
+  }
+}
