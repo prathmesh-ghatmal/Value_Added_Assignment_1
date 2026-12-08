@@ -1,4 +1,3 @@
-
 body {
   margin: 0;
   font-family: Roboto, Arial;
@@ -10,7 +9,6 @@ p {
   margin-top: 0;
   margin-bottom: 0;
 }
-
 
 .header {
   height: 70px;
@@ -80,7 +78,6 @@ p {
   border-bottom-color:rgb(110, 72, 229); 
 }
 
-
 .get-started,
 .start-button {
   background-color:rgb(110, 72, 229);
@@ -131,7 +128,6 @@ p {
   background-color: rgb(241, 245, 249);
 }
 
-
 .main-section {
   background-color: rgb(238, 242, 255);
   padding-top: 60px;
@@ -175,7 +171,6 @@ p {
   width: 420px;
   border-radius: 10px;
 }
-
 
 .features {
   display: grid;
@@ -231,3 +226,4 @@ p {
     row-gap: 20px;
   }
 }
+
