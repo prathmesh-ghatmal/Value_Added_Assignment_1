@@ -1,0 +1,179 @@
+* {
+margin: 0px;
+padding: 0;
+box-sizing: border-box;
+}
+
+.navbar {
+    height: 50px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    font-size: 18px;
+}
+#skilli {
+    font-weight: bold;
+    font-size: 25px;
+    margin-left: -110px;
+}
+#Home {
+    color: purple;
+    text-decoration: underline;
+    text-decoration-thickness: 4px;
+    text-underline-offset: 12px;
+}
+
+#img1 {
+    height: 30px;
+    width: 30px;
+    
+}
+
+.Travel {
+    height: 350px;
+    width: 100%;
+    border: 2px solid black;
+    background: url("sunrise.png");
+    background-size: 100% 100%; 
+}
+#book_now {
+    height: 30px;
+    width: 110px;
+    background-color: purple;
+    color: white;
+    border-radius: 10px;
+}
+#t1 {
+    font-weight: bold;
+    font-size: 55px;
+    color: white;
+    margin-left: 100px;
+    margin-top: 50px;
+
+}
+
+#t2 {
+    font-size: 20px;
+    color: white;
+    margin-left: 100px;
+
+}
+
+#explore {
+    height: 50px;
+    width: 180px;
+    background-color: purple;
+    color: white;
+    border-radius: 12px;
+    margin-left: 100px;
+    font-weight: bold;
+}
+
+#contact {
+    height: 50px;
+    width: 150px;
+    margin-left: 30px;
+    color: white;
+    background-color: transparent;
+    border: 2px solid white;
+    border-radius: 12px;
+    font-weight: bold;
+}
+
+.mini_nav {
+    display: flex;
+    justify-content: space-evenly;
+    height: 80px;
+    width: 80%;
+    margin-left: 130px;
+    background-color: white;
+    border-radius: 12px;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+#t3 {
+    font-weight: bold;
+}
+.dest, .date,.Trav {
+    display: flex;
+    gap: 10px;
+}
+.dest, .date {
+    border-right: 1px solid lightgrey;
+    padding-right: 60px;
+}
+.text {
+    text-align: center;
+    margin-top: 45px;
+    font-size: 30px;
+    font-weight: bold;
+}
+span {
+    color: grey;
+}
+.Lonavala {
+    background: url("lona.png");
+    height: 180px;
+    width: 400px;
+    background-size: 100%;
+    border-radius: 12px;
+    color: white;
+    
+}
+.goa {
+    background: url("goa.png");
+    height: 180px;
+    width: 400px;
+    background-size: 100%;
+    border-radius: 12px;
+    color: white;
+}
+.Manali {
+    background: url("manali.png");
+    height: 180px;
+    width: 400px;
+    background-size: 100%;
+    border-radius: 12px;
+    color: white;
+}
+.price {
+    background-color: white;
+    color: black;
+    border-radius: 12px;
+    margin-right: 5px;
+    padding: 5px 12px;
+}
+.Places {
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    color: white;
+}
+
+#img2 {
+    height: 15px;
+    width: 15px;
+}
+
+#t5 {
+    font-weight: bold;
+    margin-top: 130px;
+    color: white;
+    margin-left: 4px;
+}
+
+#sea {
+    background-color: purple;
+    width: 150px;
+    height: 40px;
+    color: white;
+    font-size: 20px;
+    border-radius: 12px;
+}
+
+#sea #img1 {
+    height: 22px;
+    width: 22px;
+}
