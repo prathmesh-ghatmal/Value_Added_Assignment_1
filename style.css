@@ -1,0 +1,364 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #111827;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 5%;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 26px;
+    font-weight: bold;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+
+.logo img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.logo i {
+    color: #862abe;
+    font-size: 32px;
+}
+
+nav {
+    display: flex;
+    gap: 35px;
+}
+
+
+nav a {
+    text-decoration: none;
+    color: #333333;
+    font-size: 16px;
+    padding-bottom: 12px;
+    font-size: 18px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+nav a:hover,
+nav a.active {
+    color: #3730a3;
+    border-bottom: 3px solid #3730a3;
+}
+
+button {
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 10px;
+    padding: 14px 25px;
+    border: none;
+}
+
+.get-started {
+    background-color: #5f04c1;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    padding: 16px 28px;
+    transition: 0.3s ease;
+}
+
+
+.get-started:hover {
+    background-color: #5f04c1;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 60px 5%;
+    min-height: 520px;
+    background: linear-gradient(
+        120deg,
+        #ffffff,
+        #f8faff
+    );
+}
+
+.hero-content {
+    width: 50%;
+    
+}
+
+
+.hero-content h1 {
+  
+    font-size: 58px;
+    line-height: 1.2;
+    font-weight: 800;
+    margin-bottom: 25px;
+    letter-spacing: -1px;
+}
+
+.hero-content h1 span {
+
+    color: #5f04c1;
+};
+
+    
+
+
+.hero-content p {
+   
+    font-size: 20px;
+    color: #555555;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+
+/* Hero Buttons */
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.start-btn {
+    background-color: #5f04c1;
+    color: white;
+}
+
+.start-btn i {
+    margin-left: 10px;
+}
+
+.start-btn:hover {
+   
+    background-color: #5f04c1;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(55, 48, 163, 0.25);
+}
+
+.view-btn {
+    font-size: 18px;
+    font-weight: bold;
+    padding: 16px 30px;
+    transition: all 0.3s ease;
+    background-color: white;
+    color: #5f04c1;
+    border: 2px solid #c7c7e8;
+}
+
+.view-btn:hover {
+   
+    background-color: #eeeeff;
+    transform: translateY(-3px);
+}
+
+/* Hero Image */
+.hero-image {
+    width: 48%;
+    min-height: 400px;
+    position: relative;
+    background-color: #f5f7ff;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    overflow: hidden;
+}
+
+.student-img {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    max-height: 380px;
+    height: auto;
+    object-fit: contain;
+    margin: auto;
+}
+
+/* Features Section */
+.features {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 25px;
+    padding: 40px 5%;
+}
+
+.feature-card {
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+    padding: 30px 20px;
+    background-color: white;
+    border: 1px solid #eeeeee;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px #f1f1f1;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Feature Images */
+.feature-card img {
+    display: block;
+    width: 100%;
+    max-width: 180px;
+    height: 150px;
+    object-fit: contain;
+    margin: 0 auto 20px;
+}
+
+.feature-card h2 {
+   
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+
+.feature-card p {
+   
+    font-size: 17px;
+    color: #666666;
+    line-height: 1.7;
+}
+
+/* Responsive Design - Tablet */
+@media screen and (max-width: 992px) {
+
+    .navbar {
+        padding: 20px 4%;
+    }
+
+    
+    nav {
+        gap: 18px;
+    }
+       
+
+    
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .hero {
+        gap: 25px;
+    }
+
+    .features {
+        gap: 15px;
+    }
+
+    .feature-card {
+        padding: 25px 12px;
+    }
+}
+
+/* Responsive Design - Mobile */
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 40px 5%;
+        gap: 30px;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 35px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .hero-image {
+        width: 100%;
+        min-height: 350px;
+    }
+
+    .student-img {
+        max-height: 320px;
+    }
+
+    .features {
+        flex-direction: column;
+        padding: 30px 5%;
+    }
+
+    .feature-card {
+        width: 100%;
+    }
+
+    .feature-card img {
+        max-width: 200px;
+    }
+}
+
+/* Small Mobile */
+@media screen and (max-width: 480px) {
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-buttons button {
+        width: 100%;
+    }
+
+    .hero-image {
+        min-height: 280px;
+    }
+
+    .student-img {
+        max-height: 250px;
+    }
+}
