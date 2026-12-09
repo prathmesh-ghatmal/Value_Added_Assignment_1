@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skilli Travel - Explore the World</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="header">
+    <nav class="navbar container">
+      <a href="#" class="logo">
+        <img src="../../../Task 3/Assets/04.png" alt="Skilli Travel Airplane Logo" class="logo-icon">
+        <span class="logo-text">Skilli Travel</span>
+      </a>
+
+      <ul class="nav-menu">
+        <li><a href="#" class="nav-link active">Home</a></li>
+        <li><a href="#" class="nav-link">Destinations</a></li>
+        <li><a href="#" class="nav-link">Packages</a></li>
+        <li><a href="#" class="nav-link">About</a></li>
+        <li><a href="#" class="nav-link">Contact</a></li>
+      </ul>
+
+      <a href="#" class="btn btn-primary btn-book">Book Now</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content container">
+        <h1 class="hero-title">Explore the World<br>with Skilli Travel</h1>
+        <p class="hero-text">
+          Discover amazing destinations, curated travel<br>
+          packages, and unforgettable experiences.
+        </p>
+        <div class="hero-buttons">
+          <a href="#" class="btn btn-primary btn-explore">Explore Packages &rarr;</a>
+          <a href="#" class="btn btn-outline">Contact Us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Search bar -->
+    <section class="search container">
+      <div class="search-card">
+
+        <div class="search-field">
+          <img src="../../../Task 3/Assets/03.png" alt="Destination pin" class="field-icon">
+          <div class="field-text">
+            <label class="field-label">Destination</label>
+            <input type="text" class="field-input" value="Where to go?" readonly>
+          </div>
+        </div>
+
+        <div class="search-divider"></div>
+
+        <div class="search-field">
+          <img src="../../../Task 3/Assets/02.png" alt="Calendar date" class="field-icon">
+          <div class="field-text">
+            <label class="field-label">Travel Date</label>
+            <input type="text" class="field-input" value="Select date" readonly>
+          </div>
+        </div>
+
+        <div class="search-divider"></div>
+
+        <div class="search-field">
+          <img src="../../../Task 3/Assets/01.png" alt="Travelers group" class="field-icon">
+          <div class="field-text">
+            <label class="field-label">Travelers</label>
+            <input type="text" class="field-input" value="1 Traveler" readonly>
+          </div>
+        </div>
+
+        <button type="button" class="btn btn-primary btn-search">
+          <img src="../../../Task 3/Assets/05.png" alt="" class="search-icon">
+          <span>Search</span>
+        </button>
+
+      </div>
+    </section>
+
+    <!-- Popular destinations -->
+    <section class="destinations container">
+      <div class="section-header">
+        <span class="accent-line"></span>
+        <h2 class="section-title">Popular Destinations</h2>
+        <span class="accent-line"></span>
+      </div>
+
+      <div class="destinations-grid">
+
+        <article class="card">
+          <img src="../../../Task 3/Assets/08.png" alt="Lonavala Waterfall" class="card-img">
+          <div class="card-info">
+            <div>
+              <h3 class="card-name">Lonavala</h3>
+              <p class="card-region">
+                <img src="../../../Task 3/Assets/06.png" alt="" class="pin-icon">
+                <span>Maharashtra</span>
+              </p>
+            </div>
+            <span class="price">&#8377;4,999</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="../../../Task 3/Assets/09.png" alt="Goa Beach Sunset" class="card-img">
+          <div class="card-info">
+            <div>
+              <h3 class="card-name">Goa</h3>
+              <p class="card-region">
+                <img src="../../../Task 3/Assets/06.png" alt="" class="pin-icon">
+                <span>India</span>
+              </p>
+            </div>
+            <span class="price">&#8377;8,999</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="../../../Task 3/Assets/10.png" alt="Manali Snow Mountains" class="card-img">
+          <div class="card-info">
+            <div>
+              <h3 class="card-name">Manali</h3>
+              <p class="card-region">
+                <img src="../../../Task 3/Assets/06.png" alt="" class="pin-icon">
+                <span>Himachal Pradesh</span>
+              </p>
+            </div>
+            <span class="price">&#8377;12,999</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+</body>
+</html>
