@@ -1,0 +1,242 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+.main{
+    display: flex;
+    flex-direction: row;
+}
+.part1{
+    background-color: #232250;
+    width: 230px;
+    margin:10px 10px;
+    min-height: 100vh;
+    padding: 25px 15px;
+}
+.part2{
+    flex: 4;
+}
+.logoandname{
+    display: flex;
+    justify-content: center;/*can only use justify content if we are using display as flex grid or other*/
+    align-items: center;
+    flex-direction:row;
+    gap: 15px;
+    padding-left:10px;
+    margin-bottom: 5px;
+}
+#studentportal{
+    font-size:20px;
+    font-weight: bolder;
+    color: white;
+}
+#hat{
+    width: 50px;
+}
+
+.menu{
+    padding: 5px 5px;
+    text-align: center; /*align items vertically */
+}
+.inmenu{
+   display: flex;
+   justify-content: flex-start;
+   align-items: center;
+   gap: 10px;
+   padding: 10px;
+   border-radius: 5px;
+   margin-bottom:40px;
+}
+.menuname{
+    font-size: 15px;
+    font-weight: bold;
+    color:white
+}
+
+
+.headerdiv{
+    display: flex;
+    flex-direction: row; 
+    margin: 0 10px;
+    padding: 5px 10px;
+}
+.one{
+    
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    gap:10rem;
+    padding: 8px;
+    flex:4;/*help us to define number of columns according to a given length*/
+}
+
+
+#dashboard{
+    font-size:25px;
+    font-weight: bolder;/*makes fontsize darker and thicker*/
+}
+#notificationimg{
+    width: 33px;
+}
+#profileimg{
+    width: 40px;
+}
+
+.two{
+    flex:1;
+
+    display: flex;
+    flex-direction: row;
+    justify-content:center;
+    align-items: center;
+    padding: 8px; /*creates spaces inside the tag*/
+    gap: 15px;
+}
+#name{
+    font-size:20px;
+    font-weight:300;
+}
+.welcomediv{
+   display:flex;
+   justify-content:space-between;
+   align-items: center;
+   padding: 15px 25px;
+   margin:12px 20px;
+   background-color: #ECE9FE;
+   border-radius: 7px;
+}
+#welcomemsg1{
+    font-size:35px;
+    color: black;
+    font-weight: bolder;
+}
+#welcomemsg2{
+    padding: 10px 10px;
+    font-size:20px;
+    color:gray;
+}
+
+.datadiv{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin:0 20px;
+}
+.datadivs{
+    display: flex;
+    justify-content:flex-start;
+    align-items: center;
+    gap:15px;
+    border-radius: 10px;
+    padding: 0 20px;
+    height: 75px;
+    
+
+}
+.undone1{
+    display: flex;
+    gap: 15px;
+    padding:10px 0;
+    margin:2px 0 ;
+
+    text-align: center;
+    justify-content: space-between;
+    flex :1;
+    text-align: left;
+
+}
+.undone1 div{
+    flex :1;
+    text-align: left;
+}
+.undonepara{
+    font-size: 16px;
+    font-weight: bold;
+}
+#undoneparafirst{
+    font-size: 20px;
+
+    font-weight: bold;
+    margin-bottom:12px;
+}
+.progressouter1{
+    display: flex;
+    justify-content:flex-start;
+    flex :1;
+    align-items: center;
+    gap: 15px;
+
+}
+
+
+.progress1{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    flex-direction: row;
+    gap: 30px;
+    padding: 12px 0;
+}
+
+.progress2{
+    display: flex;
+    justify-content:space-between;
+    flex-direction: row;
+    gap: 50px;
+    padding: 12px;
+}
+.progress3{
+    display: flex;
+    justify-content:space-between;
+    flex-direction: row;
+    gap: 50px;
+    padding: 12px;
+}
+.maincontentinfo{
+    display: flex;
+    justify-content:space-between;
+    padding:20px;
+    gap: 20px;
+}
+#progressparaone{
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+#datadiv1{
+    background-color: #E9E6FD;
+}
+#datadiv2{
+    background-color:#E3F7EA;
+}
+#datadiv3{
+    background-color: #FEF5E0;
+}
+#datadiv4{
+    background-color: #FDE8EE;
+}
+.active{
+    background-color:#684DCB;
+}
+
+#arrow{
+    display: inline-block;
+    transform: rotate(180deg);/*rotates a given element*/
+    font-size: 20px;
+    color: gray;
+    
+}
+#mainimg{
+    width: 210px;
+}
+.pending-badge{
+    background-color: #fde8ee;
+    color:#dc2626;
+    font-size:13px;
+    font-weight: bold;
+    padding:10px 14px;
+    border-radius: 8px;
+}
