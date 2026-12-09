@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Student Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- aside is used for side elements like vertical menu -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <img src="Assets/17.png" alt="Logo">
+                <span>Student Portal</span>
+            </div>
+
+            <!-- Navigation menu -->
+            <nav>
+
+                <a href="#" class="selected">
+                    <img src="Assets/13.png">
+                    Dashboard
+                </a>
+
+                <a href="#">
+                    <img src="Assets/14.png">
+                    Assignments
+                </a>
+
+                <a href="#">
+                    <img src="Assets/11.png" >
+                    Courses
+                </a>
+
+                <a href="#">
+                    <img src="Assets/10.png" >
+                    Progress
+                </a>
+
+                <a href="#">
+                    <img src="Assets/09.png">
+                    Profile
+                </a>
+
+            </nav>
+
+            <!-- Logout option -->
+            <div class="logout">
+                <a href="#">
+                    <img src="Assets/08.png">
+                    Logout
+                </a>
+            </div>
+
+        </aside>
+        <main class="dashboard">
+
+            <!-- Top navigation bar -->
+            <header class="topbar">
+
+                <h2>Dashboard</h2>
+
+                <div class="user">
+
+                    <img src="Assets/16.png" alt="Notification">
+
+                    <div class="user-info">
+                        <img src="Assets/15.png" alt="User">
+                        <span>Tejashree</span>
+                        
+                    </div>
+
+                </div>
+
+            </header>
+
+            <section class="welcome">
+
+                <div class="welcome-text">
+                    <h2>
+                        Welcome Back, Tejashree !👋
+                    </h2>
+                    <p>
+                        Continue your learning journey and complete your<br>
+                        pending assignments.
+                    </p>
+
+                </div>
+                <img src="Assets/18.png" alt="Student Illustration" class="banner">
+
+            </section>
+
+            <section class="stats">
+
+                <div class="stat-card purple">
+                    <img src="Assets/04.png" >
+
+                    <div>
+                        <h3>3</h3>
+                        <p>Courses</p>
+                    </div>
+
+                </div>
+
+                <div class="stat-card green">
+                    <img src="Assets/03.png">
+
+                    <div>
+                        <h3>12</h3>
+                        <p>Assignments</p>
+                    </div>
+
+                </div>
+
+                <div class="stat-card yellow">
+                    <img src="Assets/02.png">
+                    <div>
+                        <h3>78%</h3>
+                        <p>Progress</p>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card pink">
+
+                    <img src="Assets/01.png" >
+
+                    <div>
+                        <h3>5</h3>
+                        <p>Due This Week</p>
+                    </div>
+
+                </div>
+
+            </section>
+<!-- Courses and assignments section -->
+            <section class="content">
+                <div class="panel">
+
+                    <h3>Your Courses</h3>
+
+                    <div class="course">
+
+                        <img src="Assets/07.png" alt="">
+
+                        <div class="course-info">
+                            <h4>Web Development</h4>
+                            <p>HTML, CSS, JavaScript</p>
+                        </div>
+
+                        <div class="progress">
+                            <span>80%</span>
+
+                            <div class="progress-bg">
+                                <div class="fill eighty"></div>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="course">
+
+                        <img src="Assets/06.png" alt="">
+
+                        <div class="course-info">
+                            <h4>Python Programming</h4>
+                            <p>Basics to Advanced</p>
+                        </div>
+
+                        <div class="progress">
+                            <span>70%</span>
+
+                            <div class="progress-bg">
+                                <div class="fill seventy"></div>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="course">
+
+                        <img src="Assets/05.png" alt="">
+
+                        <div class="course-info">
+                            <h4>Database Systems</h4>
+                            <p>SQL, Normalization, Queries</p>
+                        </div>
+
+                        <div class="progress">
+                            <span>85%</span>
+
+                            <div class="progress-bg">
+                                <div class="fill eighty-five"></div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Upcoming Assignments -->
+                <div class="panel">
+
+                    <h3>Upcoming Assignments</h3>
+
+                    <div class="assignment">
+
+                        <img src="Assets/14.png" alt="">
+
+                        <div class="assignment-info">
+                            <h4>Create a Responsive Landing Page</h4>
+                            <p>Due: 20 Nov 2026</p>
+                        </div>
+
+                        <span class="pending">Pending</span>
+
+                    </div>
+
+
+                    <div class="assignment">
+
+                        <img src="Assets/14.png" alt="">
+
+                        <div class="assignment-info">
+                            <h4>Array Problem Set</h4>
+                            <p>Due: 22 Nov 2026</p>
+                        </div>
+
+                        <span class="pending">Pending</span>
+
+                    </div>
+
+
+                    <div class="assignment">
+
+                        <img src="Assets/14.png" alt="">
+
+                        <div class="assignment-info">
+                            <h4>DBMS SQL Queries</h4>
+                            <p>Due: 25 Nov 2026</p>
+                        </div>
+
+                        <span class="pending">Pending</span>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
