@@ -1,0 +1,161 @@
+
+<html>
+<head>
+    <title>Student Portal Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <a class="portal-brand" href="#">
+            <img src="assets/17.png">
+            <span>Student<br>Portal</span>
+        </a>
+
+        <nav class="side-nav">
+            <a class="selected" href="#"><img src="assets/13.png"> Dashboard</a>
+            <a href="#assignments"><img src="assets/12.png"> Assignments</a>
+            <a href="#courses"><img src="assets/11.png"> Courses</a>
+            <a href="#progress"><img src="assets/10.png"> Progress</a>
+            <a href="#profile"><img src="assets/09.png"> Profile</a>
+        </nav>
+
+        <div class="side-divider"></div>
+        <a class="logout" href="#"><img src="assets/08.png"> Logout</a>
+    </aside>
+
+    <!-- Main Dashboard -->
+    <main class="main-area">
+
+        <header class="topbar">
+            <h1>Dashboard</h1>
+            <div class="topbar-user">
+                <img src="assets/16.png">
+                <img class="avatar" src="assets/15.png">
+                <strong>Gitanjali</strong>
+                <span class="chevron">⌄</span>
+            </div>
+        </header>
+
+        <div class="content">
+
+            <!-- Welcome -->
+            <section class="welcome-banner">
+                <div>
+                    <h2>Welcome Back, Gitanjali! 👋</h2>
+                    <p>Continue your learning journey and complete your<br>pending assignments.</p>
+                </div>
+                <img src="assets/18.png">
+            </section>
+
+            <!-- Statistics -->
+            <section class="stats-grid" id="progress">
+
+                <div class="stat-card purple">
+                    <img class="stat-icon" src="assets/04.png">
+                    <div><strong>3</strong><p>Courses</p></div>
+                </div>
+
+                <div class="stat-card green">
+                    <img class="stat-icon" src="assets/03.png">
+                    <div><strong>12</strong><p>Assignments</p></div>
+                </div>
+
+                <div class="stat-card yellow">
+                    <img class="stat-icon" src="assets/02.png">
+                    <div><strong>78%</strong><p>Progress</p></div>
+                </div>
+
+                <div class="stat-card pink">
+                    <img class="stat-icon" src="assets/01.png">
+                    <div><strong>5</strong><p>Due This Week</p></div>
+                </div>
+
+            </section>
+
+            <!-- Courses and Assignments -->
+            <section class="dashboard-panels">
+
+                <div class="panel courses-panel" id="courses">
+                    <h2>Your Courses</h2>
+
+                    <div class="course-row">
+                        <img class="course-icon" src="assets/07.png">
+                        <div class="course-info">
+                            <h3>Web Development</h3>
+                            <p>HTML, CSS, JavaScript</p>
+                        </div>
+                        <div class="course-progress">
+                            <strong>80%</strong>
+                            <span><i style="width:80%"></i></span>
+                        </div>
+                    </div>
+
+                    <div class="course-row">
+                        <img class="course-icon" src="assets/06.png">
+                        <div class="course-info">
+                            <h3>Python Programming</h3>
+                            <p>Basics to Advanced</p>
+                        </div>
+                        <div class="course-progress">
+                            <strong>70%</strong>
+                            <span><i style="width:70%"></i></span>
+                        </div>
+                    </div>
+
+                    <div class="course-row">
+                        <img class="course-icon" src="assets/05.png">
+                        <div class="course-info">
+                            <h3>Database Systems</h3>
+                            <p>SQL, Normalization, Queries</p>
+                        </div>
+                        <div class="course-progress">
+                            <strong>85%</strong>
+                            <span><i style="width:85%"></i></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="panel assignments-panel" id="assignments">
+                    <h2>Upcoming Assignments</h2>
+
+                    <div class="assignment-row">
+                        <img class="document-icon" src="assets/14.png">
+                        <div class="assignment-info">
+                            <h3>Create a Responsive Landing Page</h3>
+                            <p>Due: 20 Nov 2026</p>
+                        </div>
+                        <span class="status">Pending</span>
+                    </div>
+
+                    <div class="assignment-row">
+                        <img class="document-icon" src="assets/14.png">
+                        <div class="assignment-info">
+                            <h3>Array Problem Set</h3>
+                            <p>Due: 22 Nov 2026</p>
+                        </div>
+                        <span class="status">Pending</span>
+                    </div>
+
+                    <div class="assignment-row">
+                        <img class="document-icon" src="assets/14.png">
+                        <div class="assignment-info">
+                            <h3>DBMS SQL Queries</h3>
+                            <p>Due: 25 Nov 2026</p>
+                        </div>
+                        <span class="status">Pending</span>
+                    </div>
+                </div>
+
+            </section>
+
+            <div id="profile"></div>
+
+        </div>
+    </main>
+
+</body>
+</html>
