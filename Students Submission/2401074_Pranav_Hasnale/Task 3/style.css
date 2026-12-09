@@ -1,0 +1,625 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f8f9fc;
+    color: #202139;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ------------------------------
+   Navigation header
+------------------------------ */
+
+.site-header {
+    min-height: 82px;
+    padding: 16px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    background: #ffffff;
+    position: relative;
+    z-index: 2;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    color: #22213b;
+    font-size: 22px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.brand img {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.nav-item {
+    color: #55586b;
+    font-size: 14px;
+    font-weight: 600;
+    position: relative;
+    padding: 10px 0;
+    transition: color 0.25s ease;
+}
+
+.nav-item:hover,
+.nav-item.selected {
+    color: #713ee8;
+}
+
+.nav-item::after {
+    content: "";
+    height: 2px;
+    width: 0;
+    background: #713ee8;
+    position: absolute;
+    bottom: 2px;
+    left: 0;
+    transition: width 0.25s ease;
+}
+
+.nav-item:hover::after,
+.nav-item.selected::after {
+    width: 100%;
+}
+
+.booking-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 20px;
+    color: #ffffff;
+    background: #713ee8;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 700;
+    white-space: nowrap;
+    transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.booking-link:hover {
+    background: #5427c7;
+    transform: translateY(-2px);
+}
+
+/* ------------------------------
+   Hero banner
+------------------------------ */
+
+.intro-banner {
+    min-height: 425px;
+    display: flex;
+    align-items: center;
+    padding: 65px 8%;
+    color: #ffffff;
+
+    background-image:
+        linear-gradient(
+            100deg,
+            rgba(20, 23, 43, 0.84),
+            rgba(20, 23, 43, 0.48) 58%,
+            rgba(20, 23, 43, 0.15)
+        ),
+        url("Assets/07.png");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.banner-inner {
+    max-width: 780px;
+    animation: reveal-content 0.8s ease both;
+}
+
+.eyebrow {
+    display: inline-block;
+    margin-bottom: 18px;
+    color: #d6c6ff;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.banner-inner h1 {
+    margin-bottom: 18px;
+    font-size: clamp(38px, 5vw, 56px);
+    line-height: 1.13;
+    letter-spacing: -1.4px;
+}
+
+.banner-inner p {
+    max-width: 510px;
+    margin-bottom: 28px;
+    color: #eef0fa;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.banner-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.primary-action,
+.secondary-action {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 22px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.primary-action {
+    color: #ffffff;
+    background: #713ee8;
+}
+
+.primary-action:hover {
+    background: #5829ca;
+    transform: translateY(-3px);
+}
+
+.secondary-action {
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.secondary-action:hover {
+    background: rgba(255, 255, 255, 0.22);
+    transform: translateY(-3px);
+}
+
+/* ------------------------------
+   Floating trip finder
+------------------------------ */
+
+.trip-finder {
+    width: min(1060px, 88%);
+    margin: -35px auto 65px;
+    padding: 22px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+
+    position: relative;
+    z-index: 1;
+    background: #ffffff;
+    border: 1px solid #f0edf8;
+    border-radius: 16px;
+    box-shadow: 0 14px 38px rgba(35, 27, 70, 0.09);
+}
+
+.finder-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+}
+
+.finder-option img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.finder-option h3 {
+    margin-bottom: 5px;
+    color: #27263c;
+    font-size: 14px;
+}
+
+.finder-option p {
+    color: #85869a;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.option-divider {
+    width: 1px;
+    height: 38px;
+    flex-shrink: 0;
+    background: #e9e7f1;
+}
+
+.find-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 14px 23px;
+    border: none;
+    border-radius: 10px;
+    color: #ffffff;
+    background: #713ee8;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.find-button:hover {
+    background: #5427c7;
+    transform: translateY(-2px);
+}
+
+.find-button img {
+    width: 17px;
+    height: 17px;
+    object-fit: contain;
+}
+
+/* ------------------------------
+   Destination section
+------------------------------ */
+
+.featured-places {
+    width: min(1120px, 88%);
+    margin: 0 auto 65px;
+}
+
+.heading-wrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 22px;
+    margin-bottom: 35px;
+    text-align: center;
+}
+
+.heading-line {
+    width: 42px;
+    height: 3px;
+    flex-shrink: 0;
+    background: #713ee8;
+    border-radius: 5px;
+}
+
+.section-kicker {
+    display: block;
+    margin-bottom: 8px;
+    color: #8a69d8;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.heading-wrap h2 {
+    color: #25243b;
+    font-size: 29px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+.place-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* ------------------------------
+   Destination cards
+------------------------------ */
+
+.place-card {
+    min-height: 255px;
+    display: flex;
+    align-items: flex-end;
+    padding: 20px;
+    overflow: hidden;
+    position: relative;
+
+    color: #ffffff;
+    background-size: cover;
+    background-position: center;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(30, 30, 55, 0.08);
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.place-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(10, 12, 24, 0.83),
+        rgba(10, 12, 24, 0.12) 70%
+    );
+    transition: opacity 0.3s ease;
+}
+
+.place-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 18px 30px rgba(30, 30, 55, 0.18);
+}
+
+.place-card:hover::before {
+    opacity: 0.88;
+}
+
+.place-lonavala {
+    background-image: url("Assets/08.png");
+}
+
+.place-goa {
+    background-image: url("Assets/10.png");
+}
+
+.place-manali {
+    background-image: url("Assets/09.png");
+}
+
+.place-details {
+    width: 100%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 10px;
+    position: relative;
+    z-index: 1;
+}
+
+.place-details h3 {
+    margin-bottom: 7px;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.place-details p {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #ececf4;
+    font-size: 12px;
+}
+
+.place-details p img {
+    width: 13px;
+    height: 15px;
+    object-fit: contain;
+}
+
+.place-price {
+    flex-shrink: 0;
+    padding: 8px 12px;
+    border-radius: 20px;
+    color: #29243c;
+    background: #ffffff;
+    font-size: 13px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+/* ------------------------------
+   Footer
+------------------------------ */
+
+.site-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 25px 6%;
+    color: #66677c;
+    background: #ffffff;
+    border-top: 1px solid #eeedf5;
+    font-size: 13px;
+}
+
+.site-footer strong {
+    color: #713ee8;
+}
+
+.site-footer a {
+    color: #713ee8;
+    font-weight: 700;
+}
+
+/* ------------------------------
+   Entrance animation
+------------------------------ */
+
+@keyframes reveal-content {
+    from {
+        opacity: 0;
+        transform: translateY(16px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ------------------------------
+   Tablet layout
+------------------------------ */
+
+@media (max-width: 950px) {
+    .site-header {
+        padding: 16px 4%;
+        flex-wrap: wrap;
+    }
+
+    .nav-menu {
+        gap: 18px;
+    }
+
+    .intro-banner {
+        padding: 60px 6%;
+    }
+
+    .trip-finder {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 22px;
+    }
+
+    .option-divider {
+        display: none;
+    }
+
+    .finder-option {
+        flex: 1 1 160px;
+    }
+
+    .find-button {
+        flex: 1 1 100%;
+    }
+
+    .place-gallery {
+        gap: 17px;
+    }
+
+    .place-card {
+        min-height: 225px;
+        padding: 15px;
+    }
+
+    .place-details {
+        flex-wrap: wrap;
+    }
+}
+
+/* ------------------------------
+   Mobile layout
+------------------------------ */
+
+@media (max-width: 650px) {
+    .site-header {
+        justify-content: center;
+        gap: 18px;
+        padding: 18px 5%;
+    }
+
+    .brand {
+        font-size: 20px;
+    }
+
+    .nav-menu {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 20px;
+    }
+
+    .nav-item {
+        font-size: 13px;
+    }
+
+    .booking-link {
+        padding: 10px 16px;
+    }
+
+    .intro-banner {
+        min-height: 390px;
+        padding: 55px 7%;
+        background-position: center;
+    }
+
+    .banner-inner h1 {
+        font-size: 39px;
+    }
+
+    .banner-inner p {
+        font-size: 14px;
+    }
+
+    .trip-finder {
+        width: 90%;
+        margin-top: -25px;
+        padding: 20px;
+        justify-content: flex-start;
+    }
+
+    .finder-option {
+        flex-basis: 100%;
+    }
+
+    .find-button {
+        flex-basis: 100%;
+    }
+
+    .featured-places {
+        width: 90%;
+    }
+
+    .heading-wrap {
+        gap: 10px;
+    }
+
+    .heading-line {
+        width: 24px;
+    }
+
+    .heading-wrap h2 {
+        font-size: 23px;
+    }
+
+    .section-kicker {
+        font-size: 9px;
+    }
+
+    .place-gallery {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .place-card {
+        min-height: 250px;
+        padding: 20px;
+    }
+
+    .place-details {
+        flex-wrap: nowrap;
+    }
+
+    .site-footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* Reduce animation for accessibility */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
