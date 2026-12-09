@@ -1,0 +1,187 @@
+/* Remove default browser margin/padding and include border in element width */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #fafaff;
+    color: #1a1a2e;
+}
+
+/* Header: space-between puts logo on left, nav links in center, button on right */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 80px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.logo img {
+    width: 32px;
+    height: 32px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 32px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #666;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+/* Purple color and bottom border to show the active page */
+.nav-links a.active {
+    color: #6033c9;
+    font-weight: 600;
+    border-bottom: 3px solid #6033c9;
+    padding-bottom: 4px;
+}
+
+.btn-get-started {
+    background-color: #6033c9;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 22px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Hero section: flex row keeps text and illustration side by side */
+.hero-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 80px 40px;
+    gap: 40px;
+}
+
+/* max-width keeps the text column from stretching too wide */
+.hero-left {
+    max-width: 520px;
+}
+
+.hero-left h1 {
+    font-size: 46px;
+    font-weight: 800;
+    line-height: 1.18;
+    color: #161824;
+}
+
+.purple-text {
+    color: #6033c9;
+}
+
+.hero-left p {
+    font-size: 16px;
+    color: #66667e;
+    line-height: 1.5;
+    margin-top: 18px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 16px;
+}
+
+.btn-primary {
+    background-color: #6033c9;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.btn-secondary {
+    background-color: #ffffff;
+    color: #6033c9;
+    border: 1.5px solid #6033c9;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.hero-right img {
+    width: 100%;
+    max-width: 530px;
+    height: auto;
+}
+
+/* Bottom cards row */
+.features-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 10px 80px 60px;
+}
+
+/* flex: 1 makes all three cards take the exact same width */
+.card {
+    flex: 1;
+    background-color: #ffffff;
+    border: 1px solid #eef0f6;
+    border-radius: 14px;
+    padding: 28px 20px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+.card img {
+    width: 44px;
+    height: 44px;
+    margin-bottom: 12px;
+}
+
+.card h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #161824;
+    margin-bottom: 6px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #66667e;
+}
+
+/* Stack layout vertically on smaller screens */
+@media (max-width: 900px) {
+    .header {
+        padding: 20px 30px;
+    }
+
+    .hero-section {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 20px 30px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .features-container {
+        flex-direction: column;
+        padding: 20px 30px 40px;
+    }
+}

@@ -1,0 +1,323 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #fafaff;
+    color: #161824;
+}
+
+/* Header navbar */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 80px;
+    background-color: #ffffff;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.logo img {
+    width: 30px;
+    height: 30px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 32px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #64748b;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.nav-links a.active {
+    color: #6033c9;
+    font-weight: 600;
+    border-bottom: 3px solid #6033c9;
+    padding-bottom: 4px;
+}
+
+.btn-book {
+    background-color: #6033c9;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 22px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Hero section */
+.hero-wrapper {
+    padding: 16px 80px 0;
+    position: relative;
+}
+
+/* Dark gradient on the left makes white hero text easy to read over the sunset photo */
+.hero-banner {
+    border-radius: 20px;
+    padding: 50px 48px 90px;
+    background-image: linear-gradient(to right, rgba(15, 15, 35, 0.75), rgba(15, 15, 35, 0.45), rgba(15, 15, 35, 0.05)), url('../../../Task 3/Assets/07.png');
+    background-size: cover;
+    background-position: center;
+    min-height: 420px;
+    display: flex;
+    align-items: center;
+}
+
+.hero-text {
+    max-width: 500px;
+}
+
+.hero-text h1 {
+    font-size: 46px;
+    font-weight: 800;
+    line-height: 1.15;
+    color: #ffffff;
+}
+
+.hero-text p {
+    font-size: 15px;
+    color: #e2e8f0;
+    line-height: 1.5;
+    margin-top: 14px;
+    margin-bottom: 26px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 16px;
+}
+
+.btn-primary {
+    background-color: #6033c9;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: #ffffff;
+    border: 1.5px solid rgba(255, 255, 255, 0.85);
+    text-decoration: none;
+    padding: 11px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+/* Negative top margin overlaps the search card onto the bottom edge of hero banner */
+.search-card {
+    position: relative;
+    z-index: 10;
+    margin: -45px auto 0;
+    max-width: 980px;
+    background-color: #ffffff;
+    border: 1px solid #edf0f8;
+    border-radius: 16px;
+    padding: 14px 28px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.filter-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+}
+
+.filter-item img {
+    width: 28px;
+    height: 28px;
+}
+
+.filter-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.filter-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #161824;
+}
+
+.filter-sub {
+    font-size: 13px;
+    color: #64748b;
+}
+
+/* Vertical divider line between search options */
+.divider {
+    width: 1px;
+    height: 36px;
+    background-color: #e2e8f0;
+}
+
+.btn-search {
+    background-color: #6033c9;
+    color: #ffffff;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.search-icon {
+    width: 16px;
+    height: 16px;
+}
+
+/* Popular Destinations section */
+.destinations-section {
+    padding: 50px 80px 70px;
+}
+
+.section-title-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 32px;
+}
+
+.accent-bar {
+    width: 36px;
+    height: 3px;
+    background-color: #6033c9;
+    border-radius: 2px;
+}
+
+.section-title-wrap h2 {
+    font-size: 26px;
+    font-weight: 800;
+    color: #161824;
+}
+
+.cards-grid {
+    display: flex;
+    gap: 24px;
+}
+
+/* position: relative lets the overlay and text sit inside the card */
+.destination-card {
+    flex: 1;
+    position: relative;
+    height: 250px;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+.card-bg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Dark gradient at bottom of photo so white text stands out clearly */
+.card-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.25) 45%, transparent 75%);
+}
+
+.card-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 16px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    z-index: 2;
+}
+
+.location-details h3 {
+    font-size: 18px;
+    font-weight: 800;
+    color: #ffffff;
+}
+
+.location-details p {
+    font-size: 13px;
+    color: #e2e8f0;
+    margin-top: 2px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.pin-icon {
+    width: 13px;
+    height: 13px;
+}
+
+.price-badge {
+    background-color: #ffffff;
+    color: #161824;
+    font-size: 14px;
+    font-weight: 800;
+    padding: 5px 14px;
+    border-radius: 18px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Stack layout on smaller screens */
+@media (max-width: 900px) {
+    .header {
+        padding: 18px 24px;
+    }
+
+    .hero-wrapper {
+        padding: 16px 24px 0;
+    }
+
+    .search-card {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .divider {
+        display: none;
+    }
+
+    .cards-grid {
+        flex-direction: column;
+    }
+
+    .destinations-section {
+        padding: 40px 24px 50px;
+    }
+}
