@@ -1,0 +1,144 @@
+*{
+  margin:0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial,sans-serif;
+}
+body{
+  background-color: #f6f5fc;
+  color:#111827;
+}
+
+/*Header*/
+.header{
+
+  background-color: white;
+  padding: 18px 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.logo{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 22px;
+  font-weight: bold;
+}
+.logo img{
+  width: 32px;
+}
+
+.nav a{
+  text-decoration: none;
+  color: #4b5563;
+  margin:0 18px;
+  font-size: 16px;
+  padding-bottom: 6px;
+}
+
+.nav a.active{
+  color: #5b2be0;
+  font-weight: bold;
+  border-bottom: 3px solid #5b2be0;
+}
+
+.get-started{
+  text-decoration: none;
+  background-color: #5b2be0;
+  color: white;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+/* Hero Section */
+.hero {
+  background-color: white;
+  padding: 50px 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero-left {
+  width: 50%;
+}
+
+.hero-left h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  margin-bottom: 18px;
+}
+
+.hero-left h1 span {
+  color: #5b2be0;
+}
+
+.hero-left p {
+  font-size: 18px;
+  color: #4b5563;
+  line-height: 1.5;
+  margin-bottom: 28px;
+}
+
+.buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.btn-purple {
+  text-decoration: none;
+  background-color: #5b2be0;
+  color: white;
+  padding: 14px 24px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.btn-white {
+  text-decoration: none;
+  background-color: white;
+  color: #5b2be0;
+  border: 2px solid #5b2be0;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.hero-right img {
+  width: 450px;
+}
+
+/* Cards Section */
+.cards {
+  padding: 40px 80px;
+  display: flex;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.card {
+  background-color: white;
+  width: 32%;
+  padding: 30px 20px;
+  text-align: center;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+}
+
+.card img {
+  width: 45px;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.card p {
+  font-size: 15px;
+  color: #4b5563;
+}
