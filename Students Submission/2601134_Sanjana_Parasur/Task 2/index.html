@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- sidebar -->
+    <div class="sidebar">
+      <div class="side-logo">
+        <img src="../../../Task 2/Assets/17.png" alt="logo" class="side-logo-img">
+        <span class="side-logo-text">Student<br>Portal</span>
+      </div>
+
+      <hr class="line">
+
+      <div class="side-menu">
+        <a href="#" class="side-link active">
+          <img src="../../../Task 2/Assets/13.png" alt="Dashboard" class="side-icon">
+          <span>Dashboard</span>
+        </a>
+        <a href="#" class="side-link">
+          <img src="../../../Task 2/Assets/12.png" alt="Assignments" class="side-icon">
+          <span>Assignments</span>
+        </a>
+        <a href="#" class="side-link">
+          <img src="../../../Task 2/Assets/11.png" alt="Courses" class="side-icon">
+          <span>Courses</span>
+        </a>
+        <a href="#" class="side-link">
+          <img src="../../../Task 2/Assets/10.png" alt="Progress" class="side-icon">
+          <span>Progress</span>
+        </a>
+        <a href="#" class="side-link">
+          <img src="../../../Task 2/Assets/09.png" alt="Profile" class="side-icon">
+          <span>Profile</span>
+        </a>
+      </div>
+
+      <hr class="line bottom-line">
+
+      <a href="#" class="side-link logout-btn">
+        <img src="../../../Task 2/Assets/08.png" alt="Logout" class="side-icon">
+        <span>Logout</span>
+      </a>
+    </div>
+
+    <!-- main content -->
+    <div class="main-area">
+
+      <div class="header">
+        <h1 class="page-title">Dashboard</h1>
+        <div class="user-bar">
+          <img src="../../../Task 2/Assets/16.png" alt="Notifications" class="bell-img">
+          <img src="../../../Task 2/Assets/15.png" alt="User" class="user-img">
+          <span class="user-name">Sanjana</span>
+          <span class="arrow-down">&#9660;</span>
+        </div>
+      </div>
+
+      <div class="dashboard-body">
+
+        <!-- welcome banner -->
+        <div class="banner">
+          <div class="banner-text">
+            <h2 class="banner-title">Welcome Back, Sanjana! &#128075;</h2>
+            <p class="banner-sub">Continue your learning journey and complete your<br>pending assignments.</p>
+          </div>
+          <div class="banner-img-box">
+            <img src="../../../Task 2/Assets/18.png" alt="Illustration">
+          </div>
+        </div>
+
+        <!-- stats -->
+        <div class="stats-grid">
+          <div class="stat-box purple-box">
+            <img src="../../../Task 2/Assets/04.png" alt="Courses" class="stat-img">
+            <div class="stat-text">
+              <span class="stat-val">3</span>
+              <span class="stat-name">Courses</span>
+            </div>
+          </div>
+          <div class="stat-box green-box">
+            <img src="../../../Task 2/Assets/03.png" alt="Assignments" class="stat-img">
+            <div class="stat-text">
+              <span class="stat-val">12</span>
+              <span class="stat-name">Assignments</span>
+            </div>
+          </div>
+          <div class="stat-box yellow-box">
+            <img src="../../../Task 2/Assets/02.png" alt="Progress" class="stat-img">
+            <div class="stat-text">
+              <span class="stat-val">78%</span>
+              <span class="stat-name">Progress</span>
+            </div>
+          </div>
+          <div class="stat-box red-box">
+            <img src="../../../Task 2/Assets/01.png" alt="Due" class="stat-img">
+            <div class="stat-text">
+              <span class="stat-val">5</span>
+              <span class="stat-name">Due This Week</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- bottom panels -->
+        <div class="panels-row">
+
+          <div class="card-panel courses-box">
+            <h3 class="card-heading">Your Courses</h3>
+
+            <div class="course-row">
+              <img src="../../../Task 2/Assets/07.png" alt="Web Dev" class="course-img">
+              <div class="course-details">
+                <span class="course-title">Web Development</span>
+                <span class="course-desc">HTML, CSS, JavaScript</span>
+              </div>
+              <div class="course-right">
+                <span class="percent-text">80%</span>
+                <div class="bar-bg">
+                  <div class="bar-fill" style="width: 80%;"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="course-row">
+              <img src="../../../Task 2/Assets/06.png" alt="Python" class="course-img">
+              <div class="course-details">
+                <span class="course-title">Python Programming</span>
+                <span class="course-desc">Basics to Advanced</span>
+              </div>
+              <div class="course-right">
+                <span class="percent-text">70%</span>
+                <div class="bar-bg">
+                  <div class="bar-fill" style="width: 70%;"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="course-row">
+              <img src="../../../Task 2/Assets/05.png" alt="Database" class="course-img">
+              <div class="course-details">
+                <span class="course-title">Database Systems</span>
+                <span class="course-desc">SQL, Normalization, Queries</span>
+              </div>
+              <div class="course-right">
+                <span class="percent-text">85%</span>
+                <div class="bar-bg">
+                  <div class="bar-fill" style="width: 85%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-panel assignments-box">
+            <h3 class="card-heading">Upcoming Assignments</h3>
+
+            <div class="task-row">
+              <img src="../../../Task 2/Assets/14.png" alt="Assignment" class="task-img">
+              <div class="task-details">
+                <span class="task-title">Create a Responsive Landing Page</span>
+                <span class="task-date">Due: 20 Nov 2026</span>
+              </div>
+              <span class="status-badge">Pending</span>
+            </div>
+
+            <div class="task-row">
+              <img src="../../../Task 2/Assets/14.png" alt="Assignment" class="task-img">
+              <div class="task-details">
+                <span class="task-title">Array Problem Set</span>
+                <span class="task-date">Due: 22 Nov 2026</span>
+              </div>
+              <span class="status-badge">Pending</span>
+            </div>
+
+            <div class="task-row">
+              <img src="../../../Task 2/Assets/14.png" alt="Assignment" class="task-img">
+              <div class="task-details">
+                <span class="task-title">DBMS SQL Queries</span>
+                <span class="task-date">Due: 25 Nov 2026</span>
+              </div>
+              <span class="status-badge">Pending</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
