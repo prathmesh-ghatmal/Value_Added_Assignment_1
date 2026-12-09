@@ -1,0 +1,324 @@
+
+/* basic styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f8f8fc;
+    color: #22213b;
+}
+
+
+/* sidebar */
+
+.sidebar {
+    width: 200px;
+    height: 100vh;
+    background-color: #29264f;
+    color: white;
+    position: fixed;
+    padding: 20px 12px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 35px;
+}
+
+.logo img {
+    width: 42px;
+}
+
+.logo h2 {
+    font-size: 20px;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.menu a, .logout a {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 13px;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+.menu img, .logout img {
+    width: 23px;
+    height: 23px;
+}
+
+.menu .active {
+    background-color: #7962c9;
+}
+
+.menu a:hover {
+    background-color: #51458c;
+}
+
+.logout {
+    border-top: 1px solid #555078;
+    margin-top: 25px;
+    padding-top: 15px;
+}
+
+
+/* main area */
+
+.main {
+    margin-left: 200px;
+    padding: 0px 25px;
+}
+
+.topbar {
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #dddde7;
+}
+
+.topbar h1 {
+    font-size: 25px;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 14px;
+}
+
+.user-info img {
+    width: 27px;
+    height: 27px;
+}
+
+.user-info .profile {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+}
+
+
+/* welcome section */
+
+.welcome {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #e9e5fa;
+    margin-top: 20px;
+    padding: 18px 25px;
+    border-radius: 10px;
+}
+
+.welcome-text {
+    width: 65%;
+}
+
+.welcome-text h1 {
+    font-size: 27px;
+}
+
+.welcome-text p {
+    font-size: 16px;
+    color: #65627c;
+    line-height: 1.5;
+}
+
+.welcome-img img {
+    width: 260px;
+}
+
+
+/* stats cards */
+
+.stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 22px 0;
+}
+
+.stat-card {
+    width: 48%;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 18px;
+    border-radius: 10px;
+}
+
+.stat-card img {
+    width: 38px;
+    height: 38px;
+}
+
+.stat-card h2 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.stat-card p {
+    margin: 4px 0;
+    font-size: 14px;
+}
+
+.purple {
+    background-color: #e8e2ff;
+}
+
+.green {
+    background-color: #ddf1e6;
+}
+
+.yellow {
+    background-color: #fff0d2;
+}
+
+.pink {
+    background-color: #fbe3eb;
+}
+
+
+/* lower sections */
+
+.bottom-section {
+    display: flex;
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.courses {
+    width: 55%;
+}
+
+.assignments {
+    width: 45%;
+}
+
+.courses, .assignments {
+    background-color: white;
+    border: 1px solid #e2e0eb;
+    border-radius: 10px;
+    padding: 17px;
+}
+
+.courses h2, .assignments h2 {
+    font-size: 19px;
+    margin-top: 0;
+}
+
+
+/* course details */
+
+.course {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 0;
+    border-top: 1px solid #eeeeee;
+}
+
+.course img {
+    width: 35px;
+    height: 35px;
+}
+
+.course-name {
+    flex: 1;
+}
+
+.course-name h3 {
+    font-size: 14px;
+    margin: 0 0 5px;
+}
+
+.course-name p, .assignment-name p {
+    font-size: 12px;
+    color: grey;
+    margin: 0;
+}
+
+.course-progress {
+    width: 85px;
+    text-align: right;
+}
+
+.course-progress span {
+    font-size: 13px;
+}
+
+.progress-bar {
+    background-color: #e5e2ef;
+    height: 7px;
+    margin-top: 7px;
+    border-radius: 10px;
+}
+
+.progress-one, .progress-two, .progress-three {
+    background-color: #7252c7;
+    height: 7px;
+    border-radius: 10px;
+}
+
+.progress-one {
+    width: 80%;
+}
+
+.progress-two {
+    width: 70%;
+}
+
+.progress-three {
+    width: 85%;
+}
+
+
+/* assignments */
+
+.assignment {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 0;
+    border-top: 1px solid #eeeeee;
+}
+
+.assignment img {
+    width: 25px;
+    height: 25px;
+}
+
+.assignment-name {
+    flex: 1;
+}
+
+.assignment-name h3 {
+    font-size: 13px;
+    margin: 0 0 5px;
+}
+
+.pending {
+    background-color: #fbe2e9;
+    color: #c94d68;
+    padding: 5px 8px;
+    border-radius: 6px;
+    font-size: 12px;
+}
+
+
