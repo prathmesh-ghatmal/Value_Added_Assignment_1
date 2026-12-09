@@ -1,0 +1,244 @@
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #17182e;
+}
+
+/* Navbar */
+.nav {
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.links li {
+    font-size: 16px;
+}
+
+.btn {
+    background: orange;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+}
+
+/* Banner */
+.banner {
+    height: 450px;
+    position: relative;
+}
+
+.banner-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.text {
+    position: absolute;
+    top: 90px;
+    left: 60px;
+    color: white;
+}
+
+.text h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.text p {
+    font-size: 18px;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.explore {
+    background: orange;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+}
+
+.contact {
+    background: white;
+    border: none;
+    padding: 12px 20px;
+    margin-left: 10px;
+}
+
+/* Search */
+.search {
+    display: flex;
+    justify-content: center;
+    margin-top: -30px;
+    position: relative;
+}
+
+.box {
+    width: 85%;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.option h3 {
+    font-size: 17px;
+}
+
+.option p {
+    color: gray;
+    font-size: 14px;
+}
+
+.find {
+    background: orange;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Places */
+.places {
+    padding: 50px;
+}
+
+.heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.heading h2 {
+    font-size: 28px;
+}
+
+.heading span {
+    width: 40px;
+    height: 2px;
+    background: orange;
+}
+
+.cards {
+    display: flex;
+    gap: 25px;
+}
+
+.place {
+    width: 33%;
+}
+
+.place-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.info {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 5px;
+}
+
+.info h2 {
+    font-size: 21px;
+    margin-bottom: 5px;
+}
+
+.info p {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: gray;
+    font-size: 14px;
+}
+
+.info p img {
+    width: 18px;
+    height: 18px;
+}
+
+.price {
+    color: orange;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+    .nav {
+        height: auto;
+        flex-wrap: wrap;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .links {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .banner {
+        height: 350px;
+    }
+
+    .text {
+        top: 60px;
+        left: 20px;
+    }
+
+    .text h1 {
+        font-size: 28px;
+    }
+
+    .text p {
+        font-size: 15px;
+    }
+
+    .box {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .places {
+        padding: 25px;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .place {
+        width: 100%;
+    }
+}
