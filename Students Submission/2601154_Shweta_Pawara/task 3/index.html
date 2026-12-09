@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skilli Travel - Explore the World</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <img src="04.png" alt="Skilli Travel airplane logo" class="logo-icon" />
+        <span>Skilli Travel</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="../index.html" class="active" aria-current="page">Home</a>
+        <a href="../destinations.html">Destinations</a>
+        <a href="../packages.html">Packages</a>
+        <a href="../about.html">About</a>
+        <a href="../contact.html">Contact</a>
+      </nav>
+
+      <a href="../contact.html" class="btn btn-primary nav-cta">Book Now</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero" style="background-image: url('Assets/07.png');">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <h1>Explore the World<br />with Skilli Travel</h1>
+      <p>
+        Discover amazing destinations, curated travel packages, and
+        unforgettable experiences.
+      </p>
+      <div class="hero-actions">
+        <a href="../packages.html" class="btn btn-primary">
+          <span>Explore Packages</span>
+          <span aria-hidden="true">-&gt;</span>
+        </a>
+        <a href="../contact.html" class="btn btn-outline">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating Search Bar -->
+  <div class="container search-wrapper">
+    <form class="search-bar" action="../destinations.html">
+      <div class="search-field">
+        <span class="field-icon" aria-hidden="true">
+          <img src="Assets/03.png" alt="" />
+        </span>
+        <div class="field-text">
+          <label for="destination">Destination</label>
+          <input type="text" id="destination" placeholder="Where to go?" />
+        </div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="search-field">
+        <span class="field-icon" aria-hidden="true">
+          <img src="Assets/02.png" alt="" />
+        </span>
+        <div class="field-text">
+          <label for="travel-date">Travel Date</label>
+          <input type="text" id="travel-date" placeholder="Select date" onfocus="(this.type='date')" onblur="if(!this.value)this.type='text'" />
+        </div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="search-field">
+        <span class="field-icon" aria-hidden="true">
+          <img src="Assets/01.png" alt="" />
+        </span>
+        <div class="field-text">
+          <label for="travelers">Travelers</label>
+          <select id="travelers">
+            <option value="1" selected>1 Traveler</option>
+            <option value="2">2 Travelers</option>
+            <option value="3">3 Travelers</option>
+            <option value="4">4+ Travelers</option>
+          </select>
+        </div>
+      </div>
+
+      <button type="submit" class="btn btn-primary search-btn">
+        <span>Search</span>
+      </button>
+    </form>
+  </div>
+
+  <!-- Popular Destinations Section -->
+  <main id="destinations" class="destinations-section">
+    <div class="container">
+      <div class="section-heading">
+        <span class="line"></span>
+        <h2>Popular Destinations</h2>
+        <span class="line"></span>
+      </div>
+
+      <div class="cards-grid">
+        <!-- Card 1: Lonavala -->
+        <article class="destination-card">
+          <img src="Assets/08.png" alt="Lonavala, Maharashtra" />
+          <div class="card-overlay"></div>
+          <div class="card-footer">
+            <div class="card-info">
+              <h3>Lonavala</h3>
+              <p class="location">
+                <span>Maharashtra</span>
+              </p>
+            </div>
+            <span class="price-badge">&#8377;4,999</span>
+          </div>
+        </article>
+
+        <!-- Card 2: Goa -->
+        <article class="destination-card">
+          <img src="Assets/10.png" alt="Goa, India" />
+          <div class="card-overlay"></div>
+          <div class="card-footer">
+            <div class="card-info">
+              <h3>Goa</h3>
+              <p class="location">
+                <span>India</span>
+              </p>
+            </div>
+            <span class="price-badge">&#8377;8,999</span>
+          </div>
+        </article>
+
+        <!-- Card 3: Manali -->
+        <article class="destination-card">
+          <img src="Assets/09.png" alt="Manali, Himachal Pradesh" />
+          <div class="card-overlay"></div>
+          <div class="card-footer">
+            <div class="card-info">
+              <h3>Manali</h3>
+              <p class="location">
+                <span>Himachal Pradesh</span>
+              </p>
+            </div>
+            <span class="price-badge">&#8377;12,999</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
