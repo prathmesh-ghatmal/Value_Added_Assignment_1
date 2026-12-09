@@ -1,235 +1,158 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8"> <!-- sets the character encoding -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- makes the page responsive -->
-    <title>Skilli Travel</title> <!-- sets the page title -->
-
-    <!-- connects google fonts to use poppins font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-    <!-- links the external css file -->
+    <title>Task 3</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- navbar section starts -->
     <header class="navbar">
 
-        <!-- website logo and name -->
-        <a class="brand" href="#">
-            <img src="assets/04.png" alt="Skilli Travel logo">
-            <span>Skilli Travel</span>
-        </a>
+        <div class="logo">
+            <img src="./Assets/04.png" class="icon-img logo-icon">
+            <span class="Brand-name">Skill Travel</span>
+        </div>
 
-        <!-- navigation links for different sections -->
-        <nav class="nav-links">
-            <a class="active" href="#">Home</a>
-            <a href="#destinations">Destinations</a>
-            <a href="#packages">Packages</a>
-            <a href="#about">About</a>
-            <a href="#contact">Contact</a>
+        <nav class="nav-items">
+            <a href="#" class="active">Home</a>
+            <a href="#">Destination</a>
+            <a href="#">Packages</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
         </nav>
 
-        <!-- button to go to the booking section -->
-        <a class="book-button" href="#search">Book Now</a>
+        <button class="btn-1">Book Now</button>
 
     </header>
-    <!-- navbar section ends -->
 
-    <main>
+    <section class="page">
 
-        <!-- hero section starts -->
-        <section class="hero">
+        <div class="page-content">
 
-            <!-- main heading and description -->
-            <div class="hero-content">
+            <h1>Explore the World<br>with Skilli Travel</h1>
 
-                <h1>Explore the World<br>with Skilli Travel</h1>
+            <p>
+                Discover amazing destinations, curated travel<br>
+                packages, and unforgettable experiences.
+            </p>
 
-                <!-- short description about the travel website -->
-                <p>
-                    Discover amazing destinations, curated travel
-                    <br class="desktop-break">
-                    packages, and unforgettable experiences.
-                </p>
+            <div class="page-buttons">
 
-                <!-- buttons for exploring packages and contacting -->
-                <div class="hero-buttons">
+                <a href="#" class="btn-2">
+                    Explore Packages →
+                </a>
 
-                    <!-- button to view travel packages -->
-                    <a class="button primary" href="#packages">
-                        Explore Packages<b>→</b>
-                        
-                    </a>
+                <a href="#" class="btn-3">
+                    Contact Us
+                </a>
 
-                    <!-- button to go to contact section -->
-                    <a class="button outline" href="#contact">
-                        Contact Us
-                    </a>
+            </div>
 
+        </div>
+
+    </section>
+
+    <div class="search-container">
+
+        <div class="search-box">
+
+            <div class="search-item">
+                <img src="./Assets/03.png" class="icon-img search-icon">
+                <div>
+                    <h4>Destination</h4>
+                    <p>Where to go?</p>
                 </div>
-
             </div>
 
-        </section>
-        <!-- hero section ends -->
+            <div class="divider"></div>
 
-        <!-- search section starts -->
-        <section class="search-wrap" id="search">
-
-            <!-- form for entering travel details -->
-            <form class="search-bar">
-
-                <!-- destination input field -->
-                <label class="search-field destination">
-
-                    <!-- location icon -->
-                    <img src="assets/03.png" alt="Location" class="field-icon">
-
-                    <!-- destination label and placeholder text -->
-                    <span>
-                        <strong>Destination</strong>
-                        <small>Where to go?</small>
-                    </span>
-
-                    <!-- input field to enter destination -->
-                    <input aria-label="Destination" type="text" placeholder=" ">
-
-                </label>
-
-                <!-- travel date input field -->
-                <label class="search-field date">
-
-                    <!-- calendar icon -->
-                    <img src="assets/02.png" alt="Calendar" class="field-icon">
-
-                    <!-- travel date label and text -->
-                    <span>
-                        <strong>Travel Date</strong>
-                        <small>Select date</small>
-                    </span>
-
-                    <!-- input field to select travel date -->
-                    <input aria-label="Travel date" type="date">
-
-                </label>
-
-                <!-- travelers selection field -->
-                <label class="search-field travelers">
-
-                    <!-- travelers icon -->
-                    <img src="assets/01.png" alt="Travelers" class="field-icon">
-
-                    <!-- travelers label and default value -->
-                    <span>
-                        <strong>Travelers</strong>
-                        <small>1 Traveler</small>
-                    </span>
-
-                    <!-- dropdown to select number of travelers -->
-                    <select aria-label="Travelers">
-                        <option>1 Traveler</option>
-                        <option>2 Travelers</option>
-                        <option>3 Travelers</option>
-                        <option>4 Travelers</option>
-                    </select>
-
-                </label>
-
-                <!-- search button -->
-                <button class="search-button" type="button">
-
-                    <img src="assets/05.png" alt="Search">
-                    Search
-
-                </button>
-
-            </form>
-
-        </section>
-        <!-- search section ends -->
-
-        <!-- popular destinations section starts -->
-        <section class="destinations" id="destinations">
-
-            <!-- heading of popular destinations section -->
-            <div class="section-heading">
-                <i></i>
-                <h2>Popular Destinations</h2>
-                <i></i>
+            <div class="search-item">
+                <img src="./Assets/02.png" class="icon-img search-icon">
+                <div>
+                    <h4>Travel Date</h4>
+                    <p>Select date</p>
+                </div>
             </div>
 
-            <!-- destination cards are displayed here -->
-            <div class="destination-grid" id="packages">
+            <div class="divider"></div>
 
-                <!-- first destination card for lonavala -->
-                <article class="destination-card lonavala">
+            <div class="search-item">
+                <img src="./Assets/01.png" class="icon-img search-icon">
+                <div>
+                    <h4>Travelers</h4>
+                    <p>1 Traveler</p>
+                </div>
+            </div>
 
-                    <!-- destination name and location -->
-                    <div class="destination-info">
+            <button class="btn-search" type="button">
+                <img src="./Assets/05.png" class="icon-img btn-icon">
+                Search
+            </button>
+
+        </div>
+
+    </div>
+
+    <section class="destinations">
+
+        <div class="section-header">
+            <span class="line"></span>
+            <h2>Popular Destinations</h2>
+            <span class="line"></span>
+        </div>
+
+        <div class="cards-container">
+
+            <div class="card">
+                <img src="./Assets/08.png" class="card-bg">
+
+                <div class="card-info">
+                    <div>
                         <h3>Lonavala</h3>
-                        <p>
-                            <img src="assets/06.png" alt="Location">
+                        <p class="location">
+                            <img src="./Assets/06.png" class="icon-img small-icon">
                             Maharashtra
                         </p>
                     </div>
+                    <span class="price-tag">₹4,999</span>
+                </div>
+            </div>
 
-                    <!-- shows lonavala package price -->
-                    <strong class="price">₹4,999</strong>
+            <div class="card">
+                <img src="./Assets/10.png" class="card-bg">
 
-                </article>
-
-                <!-- second destination card for goa -->
-                <article class="destination-card goa">
-
-                    <!-- destination name and location -->
-                    <div class="destination-info">
+                <div class="card-info">
+                    <div>
                         <h3>Goa</h3>
-                        <p>
-                            <img src="assets/06.png" alt="Location">
+                        <p class="location">
+                            <img src="./Assets/06.png" class="icon-img small-icon">
                             India
                         </p>
                     </div>
+                    <span class="price-tag">₹8,999</span>
+                </div>
+            </div>
 
-                    <!-- shows goa package price -->
-                    <strong class="price">₹8,999</strong>
+            <div class="card">
+                <img src="./Assets/09.png" class="card-bg">
 
-                </article>
-
-                <!-- third destination card for manali -->
-                <article class="destination-card manali">
-
-                    <!-- destination name and location -->
-                    <div class="destination-info">
+                <div class="card-info">
+                    <div>
                         <h3>Manali</h3>
-                        <p>
-                            <img src="assets/06.png" alt="Location">
+                        <p class="location">
+                            <img src="./Assets/06.png" class="icon-img small-icon">
                             Himachal Pradesh
                         </p>
                     </div>
-
-                    <!-- shows manali package price -->
-                    <strong class="price">₹12,999</strong>
-
-                </article>
-
+                    <span class="price-tag">₹12,999</span>
+                </div>
             </div>
 
-        </section>
-        <!-- popular destinations section ends -->
+        </div>
 
-        <!-- empty section for about navigation -->
-        <div id="about"></div>
-
-        <!-- empty section for contact navigation -->
-        <div id="contact"></div>
-
-    </main>
+    </section>
 
 </body>
 </html>

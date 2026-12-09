@@ -1,121 +1,73 @@
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8"> <!-- defines the character encoding -->
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- makes the page responsive -->
-  <title>DSA Tracker</title> <!-- sets the page title -->
+<html>
+    <head>
+        <title>DSA Tracker</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
 
-  <!-- connects google fonts to use poppins font -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <body>
 
-  <!-- links the external css file -->
-  <link rel="stylesheet" href="style.css">
-</head>
+        <header>
+            <div class="img_msg">
+                <img src="./Assets/04.png">
+                <h1>DSA Tracker</h1>
+            </div>
 
-<body>
+            <div>
+                <ul>
+                    <li class="active">Home</li>
+                    <li>Problems</li>
+                    <li>Leaderboard</li>
+                    <li>About</li>
+                </ul>
+            </div>
 
-  <!-- navbar section starts -->
-  <header class="navbar">
+            <button class="get-started">Get Started</button>
+        </header>
 
-    <!-- website logo and name -->
-    <a class="brand" href="#">
-      <img src="assets/04.png" alt="DSA Tracker logo">
-      <span>DSA Tracker</span>
-    </a>
+        <div class="page">
+            <div class="page-content">
+                <h1>
+                    Practice DSA <br>
+                    Track Progress <br>
+                    Become <span class="b-color">Job Ready</span>
+                </h1>
 
-    <!-- navigation links for different sections -->
-    <nav class="nav-links" aria-label="Main navigation">
-      <a class="active" href="#">Home</a>
-      <a href="#problems">Problems</a>
-      <a href="#leaderboard">Leaderboard</a>
-      <a href="#about">About</a>
-    </nav>
+                <p class="msg">
+                    Solve daily coding problems, track your progress <br>
+                    and build a strong DSA Foundation
+                </p>
 
-    <!-- button to move to the problems section -->
-    <a class="top-button" href="#problems">Get Started</a>
+                <button class="btn1">Start Practicing →</button>
+                <button class="btn2">View Problems</button>
+            </div>
 
-  </header>
-  <!-- navbar section ends -->
-
-  <main>
-
-    <!-- hero section starts -->
-    <section class="hero">
-
-      <!-- left side content of the hero section -->
-      <div class="hero-copy">
-        <h1>
-          Practice DSA<br>
-          Track Progress<br>
-          Become <span>Job Ready</span>
-        </h1>
-
-        <!-- short description about the website -->
-        <p>
-          Solve daily coding problems, track your progress,<br class="desktop-break">
-          and build a strong DSA foundation.
-        </p>
-
-        <!-- buttons for starting practice and viewing problems -->
-        <div class="hero-actions">
-          <a class="button primary" href="#problems">
-            Start Practicing <b>→</b>
-          </a>
-
-          <a class="button secondary" href="#problems">
-            View Problems
-          </a>
+            <div class="image">
+                <img src="./Assets/05.png">
+            </div>
         </div>
-      </div>
 
-      <!-- right side image of the hero section -->
-      <div class="hero-art">
-        <img src="assets/05.png" alt="Student practicing coding on a laptop">
-      </div>
+        <div class="box">
 
-    </section>
-    <!-- hero section ends -->
+            <div class="box1">
+                <img src="./Assets/03.png">
+                <h2>Daily Challenges</h2>
+                <p>Solve a new problem every day</p>
+            </div>
 
-    <!-- features section starts -->
-    <section class="features" id="about">
+            <div class="box1">
+                <img src="./Assets/02.png">
+                <h2>Track Progress</h2>
+                <p>See your improvement over time</p>
+            </div>
 
-      <!-- first card for daily challenges -->
-      <article class="feature-card">
-        <div class="feature-icon">
-          <img src="assets/03.png" alt="Daily Challenges icon">
+            <div class="box1">
+                <img src="./Assets/01.png">
+                <h2>Leaderboard</h2>
+                <p>Compete with your peers</p>
+            </div>
+
         </div>
-        <h2>Daily Challenges</h2>
-        <p>Solve a new problem every day</p>
-      </article>
 
-      <!-- second card for tracking progress -->
-      <article class="feature-card">
-        <div class="feature-icon">
-          <img src="assets/02.png" alt="Track Progress icon">
-        </div>
-        <h2>Track Progress</h2>
-        <p>See your improvement over time</p>
-      </article>
-
-      <!-- third card for leaderboard -->
-      <article class="feature-card" id="leaderboard">
-        <div class="feature-icon">
-          <img src="assets/01.png" alt="Leaderboard icon">
-        </div>
-        <h2>Leaderboard</h2>
-        <p>Compete with your peers</p>
-      </article>
-
-    </section>
-    <!-- features section ends -->
-
-    <!-- empty section for problems navigation -->
-    <div id="problems"></div>
-
-  </main>
-
-</body>
+    </body>
 </html>

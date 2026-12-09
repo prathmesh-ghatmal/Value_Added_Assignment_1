@@ -1,302 +1,161 @@
 
-<!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8"> <!-- sets the character encoding -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- makes the page responsive -->
-    <title>Student Portal Dashboard</title> <!-- sets the page title -->
-
-    <!-- connects google fonts to use poppins font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-    <!-- links the external css file -->
+    <title>Student Portal Dashboard</title>
     <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-    <!-- sidebar section starts -->
+    <!-- Sidebar -->
     <aside class="sidebar">
-
-        <!-- website logo and name -->
         <a class="portal-brand" href="#">
-            <img src="assets/17.png" alt="Student Portal logo">
+            <img src="assets/17.png">
             <span>Student<br>Portal</span>
         </a>
 
-        <!-- sidebar navigation links -->
         <nav class="side-nav">
-
-            <!-- dashboard link -->
-            <a class="selected" href="#">
-                <img src="assets/13.png" alt=""> Dashboard
-            </a>
-
-            <!-- assignments link -->
-            <a href="#assignments">
-                <img src="assets/12.png" alt=""> Assignments
-            </a>
-
-            <!-- courses link -->
-            <a href="#courses">
-                <img src="assets/11.png" alt=""> Courses
-            </a>
-
-            <!-- progress link -->
-            <a href="#progress">
-                <img src="assets/10.png" alt=""> Progress
-            </a>
-
-            <!-- profile link -->
-            <a href="#profile">
-                <img src="assets/09.png" alt=""> Profile
-                
-            </a>
+            <a class="selected" href="#"><img src="assets/13.png"> Dashboard</a>
+            <a href="#assignments"><img src="assets/12.png"> Assignments</a>
+            <a href="#courses"><img src="assets/11.png"> Courses</a>
+            <a href="#progress"><img src="assets/10.png"> Progress</a>
+            <a href="#profile"><img src="assets/09.png"> Profile</a>
         </nav>
 
-        <!-- divider line between navigation and logout -->
         <div class="side-divider"></div>
-
-        <!-- logout link -->
-        <a class="logout" href="#">
-            <img src="assets/08.png" alt=""> Logout
-        </a>
-
+        <a class="logout" href="#"><img src="assets/08.png"> Logout</a>
     </aside>
-    <!-- sidebar section ends -->
 
-
-    <!-- main dashboard content starts -->
+    <!-- Main Dashboard -->
     <main class="main-area">
 
-        <!-- top header section -->
         <header class="topbar">
-
-            <!-- dashboard heading -->
             <h1>Dashboard</h1>
-
-            <!-- notification icon and user details -->
             <div class="topbar-user">
-
-                <!-- notification image -->
-                <img src="assets/16.png" alt="Notifications">
-
-                <!-- user profile image -->
-                <img class="avatar" src="assets/15.png" alt="User profile">
-
-                <!-- displays user name -->
+                <img src="assets/16.png">
+                <img class="avatar" src="assets/15.png">
                 <strong>Gitanjali</strong>
                 <span class="chevron">⌄</span>
-
             </div>
-
         </header>
 
-
-        <!-- main content area -->
         <div class="content">
 
-            <!-- welcome section starts -->
+            <!-- Welcome -->
             <section class="welcome-banner">
-
-                <!-- welcome message and description -->
                 <div>
-                    <h2>Welcome Back, Gitanjali!👋</h2>
-
-                    <p>
-                        Continue your learning journey and complete your
-                        <br class="desktop-break">
-                        pending assignments.
-                    </p>
+                    <h2>Welcome Back, Gitanjali! 👋</h2>
+                    <p>Continue your learning journey and complete your<br>pending assignments.</p>
                 </div>
-
-                <!-- welcome section illustration -->
-                <img src="assets/18.png" alt="Student learning illustration">
-
+                <img src="assets/18.png">
             </section>
-            <!-- welcome section ends -->
 
-
-            <!-- statistics section starts -->
+            <!-- Statistics -->
             <section class="stats-grid" id="progress">
 
-                <!-- card showing total courses -->
-                <article class="stat-card purple">
-                    <img class="stat-icon" src="assets/04.png" alt="">
-                    <div>
-                        <strong>3</strong>
-                        <p>Courses</p>
-                    </div>
-                </article>
+                <div class="stat-card purple">
+                    <img class="stat-icon" src="assets/04.png">
+                    <div><strong>3</strong><p>Courses</p></div>
+                </div>
 
-                <!-- card showing total assignments -->
-                <article class="stat-card green">
-                    <img class="stat-icon" src="assets/03.png" alt="">
-                    <div>
-                        <strong>12</strong>
-                        <p>Assignments</p>
-                    </div>
-                </article>
+                <div class="stat-card green">
+                    <img class="stat-icon" src="assets/03.png">
+                    <div><strong>12</strong><p>Assignments</p></div>
+                </div>
 
-                <!-- card showing learning progress -->
-                <article class="stat-card yellow">
-                    <img class="stat-icon" src="assets/02.png" alt="">
-                    <div>
-                        <strong>78%</strong>
-                        <p>Progress</p>
-                    </div>
-                </article>
+                <div class="stat-card yellow">
+                    <img class="stat-icon" src="assets/02.png">
+                    <div><strong>78%</strong><p>Progress</p></div>
+                </div>
 
-                <!-- card showing assignments due this week -->
-                <article class="stat-card pink">
-                    <img class="stat-icon" src="assets/01.png" alt="">
-                    <div>
-                        <strong>5</strong>
-                        <p>Due This Week</p>
-                    </div>
-                </article>
+                <div class="stat-card pink">
+                    <img class="stat-icon" src="assets/01.png">
+                    <div><strong>5</strong><p>Due This Week</p></div>
+                </div>
 
             </section>
-            <!-- statistics section ends -->
 
-
-            <!-- dashboard panels section starts -->
+            <!-- Courses and Assignments -->
             <section class="dashboard-panels">
 
-                <!-- courses section starts -->
-                <article class="panel courses-panel" id="courses">
-
+                <div class="panel courses-panel" id="courses">
                     <h2>Your Courses</h2>
 
-                    <!-- first course details -->
                     <div class="course-row">
-
-                        <img class="course-icon" src="assets/07.png" alt="">
-
-                        <!-- course name and topics -->
+                        <img class="course-icon" src="assets/07.png">
                         <div class="course-info">
                             <h3>Web Development</h3>
                             <p>HTML, CSS, JavaScript</p>
                         </div>
-
-                        <!-- shows course completion percentage -->
                         <div class="course-progress">
                             <strong>80%</strong>
                             <span><i style="width:80%"></i></span>
                         </div>
-
                     </div>
 
-                    <!-- second course details -->
                     <div class="course-row">
-
-                        <img class="course-icon" src="assets/06.png" alt="">
-
-                        <!-- course name and topics -->
+                        <img class="course-icon" src="assets/06.png">
                         <div class="course-info">
                             <h3>Python Programming</h3>
                             <p>Basics to Advanced</p>
                         </div>
-
-                        <!-- shows course completion percentage -->
                         <div class="course-progress">
                             <strong>70%</strong>
                             <span><i style="width:70%"></i></span>
                         </div>
-
                     </div>
 
-                    <!-- third course details -->
                     <div class="course-row">
-
-                        <img class="course-icon" src="assets/05.png" alt="">
-
-                        <!-- course name and topics -->
+                        <img class="course-icon" src="assets/05.png">
                         <div class="course-info">
                             <h3>Database Systems</h3>
                             <p>SQL, Normalization, Queries</p>
                         </div>
-
-                        <!-- shows course completion percentage -->
                         <div class="course-progress">
                             <strong>85%</strong>
                             <span><i style="width:85%"></i></span>
                         </div>
-
                     </div>
+                </div>
 
-                </article>
-                <!-- courses section ends -->
-
-
-                <!-- upcoming assignments section starts -->
-                <article class="panel assignments-panel" id="assignments">
-
+                <div class="panel assignments-panel" id="assignments">
                     <h2>Upcoming Assignments</h2>
 
-                    <!-- first assignment details -->
                     <div class="assignment-row">
-
-                        <img class="document-icon" src="assets/14.png" alt="">
-
-                        <!-- assignment name and due date -->
+                        <img class="document-icon" src="assets/14.png">
                         <div class="assignment-info">
                             <h3>Create a Responsive Landing Page</h3>
                             <p>Due: 20 Nov 2026</p>
                         </div>
-
-                        <!-- shows assignment status -->
                         <span class="status">Pending</span>
-
                     </div>
 
-                    <!-- second assignment details -->
                     <div class="assignment-row">
-
-                        <img class="document-icon" src="assets/14.png" alt="">
-
-                        <!-- assignment name and due date -->
+                        <img class="document-icon" src="assets/14.png">
                         <div class="assignment-info">
                             <h3>Array Problem Set</h3>
                             <p>Due: 22 Nov 2026</p>
                         </div>
-
-                        <!-- shows assignment status -->
                         <span class="status">Pending</span>
-
                     </div>
 
-                    <!-- third assignment details -->
                     <div class="assignment-row">
-
-                        <img class="document-icon" src="assets/14.png" alt="">
-
-                        <!-- assignment name and due date -->
+                        <img class="document-icon" src="assets/14.png">
                         <div class="assignment-info">
                             <h3>DBMS SQL Queries</h3>
                             <p>Due: 25 Nov 2026</p>
                         </div>
-
-                        <!-- shows assignment status -->
                         <span class="status">Pending</span>
-
                     </div>
-
-                </article>
-                <!-- upcoming assignments section ends -->
+                </div>
 
             </section>
-            <!-- dashboard panels section ends -->
 
-            <!-- empty section for profile navigation -->
             <div id="profile"></div>
 
         </div>
-
     </main>
-    <!-- main dashboard content ends -->
 
 </body>
 </html>
