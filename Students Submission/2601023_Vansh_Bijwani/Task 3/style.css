@@ -1,0 +1,341 @@
+/* Reset default spacing and make element sizing easier */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Basic page font and colors */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #222233;
+}
+
+/* Navigation bar */
+.navbar {
+  background-color: #ffffff;
+  border-bottom: 1px solid #dddddd;
+  padding: 0 50px;
+}
+
+/* Keeps the logo, menu and button in one row */
+.nav-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1180px;
+  margin: auto;
+  height: 68px;
+}
+
+/* Places the logo image and name next to each other */
+.logo-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-img {
+  width: 28px;
+  height: 28px;
+}
+
+.logo-name {
+  font-size: 20px;
+  font-weight: bold;
+  color: #222233;
+}
+
+/* Displays the navigation links in a row */
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 34px;
+  list-style: none;
+}
+
+.nav-item {
+  text-decoration: none;
+  font-size: 15px;
+  color: #222233;
+  padding-bottom: 5px;
+}
+
+/* Style for the currently selected navigation link */
+.nav-item.active {
+  color: #4c30c2;
+  font-weight: bold;
+  border-bottom: 2px solid #4c30c2;
+}
+
+/* Book Now button */
+.book-btn {
+  background-color: #4c30c2;
+  color: #ffffff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Main hero banner */
+.hero-box {
+  position: relative;
+  width: 100%;
+  height: 410px;
+  overflow: hidden;
+}
+
+/* Makes the banner image fill the hero section */
+.hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Dark layer over the image so the text is easier to read */
+.hero-shade {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(to right, rgba(15, 10, 35, 0.72), rgba(15, 10, 35, 0.25), rgba(0, 0, 0, 0.05));
+}
+
+/* Places the heading and buttons over the banner image */
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 55px;
+  transform: translateY(-50%);
+  max-width: 530px;
+}
+
+.hero-title {
+  font-size: 44px;
+  font-weight: bold;
+  color: #ffffff;
+  line-height: 1.2;
+  margin-bottom: 15px;
+}
+
+.hero-desc {
+  font-size: 15px;
+  color: #eeeeee;
+  line-height: 1.6;
+  margin-bottom: 26px;
+}
+
+/* Keeps the two hero buttons next to each other */
+.hero-btns {
+  display: flex;
+  gap: 16px;
+}
+
+.explore-btn {
+  background-color: #4c30c2;
+  color: #ffffff;
+  border: none;
+  padding: 12px 26px;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.contact-btn {
+  background-color: transparent;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+  padding: 10px 26px;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Search bar section */
+.search-section {
+  display: flex;
+  justify-content: center;
+  padding: 0 50px;
+  margin-top: -36px;
+  position: relative;
+  z-index: 10;
+}
+
+/* White box that holds all the search details */
+.search-box {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
+  display: flex;
+  align-items: center;
+  padding: 16px 22px;
+  width: 100%;
+  max-width: 1080px;
+}
+
+/* Each search detail has an icon and text */
+.input-group {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex: 1;
+  padding: 0 18px;
+}
+
+.field-icon {
+  width: 26px;
+  height: 26px;
+}
+
+/* Places the label above the hint text */
+.field-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.field-label {
+  font-size: 14px;
+  font-weight: bold;
+  color: #222233;
+}
+
+.field-hint {
+  font-size: 13px;
+  color: #888888;
+  margin-top: 2px;
+}
+
+/* Vertical line between the search details */
+.divider {
+  width: 1px;
+  height: 40px;
+  background-color: #e0e0e0;
+}
+
+/* Search button */
+.search-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #4c30c2;
+  color: #ffffff;
+  border: none;
+  padding: 12px 26px;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-left: 18px;
+}
+
+.search-icon {
+  width: 17px;
+  height: 17px;
+  filter: brightness(0) invert(1);
+}
+
+/* Popular destinations section */
+.places-section {
+  padding: 52px 50px 56px 50px;
+  max-width: 1180px;
+  margin: auto;
+}
+
+/* Centers the section heading and its two small lines */
+.section-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  font-size: 27px;
+  font-weight: bold;
+  color: #222233;
+  margin-bottom: 32px;
+}
+
+.title-line {
+  display: block;
+  width: 55px;
+  height: 2px;
+  background-color: #4c30c2;
+}
+
+/* Displays the destination cards next to each other */
+.places-row {
+  display: flex;
+  gap: 22px;
+}
+
+/* Each destination card takes an equal share of the row */
+.place-card {
+  flex: 1;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  height: 300px;
+}
+
+/* Makes each destination image fill its card */
+.place-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Text and price are placed over the bottom of each image */
+.place-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.72), transparent);
+  padding: 18px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+/* Places destination name above its location */
+.place-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.place-name {
+  font-size: 21px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.place-state {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13px;
+  color: #f0f0f0;
+}
+
+.pin-img {
+  width: 14px;
+  height: 14px;
+}
+
+/* Price label shown on each destination card */
+.price-tag {
+  background-color: #ffffff;
+  color: #222233;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 6px 14px;
+  border-radius: 20px;
+}
