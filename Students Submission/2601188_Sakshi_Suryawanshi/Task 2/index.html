@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Portal</title>
+    <!-- stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- sidebar + main -->
+    <div class="wrap">
+      <!-- left menu -->
+      <aside class="side">
+        <div class="brand">
+          <img src="Assets/17.png" alt="Logo" class="brand-img" />
+          <span>Student<br />Portal</span>
+        </div>
+
+        <nav class="nav-box">
+          <a href="#" class="nav-btn active">
+            <img src="Assets/13.png" alt="Dashboard" class="ico" />
+            <span>Dashboard</span>
+          </a>
+          <a href="#" class="nav-btn">
+            <img src="Assets/12.png" alt="Assignments" class="ico" />
+            <span>Assignments</span>
+          </a>
+          <a href="#" class="nav-btn">
+            <img src="Assets/11.png" alt="Courses" class="ico" />
+            <span>Courses</span>
+          </a>
+          <a href="#" class="nav-btn">
+            <img src="Assets/10.png" alt="Progress" class="ico" />
+            <span>Progress</span>
+          </a>
+          <a href="#" class="nav-btn">
+            <img src="Assets/09.png" alt="Profile" class="ico" />
+            <span>Profile</span>
+          </a>
+        </nav>
+
+        <div class="logout-area">
+          <a href="#" class="nav-btn">
+            <img src="Assets/08.png" alt="Logout" class="ico" />
+            <span>Logout</span>
+          </a>
+        </div>
+      </aside>
+
+      <!-- right side -->
+      <div class="main-col">
+        <!-- header -->
+        <header class="top-bar">
+          <h1>Dashboard</h1>
+          <div class="top-info">
+            <img src="Assets/16.png" alt="Notifications" class="bell" />
+            <div class="user-box">
+              <img src="Assets/15.png" alt="User" class="user-pic" />
+              <span>Prathmesh</span>
+            </div>
+          </div>
+        </header>
+
+        <main class="content">
+          <!-- welcome-->
+          <section class="welcome">
+            <div>
+              <h2>Welcome Back, Prathmesh! 👋</h2>
+              <p>
+                Continue your learning journey and complete your pending
+                assignments.
+              </p>
+            </div>
+            <img
+              src="Assets/18.png"
+              alt="Banner illustration"
+              class="welcome-img"
+            />
+          </section>
+
+          <!-- stats row -->
+          <section class="stat-row">
+            <div class="stat-card box-purple">
+              <img src="Assets/04.png" alt="Courses" class="stat-ico" />
+              <div>
+                <h3>3</h3>
+                <p>Courses</p>
+              </div>
+            </div>
+
+            <div class="stat-card box-green">
+              <img src="Assets/03.png" alt="Assignments" class="stat-ico" />
+              <div>
+                <h3>12</h3>
+                <p>Assignments</p>
+              </div>
+            </div>
+
+            <div class="stat-card box-yellow">
+              <img src="Assets/02.png" alt="Progress" class="stat-ico" />
+              <div>
+                <h3>78%</h3>
+                <p>Progress</p>
+              </div>
+            </div>
+
+            <div class="stat-card box-pink">
+              <img src="Assets/01.png" alt="Due this week" class="stat-ico" />
+              <div>
+                <h3>5</h3>
+                <p>Due This Week</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- courses and assignments -->
+          <section class="grid-2">
+            <!-- courses -->
+            <div class="box">
+              <h2>Your Courses</h2>
+
+              <div class="list-item">
+                <img src="Assets/07.png" alt="Web Dev" class="course-ico" />
+                <div class="item-text">
+                  <div class="item-top">
+                    <strong>Web Development</strong>
+                    <span>80%</span>
+                  </div>
+                  <small>HTML, CSS, JavaScript</small>
+                  <div class="prog-bg">
+                    <div class="prog-fill" style="width: 80%"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="list-item">
+                <img src="Assets/06.png" alt="Python" class="course-ico" />
+                <div class="item-text">
+                  <div class="item-top">
+                    <strong>Python Programming</strong>
+                    <span>70%</span>
+                  </div>
+                  <small>Basics to Advanced</small>
+                  <div class="prog-bg">
+                    <div class="prog-fill" style="width: 70%"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="list-item">
+                <img src="Assets/05.png" alt="DBMS" class="course-ico" />
+                <div class="item-text">
+                  <div class="item-top">
+                    <strong>Database Systems</strong>
+                    <span>85%</span>
+                  </div>
+                  <small>SQL, Normalization, Queries</small>
+                  <div class="prog-bg">
+                    <div class="prog-fill" style="width: 85%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- assignments -->
+            <div class="box">
+              <h2>Upcoming Assignments</h2>
+
+              <div class="list-item">
+                <img src="Assets/14.png" alt="Assignment" class="file-ico" />
+                <div class="item-text">
+                  <strong>Create a Responsive Landing Page</strong>
+                  <small>Due: 20 Nov 2026</small>
+                </div>
+                <span class="tag">Pending</span>
+              </div>
+
+              <div class="list-item">
+                <img src="Assets/14.png" alt="Assignment" class="file-ico" />
+                <div class="item-text">
+                  <strong>Array Problem Set</strong>
+                  <small>Due: 22 Nov 2026</small>
+                </div>
+                <span class="tag">Pending</span>
+              </div>
+
+              <div class="list-item">
+                <img src="Assets/14.png" alt="Assignment" class="file-ico" />
+                <div class="item-text">
+                  <strong>DBMS SQL Queries</strong>
+                  <small>Due: 25 Nov 2026</small>
+                </div>
+                <span class="tag">Pending</span>
+              </div>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>
