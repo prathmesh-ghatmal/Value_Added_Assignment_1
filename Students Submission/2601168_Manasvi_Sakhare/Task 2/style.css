@@ -1,0 +1,579 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f8f8fc;
+    color: #17172b;
+}
+
+.portal-layout {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+}
+
+
+/* ------------------------------
+   Left Navigation
+------------------------------ */
+
+.side-navigation {
+    width: 18.7%;
+    min-width: 210px;
+    background: #211d50;
+    color: #ffffff;
+    padding: 24px 13px;
+    display: flex;
+    flex-direction: column;
+}
+
+.brand-section {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 8px 12px;
+    margin-bottom: 48px;
+}
+
+.brand-section img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.brand-section h2 {
+    font-size: 19px;
+    line-height: 1.2;
+}
+
+.navigation-links {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 17px;
+    border-radius: 10px;
+    color: #ffffff;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background 0.25s ease;
+}
+
+.nav-link img {
+    width: 23px;
+    height: 23px;
+    object-fit: contain;
+}
+
+.nav-link:hover {
+    background: #39316e;
+}
+
+.nav-link.selected {
+    background: #6844d6;
+}
+
+.signout-section {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 32px 5px 0;
+    padding: 25px 10px;
+    border-top: 1px solid #514b7c;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.signout-section img {
+    width: 23px;
+    height: 23px;
+    object-fit: contain;
+}
+
+
+/* ------------------------------
+   Main Dashboard
+------------------------------ */
+
+.dashboard-area {
+    flex: 1;
+    min-width: 0;
+    background: #ffffff;
+}
+
+.page-header {
+    height: 94px;
+    padding: 0 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e9e9f0;
+}
+
+.page-header h1 {
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.user-details {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.notification-icon {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+    margin-right: 30px;
+}
+
+.user-avatar {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.dropdown-arrow {
+    font-size: 25px;
+    color: #514b7c;
+    margin-left: 3px;
+}
+
+
+/* ------------------------------
+   Dashboard Content
+------------------------------ */
+
+.dashboard-body {
+    padding: 32px;
+}
+
+
+/* Welcome Banner */
+
+.greeting-card {
+    min-height: 255px;
+    background: #eee9ff;
+    border-radius: 15px;
+    padding: 32px 40px;
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+.greeting-text h2 {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.greeting-text p {
+    font-size: 20px;
+    line-height: 1.7;
+    color: #62627c;
+}
+
+.greeting-card > img {
+    width: 36%;
+    max-width: 440px;
+    height: 210px;
+    object-fit: contain;
+}
+
+
+/* ------------------------------
+   Statistics
+------------------------------ */
+
+.overview-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.overview-card {
+    min-height: 125px;
+    border-radius: 15px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.overview-card img {
+    width: 52px;
+    height: 52px;
+    object-fit: contain;
+}
+
+.overview-card h2 {
+    font-size: 29px;
+    margin-bottom: 4px;
+}
+
+.overview-card p {
+    font-size: 17px;
+}
+
+.courses-card {
+    background: #eee9ff;
+}
+
+.assignments-card {
+    background: #e2f7ec;
+}
+
+.progress-card {
+    background: #fff4dc;
+}
+
+.deadline-card {
+    background: #ffe8ee;
+}
+
+
+/* ------------------------------
+   Lower Information Panels
+------------------------------ */
+
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.information-panel {
+    border: 1px solid #e7e5f2;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 3px 7px rgba(30, 25, 70, 0.06);
+    min-width: 0;
+}
+
+.information-panel > h2 {
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+
+/* ------------------------------
+   Course Details
+------------------------------ */
+
+.course-entry {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    padding: 15px 5px;
+}
+
+.course-entry > img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.course-description {
+    flex: 1;
+    min-width: 0;
+}
+
+.course-description h3 {
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.course-description p {
+    font-size: 14px;
+    color: #696982;
+}
+
+.completion-info {
+    width: 30%;
+    text-align: right;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.completion-track {
+    width: 100%;
+    height: 12px;
+    background: #e5e4f1;
+    border-radius: 20px;
+    margin-top: 9px;
+    overflow: hidden;
+}
+
+.completion-fill {
+    height: 100%;
+    background: #6741d9;
+    border-radius: 20px;
+}
+
+.fill-80 {
+    width: 80%;
+}
+
+.fill-70 {
+    width: 70%;
+}
+
+.fill-85 {
+    width: 85%;
+}
+
+
+/* ------------------------------
+   Assignment Details
+------------------------------ */
+
+.task-entry {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 17px 5px;
+    border-bottom: 1px solid #eeeeF5;
+}
+
+.task-entry:last-child {
+    border-bottom: none;
+}
+
+.task-entry > img {
+    width: 34px;
+    height: 34px;
+    object-fit: contain;
+}
+
+.task-description {
+    flex: 1;
+    min-width: 0;
+}
+
+.task-description h3 {
+    font-size: 16px;
+    margin-bottom: 7px;
+}
+
+.task-description p {
+    font-size: 14px;
+    color: #696982;
+}
+
+.status-label {
+    background: #ffe2e9;
+    color: #e94b6b;
+    padding: 8px 13px;
+    border-radius: 8px;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+
+/* ------------------------------
+   Responsive Layout
+------------------------------ */
+
+@media (max-width: 1100px) {
+
+    .side-navigation {
+        width: 210px;
+    }
+
+    .dashboard-body {
+        padding: 22px;
+    }
+
+    .overview-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .greeting-text h2 {
+        font-size: 27px;
+    }
+
+    .greeting-text p {
+        font-size: 16px;
+    }
+
+    .details-grid {
+        gap: 18px;
+    }
+
+    .information-panel {
+        padding: 18px;
+    }
+}
+
+
+@media (max-width: 750px) {
+
+    .portal-layout {
+        flex-direction: column;
+    }
+
+    .side-navigation {
+        width: 100%;
+        min-width: 0;
+        padding: 12px;
+    }
+
+    .brand-section {
+        margin-bottom: 15px;
+    }
+
+    .navigation-links {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .nav-link {
+        padding: 10px;
+        font-size: 12px;
+        gap: 7px;
+    }
+
+    .nav-link img {
+        width: 18px;
+        height: 18px;
+    }
+
+    .signout-section {
+        margin-top: 10px;
+        padding: 12px;
+    }
+
+    .page-header {
+        height: 75px;
+        padding: 0 18px;
+    }
+
+    .page-header h1 {
+        font-size: 23px;
+    }
+
+    .user-details {
+        gap: 8px;
+        font-size: 14px;
+    }
+
+    .notification-icon {
+        margin-right: 5px;
+    }
+
+    .user-avatar {
+        width: 35px;
+        height: 35px;
+    }
+
+    .dashboard-body {
+        padding: 16px;
+    }
+
+    .greeting-card {
+        min-height: 180px;
+        padding: 20px;
+    }
+
+    .greeting-text h2 {
+        font-size: 21px;
+    }
+
+    .greeting-text p {
+        font-size: 13px;
+    }
+
+    .greeting-card > img {
+        width: 35%;
+        height: 120px;
+    }
+
+    .overview-grid {
+        gap: 12px;
+    }
+
+    .overview-card {
+        padding: 12px;
+        min-height: 95px;
+        gap: 10px;
+    }
+
+    .overview-card img {
+        width: 35px;
+        height: 35px;
+    }
+
+    .overview-card h2 {
+        font-size: 21px;
+    }
+
+    .overview-card p {
+        font-size: 12px;
+    }
+
+    .details-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+@media (max-width: 430px) {
+
+    .navigation-links {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .greeting-card > img {
+        display: none;
+    }
+
+    .overview-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .course-entry {
+        gap: 10px;
+    }
+
+    .course-entry > img {
+        width: 38px;
+        height: 38px;
+    }
+
+    .course-description h3,
+    .task-description h3 {
+        font-size: 13px;
+    }
+
+    .course-description p,
+    .task-description p {
+        font-size: 11px;
+    }
+
+    .completion-info {
+        width: 23%;
+        font-size: 12px;
+    }
+
+    .status-label {
+        font-size: 10px;
+        padding: 6px;
+    }
+}
