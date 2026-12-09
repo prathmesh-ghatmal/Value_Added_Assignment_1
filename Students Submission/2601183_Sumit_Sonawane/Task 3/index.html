@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Skilli Travel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="home">
+    <div class="header-inner">
+      <a class="brand" href="#home"><img src="../../../Task%203/Assets/04.png" alt=""><span>Skilli Travel</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#home" aria-current="page">Home</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#destinations">Packages</a>
+        <a href="#about">About</a>
+        <a href="#booking">Contact</a>
+      </nav>
+      <a class="button" href="#booking">Book Now</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="about" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <h1 id="hero-title">Explore the World<br>with Skilli Travel</h1>
+        <p>Discover amazing destinations, curated travel packages, and unforgettable experiences.</p>
+        <div class="actions">
+          <a class="button" href="#destinations">Explore Packages <span aria-hidden="true">→</span></a>
+          <a class="button outline" href="#booking">Contact Us</a>
+        </div>
+      </div>
+    </section>
+
+    <form class="booking" id="booking" action="#destinations" aria-label="Find a trip">
+      <label class="field">
+        <img src="../../../Task%203/Assets/03.png" alt="">
+        <span><strong>Destination</strong>
+          <select aria-label="Destination">
+            <option value="">Where to go?</option>
+            <option>Lonavala</option>
+            <option>Goa</option>
+            <option>Manali</option>
+          </select>
+        </span>
+      </label>
+      <label class="field">
+        <img src="../../../Task%203/Assets/02.png" alt="">
+        <span><strong>Travel Date</strong><input type="text" aria-label="Travel Date" placeholder="Select date"></span>
+      </label>
+      <label class="field">
+        <img src="../../../Task%203/Assets/01.png" alt="">
+        <span><strong>Travelers</strong>
+          <select aria-label="Travelers">
+            <option>1 Traveler</option>
+            <option>2 Travelers</option>
+            <option>3 Travelers</option>
+            <option>4 Travelers</option>
+          </select>
+        </span>
+      </label>
+      <button class="button" type="submit"><img src="../../../Task%203/Assets/05.png" alt=""> Search</button>
+    </form>
+
+    <section class="destinations" id="destinations" aria-labelledby="destinations-title">
+      <h2 id="destinations-title">Popular Destinations</h2>
+      <div class="destination-grid">
+        <article class="destination" id="lonavala">
+          <img src="../../../Task%203/Assets/08.png" alt="" class="destination-photo">
+          <div class="destination-info">
+            <div><h3>Lonavala</h3><p><img src="../../../Task%203/Assets/06.png" alt=""> Maharashtra</p></div>
+            <span class="price">₹4,999</span>
+          </div>
+        </article>
+        <article class="destination" id="goa">
+          <img src="../../../Task%203/Assets/10.png" alt="" class="destination-photo">
+          <div class="destination-info">
+            <div><h3>Goa</h3><p><img src="../../../Task%203/Assets/06.png" alt=""> India</p></div>
+            <span class="price">₹8,999</span>
+          </div>
+        </article>
+        <article class="destination" id="manali">
+          <img src="../../../Task%203/Assets/09.png" alt="" class="destination-photo">
+          <div class="destination-info">
+            <div><h3>Manali</h3><p><img src="../../../Task%203/Assets/06.png" alt=""> Himachal Pradesh</p></div>
+            <span class="price">₹12,999</span>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

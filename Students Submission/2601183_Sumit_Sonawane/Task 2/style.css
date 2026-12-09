@@ -1,0 +1,132 @@
+:root {
+  color: #10142e;
+  background: #fafafd;
+  font: 16px/1.45 "Segoe UI", Arial, sans-serif;
+  --muted: #505a7a;
+  --line: #e2e1ef;
+  --purple: #613fd0;
+}
+
+* { box-sizing: border-box; }
+body, h1, h2, h3, p { margin: 0; }
+img { display: block; object-fit: contain; }
+a { color: inherit; text-decoration: none; }
+a:focus-visible { outline: 3px solid #b9a7ff; outline-offset: 3px; }
+
+.portal { display: grid; grid-template-columns: clamp(200px, 18.7vw, 300px) minmax(0, 1fr); min-height: 100vh; }
+.sidebar { padding: 30px 13px; background: #20214a; color: #faf9ff; }
+.brand { display: flex; align-items: center; gap: 23px; margin: 0 25px 54px; font-size: 29px; font-weight: 750; line-height: 1.13; }
+.brand img { width: 65px; height: 55px; }
+.sidebar nav { display: grid; gap: 5px; }
+.sidebar nav a, .logout {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  min-height: 66px;
+  padding: 10px 25px;
+  border-radius: 13px;
+  font-size: 21px;
+  font-weight: 600;
+}
+.sidebar nav img, .logout img { flex: 0 0 28px; width: 28px; height: 29px; }
+.sidebar nav a[aria-current], .sidebar nav a:hover { background: #6548c4; }
+.logout { margin: 25px 17px 0; padding: 26px 8px 10px; border-top: 1px solid #666398; border-radius: 0; }
+
+.topbar {
+  min-height: 94px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 12px clamp(18px, 2.15vw, 34px);
+  border-bottom: 1px solid var(--line);
+}
+.topbar h1 { font-size: clamp(28px, 2.5vw, 39px); letter-spacing: -.03em; }
+.account { display: flex; align-items: center; gap: 15px; font-size: 22px; font-weight: 650; }
+.notification { width: 35px; height: 39px; margin-right: clamp(4px, 2.25vw, 35px); }
+.avatar { width: 54px; height: 54px; }
+.chevron { width: 11px; height: 11px; border: solid var(--muted); border-width: 0 3px 3px 0; transform: translateY(-3px) rotate(45deg); }
+
+main { padding: 31px clamp(16px, 1.15vw, 22px) 45px clamp(18px, 2.15vw, 34px); }
+.welcome {
+  min-height: 258px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.38fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 14px;
+  padding: 0 18px 0 clamp(24px, 2.7vw, 42px);
+  background: #ece8fc;
+  border-radius: 18px;
+}
+.welcome h2 { font-size: clamp(25px, 2.75vw, 43px); letter-spacing: -.035em; line-height: 1.16; }
+.welcome p { max-width: 620px; margin-top: 13px; color: var(--muted); font-size: clamp(17px, 1.65vw, 26px); }
+.welcome img { width: 100%; }
+
+.statistics, .panels { display: grid; gap: clamp(14px, 1.9vw, 30px); margin-top: 31px; }
+.statistics { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.stat {
+  display: flex;
+  gap: clamp(10px, 1.7vw, 26px);
+  align-items: center;
+  min-height: 124px;
+  padding: 14px clamp(10px, 1.8vw, 28px);
+  border: 1px solid var(--accent);
+  border-radius: 18px;
+  background: var(--fill);
+}
+.purple { --fill: #eae5fd; --accent: #e0d8ff; }
+.green { --fill: #e1f6e8; --accent: #d1f0df; }
+.yellow { --fill: #fff4dc; --accent: #feebbe; }
+.pink { --fill: #ffe8ee; --accent: #ffd6e2; }
+.stat img { width: clamp(35px, 4vw, 61px); height: clamp(35px, 4vw, 61px); }
+.stat strong { font-size: clamp(24px, 2.4vw, 37px); line-height: 1.1; }
+.stat p { color: #303957; font-size: clamp(15px, 1.36vw, 21px); }
+
+.panels { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.panel { padding: 21px clamp(14px, 1.8vw, 28px) 16px; border: 1px solid var(--line); border-radius: 18px; box-shadow: 0 2px 4px #2a215b13; }
+.panel h2 { font-size: clamp(21px, 1.8vw, 28px); letter-spacing: -.025em; }
+.panel ul { list-style: none; margin: 12px 0 0; padding: 0; }
+.panel li { display: grid; align-items: center; min-height: 90px; gap: clamp(10px, 1.6vw, 25px); border-top: 1px solid var(--line); }
+.panel h3 { font-size: clamp(15px, 1.39vw, 22px); line-height: 1.23; letter-spacing: -.02em; }
+.panel p { color: var(--muted); margin-top: 4px; font-size: clamp(14px, 1.2vw, 19px); }
+/* Keep progress values visible beside each row even when titles wrap. */
+.course { grid-template-columns: 56px minmax(0, 1fr) minmax(70px, 34%); }
+.course > img { width: 55px; height: 56px; }
+.completion { color: #151934; text-align: right; font-weight: 650; font-size: 20px; }
+progress { display: block; appearance: none; width: 100%; height: 13px; margin: 8px 0 4px; overflow: hidden; border: 0; border-radius: 20px; color: var(--purple); background: #e3e1ef; }
+progress::-webkit-progress-bar { background: #e3e1ef; }
+progress::-webkit-progress-value { background: var(--purple); border-radius: 20px; }
+progress::-moz-progress-bar { background: var(--purple); border-radius: 20px; }
+.assignment { grid-template-columns: 48px minmax(0, 1fr) auto; }
+.assignment > img { width: 32px; height: 37px; justify-self: center; }
+.status { padding: 5px 13px; border-radius: 11px; color: #ba183b; background: #ffdee6; font-size: clamp(13px, 1.2vw, 18px); font-weight: 650; }
+
+@media (max-width: 1170px) {
+  .panels { grid-template-columns: 1fr; }
+  .brand { margin-inline: 12px; font-size: 25px; }
+  .brand img { width: 48px; }
+}
+@media (max-width: 900px) {
+  .portal { grid-template-columns: 1fr; }
+  .sidebar { padding: 12px 16px; }
+  .brand { margin: 0 0 10px; }
+  .brand br { display: none; }
+  .brand span { word-spacing: .15em; }
+  .sidebar nav { display: flex; flex-wrap: wrap; }
+  .sidebar nav a { min-height: 43px; padding: 5px 9px; gap: 7px; font-size: 16px; }
+  .sidebar nav img { width: 19px; height: 19px; flex-basis: 19px; }
+  .logout { display: none; }
+}
+@media (max-width: 600px) {
+  .welcome { grid-template-columns: 1fr; padding: 24px; }
+  .welcome img { max-width: 310px; justify-self: center; }
+  .statistics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stat { min-height: 90px; }
+  .account { gap: 7px; font-size: 15px; }
+  .notification { width: 21px; height: 24px; }
+  .avatar { width: 29px; height: 29px; }
+  .course { grid-template-columns: 35px minmax(0, 1fr) minmax(48px, 25%); }
+  .course > img { width: 33px; height: 38px; }
+  .assignment { grid-template-columns: 26px minmax(0, 1fr) auto; }
+  .assignment > img { width: 24px; height: 29px; }
+}

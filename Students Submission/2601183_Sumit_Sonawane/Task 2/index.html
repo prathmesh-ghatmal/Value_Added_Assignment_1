@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Portal | Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="portal" id="dashboard">
+    <aside class="sidebar">
+      <a class="brand" href="#dashboard"><img src="../../../Task%202/Assets/17.png" alt=""><span>Student <br>Portal</span></a>
+      <nav aria-label="Student portal">
+        <a href="#dashboard" aria-current="page"><img src="../../../Task%202/Assets/13.png" alt=""><span>Dashboard</span></a>
+        <a href="#assignments"><img src="../../../Task%202/Assets/12.png" alt=""><span>Assignments</span></a>
+        <a href="#courses"><img src="../../../Task%202/Assets/11.png" alt=""><span>Courses</span></a>
+        <a href="#progress"><img src="../../../Task%202/Assets/10.png" alt=""><span>Progress</span></a>
+        <a href="#profile"><img src="../../../Task%202/Assets/09.png" alt=""><span>Profile</span></a>
+      </nav>
+      <div class="logout"><img src="../../../Task%202/Assets/08.png" alt=""><span>Logout</span></div>
+    </aside>
+
+    <div class="workspace">
+      <header class="topbar">
+        <h1>Dashboard</h1>
+        <div class="account" id="profile">
+          <img src="../../../Task%202/Assets/16.png" alt="" class="notification">
+          <img src="../../../Task%202/Assets/15.png" alt="" class="avatar">
+          <span>Prathmesh</span><span class="chevron" aria-hidden="true"></span>
+        </div>
+      </header>
+
+      <main>
+        <section class="welcome" aria-labelledby="welcome-title">
+          <div>
+            <h2 id="welcome-title">Welcome Back, Prathmesh! <span aria-hidden="true">👋</span></h2>
+            <p>Continue your learning journey and complete your pending assignments.</p>
+          </div>
+          <img src="../../../Task%202/Assets/18.png" alt="">
+        </section>
+
+        <section id="progress" aria-label="Progress summary">
+          <div class="statistics">
+            <div class="stat purple"><img src="../../../Task%202/Assets/04.png" alt=""><div><strong>3</strong><p>Courses</p></div></div>
+            <div class="stat green"><img src="../../../Task%202/Assets/03.png" alt=""><div><strong>12</strong><p>Assignments</p></div></div>
+            <div class="stat yellow"><img src="../../../Task%202/Assets/02.png" alt=""><div><strong>78%</strong><p>Progress</p></div></div>
+            <div class="stat pink"><img src="../../../Task%202/Assets/01.png" alt=""><div><strong>5</strong><p>Due This Week</p></div></div>
+          </div>
+        </section>
+
+        <div class="panels">
+          <section class="panel" id="courses">
+            <h2>Your Courses</h2>
+            <ul>
+          <li class="course">
+            <img src="../../../Task%202/Assets/07.png" alt="">
+            <div><h3>Web Development</h3><p>HTML, CSS, JavaScript</p></div>
+            <div class="completion"><span>80%</span><progress value="80" max="100" aria-label="Web Development progress">80%</progress></div>
+          </li>
+          <li class="course">
+            <img src="../../../Task%202/Assets/06.png" alt="">
+            <div><h3>Python Programming</h3><p>Basics to Advanced</p></div>
+            <div class="completion"><span>70%</span><progress value="70" max="100" aria-label="Python Programming progress">70%</progress></div>
+          </li>
+          <li class="course">
+            <img src="../../../Task%202/Assets/05.png" alt="">
+            <div><h3>Database Systems</h3><p>SQL, Normalization, Queries</p></div>
+            <div class="completion"><span>85%</span><progress value="85" max="100" aria-label="Database Systems progress">85%</progress></div>
+          </li>
+            </ul>
+          </section>
+
+          <section class="panel" id="assignments">
+            <h2>Upcoming Assignments</h2>
+            <ul>
+          <li class="assignment">
+            <img src="../../../Task%202/Assets/14.png" alt="">
+            <div><h3>Create a Responsive Landing Page</h3><p>Due: <time datetime="2026-11-20">20 Nov 2026</time></p></div>
+            <span class="status">Pending</span>
+          </li>
+          <li class="assignment">
+            <img src="../../../Task%202/Assets/14.png" alt="">
+            <div><h3>Array Problem Set</h3><p>Due: <time datetime="2026-11-22">22 Nov 2026</time></p></div>
+            <span class="status">Pending</span>
+          </li>
+          <li class="assignment">
+            <img src="../../../Task%202/Assets/14.png" alt="">
+            <div><h3>DBMS SQL Queries</h3><p>Due: <time datetime="2026-11-25">25 Nov 2026</time></p></div>
+            <span class="status">Pending</span>
+          </li>
+            </ul>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
