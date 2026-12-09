@@ -1,0 +1,151 @@
+/* Basic Styling */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: white;
+}
+
+.navbar h2 {
+    color: #141415;
+    font-size: 25px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: black;
+    margin: 15px;
+    font-size: 16px;
+}
+
+.menu a:hover {
+    color: #612dc5;
+}
+
+
+/* Buttons */
+button {
+    background-color: #612dc5;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #49209b;
+}
+
+.view {
+    background-color: white;
+    color: #612dc5;
+    border: 1px solid #612dc5;
+    margin-left: 10px;
+}
+
+
+/* Main Section */
+.main {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px;
+    background-color: #f7f4ff;
+}
+
+.content {
+    width: 50%;
+}
+
+.content h1 {
+    font-size: 40px;
+    line-height: 1.4;
+    color: #222;
+}
+
+.content h1 span {
+    color: #612dc5;
+}
+
+.content p {
+    font-size: 17px;
+    line-height: 1.6;
+    color: gray;
+    margin-bottom: 25px;
+}
+
+
+/* Student Image */
+.image {
+    width: 40%;
+    text-align: center;
+}
+
+.image img {
+    width: 100%;
+    max-width: 400px;
+    height: 350px;
+    object-fit: contain;
+}
+
+
+/* Feature Section */
+.features {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 40px;
+    background-color: white;
+    gap: 20px;
+}
+
+.box {
+    width: 28%;
+    text-align: center;
+    padding: 25px 15px;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    background-color: white;
+    transition: 0.3s;
+}
+
+.box img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    cursor: pointer;
+}
+
+.box a {
+    text-decoration: none;
+}
+
+.box h3 {
+    color: #612dc5;
+    font-size: 20px;
+}
+
+.box p {
+    color: gray;
+    font-size: 15px;
+}
+
+.box:hover {
+    border-color: #612dc5;
+    background-color: #f7f4ff;
+    transform: translateY(-5px);
+}
+
+
