@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DSA Tracker - Practice DSA, Track Progress</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Navigation Bar: uses a centered container with flexbox to separate brand, nav links, and CTA -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <!-- Brand identity combining the graduation cap icon and app name -->
+            <a href="#" class="logo">
+                <img src="Assets/04.png" alt="DSA Tracker Logo" class="logo-icon">
+                <span class="logo-text">DSA Tracker</span>
+            </a>
+
+            <!-- Primary site navigation with an active underline indicator on Home -->
+            <nav class="nav-links" aria-label="Primary Navigation">
+                <a href="#" class="nav-link active">Home</a>
+                <a href="#" class="nav-link">Problems</a>
+                <a href="#" class="nav-link">Leaderboard</a>
+                <a href="#" class="nav-link">About</a>
+            </nav>
+
+            <!-- Primary header call-to-action button -->
+            <a href="#" class="btn btn-primary nav-cta">Get Started</a>
+        </div>
+    </header>
+
+    <!-- Main page content divided into the Hero band and Features band -->
+    <main>
+        <!-- Hero Section: two-column layout placing value proposition on the left and illustration on the right -->
+        <section class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        Practice DSA<br>
+                        Track Progress<br>
+                        Become <span class="highlight">Job Ready</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Solve daily coding problems, track your progress,
+                        and build a strong DSA foundation.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#" class="btn btn-primary btn-lg">
+                            Start Practicing <span class="arrow" aria-hidden="true">&rarr;</span>
+                        </a>
+                        <a href="#" class="btn btn-outline btn-lg">View Problems</a>
+                    </div>
+                </div>
+
+                <div class="hero-illustration">
+                    <img src="Assets/05.png" alt="Developer practicing coding problems on a laptop">
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section: three-column grid showcasing core platform capabilities -->
+        <section class="features-section">
+            <div class="container features-grid">
+                <!-- Feature Card 1: Daily Challenges -->
+                <article class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <img src="Assets/03.png" alt="Target icon representing daily challenges" class="feature-icon">
+                    </div>
+                    <h2 class="feature-title">Daily Challenges</h2>
+                    <p class="feature-description">Solve a new problem every day</p>
+                </article>
+
+                <!-- Feature Card 2: Track Progress -->
+                <article class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <img src="Assets/02.png" alt="Bar chart icon representing progress tracking" class="feature-icon">
+                    </div>
+                    <h2 class="feature-title">Track Progress</h2>
+                    <p class="feature-description">See your improvement over time</p>
+                </article>
+
+                <!-- Feature Card 3: Leaderboard -->
+                <article class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <img src="Assets/01.png" alt="Trophy icon representing leaderboard rankings" class="feature-icon">
+                    </div>
+                    <h2 class="feature-title">Leaderboard</h2>
+                    <p class="feature-description">Compete with your peers</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>

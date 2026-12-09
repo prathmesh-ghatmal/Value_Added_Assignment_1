@@ -1,0 +1,335 @@
+/* Design tokens stored in :root so brand colors, text shades, and shadows stay consistent across components */
+:root {
+    --primary-purple: #632ee6;
+    --primary-purple-hover: #5222cc;
+    --outline-border: #8e6ae8;
+    --text-dark: #161626;
+    --text-muted: #55586b;
+    --nav-text: #45485a;
+    --bg-white: #ffffff;
+    --bg-features: #f6f6fb;
+    --border-subtle: #ececf4;
+    --card-shadow: 0 6px 22px rgba(22, 22, 38, 0.05);
+    --card-shadow-hover: 0 10px 28px rgba(99, 46, 230, 0.1);
+}
+
+/* Global reset to ensure predictable box sizing and remove default browser spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--text-dark);
+    background-color: var(--bg-features);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Shared centered layout wrapper that constrains content width on large displays */
+.container {
+    width: 100%;
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+/* ---------------- Navbar Styles ---------------- */
+.navbar {
+    background-color: var(--bg-white);
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 76px;
+}
+
+.logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    text-decoration: none;
+    color: var(--text-dark);
+}
+
+/* Asset 04.png has generous transparent padding around the cap, so negative margins crop the extra space visually */
+.logo-icon {
+    width: 66px;
+    height: auto;
+    display: block;
+    margin-left: -14px;
+    margin-right: -6px;
+}
+
+.logo-text {
+    font-size: 1.35rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+    height: 100%;
+}
+
+/* Align nav links vertically while anchoring the active underline to the bottom border of the navbar */
+.nav-link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    height: 100%;
+    padding: 0 4px;
+    text-decoration: none;
+    font-size: 0.98rem;
+    font-weight: 500;
+    color: var(--nav-text);
+    transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+    color: var(--primary-purple);
+}
+
+.nav-link.active {
+    color: var(--primary-purple);
+    font-weight: 600;
+}
+
+/* Pseudo-element creates the bottom accent bar without shifting text vertical alignment */
+.nav-link.active::after {
+    content: "";
+    position: absolute;
+    left: -6px;
+    right: -6px;
+    bottom: 0;
+    height: 3px;
+    background-color: var(--primary-purple);
+    border-radius: 3px 3px 0 0;
+}
+
+/* ---------------- Shared Button Styles ---------------- */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: var(--primary-purple);
+    color: var(--bg-white);
+    border: 1.5px solid var(--primary-purple);
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-purple-hover);
+    border-color: var(--primary-purple-hover);
+    transform: translateY(-1px);
+}
+
+.nav-cta {
+    padding: 9px 20px;
+    font-size: 0.92rem;
+}
+
+.btn-lg {
+    padding: 13px 26px;
+    font-size: 0.98rem;
+}
+
+.btn-outline {
+    background-color: var(--bg-white);
+    color: #24194d;
+    border: 1.5px solid var(--outline-border);
+}
+
+.btn-outline:hover {
+    border-color: var(--primary-purple);
+    color: var(--primary-purple);
+    background-color: #faf8ff;
+    transform: translateY(-1px);
+}
+
+/* ---------------- Hero Section ---------------- */
+/* Pure white hero backdrop creates a clean split above the tinted features band */
+.hero-section {
+    background-color: var(--bg-white);
+    border-bottom: 1px solid var(--border-subtle);
+    padding: 50px 0 56px;
+}
+
+.hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 48px;
+}
+
+.hero-content {
+    flex: 1 1 52%;
+    max-width: 560px;
+}
+
+.hero-title {
+    font-size: 3.15rem;
+    font-weight: 800;
+    line-height: 1.16;
+    letter-spacing: -0.025em;
+    color: var(--text-dark);
+    margin-bottom: 20px;
+}
+
+.hero-title .highlight {
+    color: var(--primary-purple);
+}
+
+.hero-subtitle {
+    font-size: 1.08rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+    max-width: 440px;
+    margin-bottom: 32px;
+}
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.hero-actions .btn-primary {
+    box-shadow: 0 6px 18px rgba(99, 46, 230, 0.24);
+}
+
+.arrow {
+    font-size: 1.1rem;
+    line-height: 1;
+}
+
+.hero-illustration {
+    flex: 1 1 50%;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.hero-illustration img {
+    width: 100%;
+    max-width: 520px;
+    height: auto;
+    display: block;
+}
+
+/* ---------------- Features Section ---------------- */
+.features-section {
+    background-color: var(--bg-features);
+    padding: 44px 0 64px;
+}
+
+/* Equal-width three-column grid keeps all cards aligned across desktop viewports */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.feature-card {
+    background-color: var(--bg-white);
+    border: 1px solid var(--border-subtle);
+    border-radius: 14px;
+    padding: 32px 24px 34px;
+    text-align: center;
+    box-shadow: var(--card-shadow);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--card-shadow-hover);
+}
+
+.feature-icon-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 52px;
+    margin-bottom: 18px;
+}
+
+.feature-icon {
+    height: 48px;
+    width: auto;
+    object-fit: contain;
+    display: block;
+}
+
+.feature-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 8px;
+}
+
+.feature-description {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+}
+
+/* ---------------- Responsive Adjustments ---------------- */
+@media (max-width: 960px) {
+    .hero-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-subtitle {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-actions {
+        justify-content: center;
+    }
+
+    .hero-illustration {
+        justify-content: center;
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 680px) {
+    .container {
+        padding: 0 20px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .hero-title {
+        font-size: 2.3rem;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+}

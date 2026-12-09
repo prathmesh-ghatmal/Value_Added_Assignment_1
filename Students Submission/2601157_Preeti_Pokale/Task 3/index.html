@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skilli Travel - Explore the World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Navigation Bar: balances brand identity, page links, and primary booking button -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <img src="Assets/04.png" alt="Skilli Travel Airplane Logo" class="logo-icon">
+                <span class="logo-text">Skilli Travel</span>
+            </a>
+
+            <nav class="nav-links" aria-label="Primary Navigation">
+                <a href="#" class="nav-link active">Home</a>
+                <a href="#destinations" class="nav-link">Destinations</a>
+                <a href="#packages" class="nav-link">Packages</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <a href="#" class="btn btn-primary nav-cta">Book Now</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Banner: full-bleed sunset photo with left-aligned value proposition and CTAs -->
+        <section class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        Explore the World<br>
+                        with Skilli Travel
+                    </h1>
+                    <p class="hero-subtitle">
+                        Discover amazing destinations, curated travel<br>
+                        packages, and unforgettable experiences.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#packages" class="btn btn-primary btn-hero">
+                            Explore Packages <span class="arrow" aria-hidden="true">&rarr;</span>
+                        </a>
+                        <a href="#contact" class="btn btn-outline-light btn-hero">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Floating Search Bar: overlaps the hero bottom edge using a negative top margin -->
+        <section class="search-section" aria-label="Trip Search">
+            <div class="container">
+                <form class="search-bar" action="#" method="get">
+                    <div class="search-field">
+                        <img src="Assets/03.png" alt="" class="search-icon">
+                        <div class="search-text">
+                            <span class="search-label">Destination</span>
+                            <input type="text" class="search-input" value="Where to go?" aria-label="Destination">
+                        </div>
+                    </div>
+
+                    <div class="search-divider" aria-hidden="true"></div>
+
+                    <div class="search-field">
+                        <img src="Assets/02.png" alt="" class="search-icon">
+                        <div class="search-text">
+                            <span class="search-label">Travel Date</span>
+                            <input type="text" class="search-input" value="Select date" aria-label="Travel Date">
+                        </div>
+                    </div>
+
+                    <div class="search-divider" aria-hidden="true"></div>
+
+                    <div class="search-field">
+                        <img src="Assets/01.png" alt="" class="search-icon">
+                        <div class="search-text">
+                            <span class="search-label">Travelers</span>
+                            <input type="text" class="search-input" value="1 Traveler" aria-label="Travelers">
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary search-btn">
+                        <img src="Assets/05.png" alt="" class="search-btn-icon">
+                        <span>Search</span>
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Popular Destinations Section -->
+        <section id="destinations" class="destinations-section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="heading-line" aria-hidden="true"></span>
+                    <h2 class="section-title">Popular Destinations</h2>
+                    <span class="heading-line" aria-hidden="true"></span>
+                </div>
+
+                <!-- Three-Column Destination Cards Grid -->
+                <div class="destinations-grid">
+                    <!-- Destination 1: Lonavala -->
+                    <article class="destination-card">
+                        <img src="Assets/08.png" alt="Green hills and waterfall in Lonavala" class="destination-img">
+                        <div class="destination-overlay">
+                            <div class="destination-info">
+                                <h3 class="destination-name">Lonavala</h3>
+                                <p class="destination-location">
+                                    <img src="Assets/06.png" alt="" class="location-pin">
+                                    <span>Maharashtra</span>
+                                </p>
+                            </div>
+                            <span class="price-badge">&#8377;4,999</span>
+                        </div>
+                    </article>
+
+                    <!-- Destination 2: Goa -->
+                    <article class="destination-card">
+                        <img src="Assets/10.png" alt="Sunset palm beach in Goa" class="destination-img">
+                        <div class="destination-overlay">
+                            <div class="destination-info">
+                                <h3 class="destination-name">Goa</h3>
+                                <p class="destination-location">
+                                    <img src="Assets/06.png" alt="" class="location-pin">
+                                    <span>India</span>
+                                </p>
+                            </div>
+                            <span class="price-badge">&#8377;8,999</span>
+                        </div>
+                    </article>
+
+                    <!-- Destination 3: Manali -->
+                    <article class="destination-card">
+                        <img src="Assets/09.png" alt="Snow-capped mountain peaks in Manali" class="destination-img">
+                        <div class="destination-overlay">
+                            <div class="destination-info">
+                                <h3 class="destination-name">Manali</h3>
+                                <p class="destination-location">
+                                    <img src="Assets/06.png" alt="" class="location-pin">
+                                    <span>Himachal Pradesh</span>
+                                </p>
+                            </div>
+                            <span class="price-badge">&#8377;12,999</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
