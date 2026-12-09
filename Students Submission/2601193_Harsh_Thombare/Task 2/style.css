@@ -1,0 +1,415 @@
+/* Reset: removes the default spacing the browser adds
+   box-sizing makes padding and border stay inside the width I set */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body: sets the font, page background and default text colour */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fdfdff;
+    color: #15152f;
+}
+
+/* Container: flex puts the sidebar and main content side by side
+   height 100vh makes it exactly as tall as the screen */
+.container {
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* ---------- SIDEBAR ---------- */
+
+/* Sidebar: dark purple panel on the left side */
+.sidebar {
+    width: 18.7%;
+    min-width: 220px;
+    height: 100vh;
+    background: linear-gradient(160deg, #202047, #25254f);
+    padding: 20px 13px;
+    color: white;
+}
+
+/* Logo area: image and portal name in one row */
+.portal-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 15px;
+    margin-bottom: 38px;
+}
+
+/* Size of the graduation cap logo */
+.portal-logo img {
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+}
+
+/* "Student Portal" text */
+.portal-logo h2 {
+    font-size: 23px;
+    line-height: 1.2;
+}
+
+/* Menu: flex with column direction stacks the links one below another */
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* Each menu link: icon and text in one row with rounded corners */
+.menu-item {
+    height: 57px;
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    padding: 0 20px;
+    border-radius: 13px;
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+/* Size of the small icons in the menu */
+.menu-item img {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+}
+
+/* Active link: purple background so the current page stands out */
+.menu-item.active {
+    background: linear-gradient(135deg, #704bdc, #6040c5);
+}
+
+/* Divider: thin line between the menu links and Logout */
+.menu-divider {
+    height: 1px;
+    background-color: #7777a5;
+    margin: 9px 17px 10px;
+}
+
+/* ---------- MAIN CONTENT ---------- */
+
+/* Main content: takes all the space left after the sidebar (flex: 1) */
+.main-content {
+    flex: 1;
+    min-width: 0;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* Top bar: title on the left and user info on the right
+   space-between pushes the two parts to opposite ends */
+.topbar {
+    height: 65px;
+    padding: 0 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #e6e5f1;
+    background-color: white;
+}
+
+/* "Dashboard" heading */
+.topbar h1 {
+    font-size: 30px;
+}
+
+/* Notification bell and profile kept together on the right */
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+/* Size of the bell icon */
+.notification-icon {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+}
+
+/* Profile picture, name and arrow in one row */
+.profile-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+/* Size of the profile picture */
+.profile-info img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+/* Small dropdown arrow next to the name */
+.dropdown {
+    font-size: 23px;
+    color: #555577;
+}
+
+/* ---------- WELCOME BANNER ---------- */
+
+/* Banner: light purple box with text on the left and picture on the right */
+.welcome-banner {
+    height: 145px;
+    margin: 15px 25px;
+    padding: 15px 30px;
+    border-radius: 17px;
+    background: linear-gradient(110deg, #eee9ff, #f0edff);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Text part of the banner */
+.welcome-text {
+    width: 62%;
+}
+
+/* "Welcome Back" heading (nowrap keeps it on one line) */
+.welcome-text h2 {
+    font-size: 29px;
+    margin-bottom: 8px;
+    white-space: nowrap;
+}
+
+/* Small message below the heading */
+.welcome-text p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #555d7c;
+    max-width: 600px;
+}
+
+/* Illustration on the right side of the banner */
+.welcome-banner img {
+    width: 35%;
+    height: 125px;
+    object-fit: contain;
+}
+
+/* ---------- STATISTICS CARDS ---------- */
+
+/* Row that holds the four cards */
+.statistics {
+    display: flex;
+    gap: 18px;
+    margin: 0 25px 15px;
+}
+
+/* Common style for all four cards
+   flex: 1 gives every card the same width */
+.stat-card {
+    flex: 1;
+    min-width: 0;
+    height: 85px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    padding: 12px;
+    border: 1px solid transparent;
+}
+
+/* Icon inside each card */
+.stat-card img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+/* Big number (3, 12, 78%, 5) */
+.stat-card h2 {
+    font-size: 27px;
+    margin-bottom: 3px;
+}
+
+/* Label below the number */
+.stat-card p {
+    font-size: 16px;
+    color: #414563;
+    white-space: nowrap;
+}
+
+/* Different background and border colour for each card */
+.purple {
+    background-color: #eeeaff;
+    border-color: #ded6ff;
+}
+
+.green {
+    background-color: #e5f8ed;
+    border-color: #d0f0df;
+}
+
+.yellow {
+    background-color: #fff6e2;
+    border-color: #ffebc1;
+}
+
+.pink {
+    background-color: #ffeaee;
+    border-color: #ffd9e0;
+}
+
+
+/* ---------- COURSES AND ASSIGNMENTS ---------- */
+
+/* Row that places the two white boxes side by side */
+.dashboard-details {
+    display: flex;
+    gap: 22px;
+    margin: 0 25px;
+}
+
+/* White box style used for both Courses and Assignments
+   box-shadow adds a soft shadow around it */
+.details-card {
+    flex: 1;
+    min-width: 0;
+    height: 260px;
+    padding: 15px 20px;
+    border: 1px solid #e1e0f0;
+    border-radius: 17px;
+    box-shadow: 0 3px 6px rgba(40, 35, 90, 0.08);
+    background-color: white;
+}
+
+/* Heading of each box with a thin line below it */
+.details-card > h2 {
+    font-size: 21px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #eeeef5;
+}
+
+
+/* ----- Courses box ----- */
+
+/* One course row: icon, name and progress in a line */
+.course-item {
+    height: 62px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-bottom: 1px solid #eeeef5;
+}
+
+/* No line below the last course */
+.course-item:last-child {
+    border-bottom: none;
+}
+
+/* Course icon */
+.course-item > img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+/* Course name and topics take the remaining space */
+.course-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.course-info h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.course-info p {
+    font-size: 14px;
+    color: #555d7c;
+}
+
+/* Percentage number placed above the progress bar */
+.course-progress {
+    width: 105px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 7px;
+}
+
+.course-progress span {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* Grey bar that shows the full 100% */
+.progress-bar {
+    width: 100%;
+    height: 9px;
+    background-color: #e5e5f0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Purple part of the bar, its width comes from the style in the HTML */
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #6636d5, #7046df);
+    border-radius: 10px;
+}
+
+
+/* ----- Assignments box ----- */
+
+/* One assignment row: icon, title with date, and status */
+.assignment-item {
+    height: 57px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-bottom: 1px solid #eeeef5;
+}
+
+/* No line below the last assignment */
+.assignment-item:last-child {
+    border-bottom: none;
+}
+
+/* Assignment icon */
+.assignment-item > img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+
+/* Title and due date take the remaining space */
+.assignment-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.assignment-info h3 {
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.assignment-info p {
+    font-size: 14px;
+    color: #555d7c;
+}
+
+/* Red "Pending" label with a light pink background */
+.status {
+    background-color: #ffe3e9;
+    color: #e52e4d;
+    padding: 7px 10px;
+    border-radius: 9px;
+    font-size: 14px;
+    white-space: nowrap;
+}

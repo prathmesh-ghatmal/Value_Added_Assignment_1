@@ -1,0 +1,293 @@
+/* Removes default browser spacing and maintains consistent element sizing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Sets the common font and background colour of the website */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #15152f;
+}
+
+/* Navigation bar: Aligns the logo, menu links and booking button horizontally */
+.navbar {
+    height: 90px;
+    padding: 0 5.5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #ffffff;
+}
+
+/* Places the website logo and name next to each other */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    transform: rotate(45deg);
+}
+
+.logo h2 {
+    font-size: 27px;
+    color: #15152f;
+}
+
+/* Arranges all navigation links in a horizontal row */
+.navbar nav ul {
+    display: flex;
+    align-items: center;
+    gap: 48px;
+    list-style: none;
+}
+
+.navbar nav ul li a {
+    text-decoration: none;
+    color: #505067;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 12px 0;
+}
+
+/* Highlights the Home link to show the current page */
+.navbar nav ul li a.active {
+    color: #6635d5;
+    border-bottom: 4px solid #6635d5;
+}
+
+/* Styles the booking button */
+.book-btn {
+    text-decoration: none;
+    color: white;
+    background: linear-gradient(135deg, #7040e3, #6030d0);
+    padding: 15px 28px;
+    border-radius: 14px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Hero section: Displays the main travel banner with a background image */
+.hero {
+    height: 456px;
+    background-image: url("../../../Task 3/Assets/07.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 0 5.5%;
+}
+
+/* Places the main introduction on the left side of the banner */
+.hero-content {
+    max-width: 650px;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 55px;
+    line-height: 1.15;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 21px;
+    line-height: 1.5;
+    margin-bottom: 27px;
+}
+
+/* Arranges both action buttons horizontally */
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.hero-buttons a {
+    text-decoration: none;
+    color: white;
+    font-size: 19px;
+    font-weight: bold;
+    padding: 16px 30px;
+    border-radius: 15px;
+}
+
+/* Styles the Explore Packages button */
+.explore-btn {
+    background: linear-gradient(135deg, #7040e3, #6030d0);
+}
+
+/* Styles the Contact Us button */
+.contact-btn {
+    border: 2px solid white;
+    background-color: transparent;
+}
+
+/* Search section: Positions the travel search bar over the hero banner */
+.search-section {
+    position: relative;
+    margin-top: -55px;
+    padding: 0 8%;
+}
+
+/* Creates the white search bar with its travel details */
+.search-bar {
+    min-height: 108px;
+    background-color: white;
+    border-radius: 22px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 18px 25px;
+}
+
+/* Aligns each search option with its icon */
+.search-item {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 0 20px;
+    border-right: 1px solid #dddded;
+}
+
+.search-item img {
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
+}
+
+.search-item h3 {
+    font-size: 18px;
+    margin-bottom: 7px;
+}
+
+.search-item p {
+    font-size: 17px;
+    color: #62627d;
+}
+
+/* Styles the search button and aligns its icon with the text */
+.search-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: linear-gradient(135deg, #7040e3, #6030d0);
+    color: white;
+    text-decoration: none;
+    padding: 16px 27px;
+    border-radius: 14px;
+    font-size: 18px;
+    font-weight: bold;
+    margin-left: 20px;
+    white-space: nowrap;
+}
+
+.search-btn img {
+    width: 23px;
+    height: 23px;
+    object-fit: contain;
+}
+
+/* Destinations section: Displays popular places visitors can explore */
+.destinations {
+    padding: 55px 3.5% 40px;
+    background-color: #fafaff;
+}
+
+/* Aligns the section heading and decorative lines */
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+    margin-bottom: 42px;
+}
+
+.section-heading h2 {
+    font-size: 38px;
+    color: #15152f;
+}
+
+.section-heading span {
+    width: 55px;
+    height: 3px;
+    background-color: #6635d5;
+}
+
+/* Places all destination cards in one horizontal row */
+.destination-container {
+    display: flex;
+    gap: 25px;
+}
+
+/* Styles each destination card and its background image */
+.destination-card {
+    flex: 1;
+    height: 248px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.destination-card > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Displays the location icon beside the destination name */
+.destination-location {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.destination-location img {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+}
+
+/* Places destination names and prices over the bottom of each image */
+.destination-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    color: white;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+}
+
+.destination-info h3 {
+    font-size: 27px;
+    margin-bottom: 7px;
+}
+
+.destination-info p {
+    font-size: 17px;
+}
+
+/* Displays the destination package price in a white label */
+.price {
+    background-color: white;
+    color: #15152f;
+    padding: 10px 16px;
+    border-radius: 25px;
+    font-size: 18px;
+    font-weight: bold;
+    white-space: nowrap;
+}
