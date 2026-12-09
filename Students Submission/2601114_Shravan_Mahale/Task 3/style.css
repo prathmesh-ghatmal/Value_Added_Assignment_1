@@ -1,0 +1,255 @@
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: white;
+    color: #15152b;
+}
+
+.navbar {
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 75px 0 85px;
+    background-color: white;
+    box-sizing: border-box;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.logo h2 {
+    font-size: 30px;
+    margin: 0;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 55px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-links li {
+    font-size: 21px;
+    font-weight: 600;
+    color: #535873;
+}
+
+.nav-links li.active {
+    color: #6236d0;
+    border-bottom: 3px solid #6236d0;
+    padding-bottom: 15px;
+    margin-top: 15px;
+}
+
+.book-btn {
+    background-color: #6736d5;
+    color: white;
+    border: none;
+    padding: 15px 27px;
+    border-radius: 14px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.hero {
+    height: 456px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-content {
+    position: absolute;
+    top: 48px;
+    left: 85px;
+    width: 50%;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 64px;
+    line-height: 1.08;
+    margin: 0 0 15px;
+    color: white;
+}
+
+.hero-content p {
+    font-size: 26px;
+    line-height: 1.4;
+    color: white;
+    margin: 0 0 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.explore-btn {
+    background-color: #713ce0;
+    color: white;
+    border: none;
+    padding: 17px 30px;
+    border-radius: 16px;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.contact-btn {
+    background-color: transparent;
+    color: white;
+    border: 2px solid white;
+    padding: 16px 30px;
+    border-radius: 16px;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.search-section {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    width: 84.5%;
+    height: 108px;
+    margin: -54px auto 0;
+    padding: 15px 30px 15px 45px;
+    background-color: white;
+    border-radius: 25px;
+    box-shadow: 0 8px 20px #00000018;
+    box-sizing: border-box;
+}
+
+.search-item {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex: 1;
+}
+
+.search-item img {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+}
+
+.search-item h3 {
+    font-size: 20px;
+    margin: 0 0 5px;
+}
+
+.search-item p {
+    font-size: 20px;
+    color: #626984;
+    margin: 0;
+}
+
+.search-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: #6836d6;
+    color: white;
+    border: none;
+    padding: 16px 30px;
+    border-radius: 15px;
+    font-size: 21px;
+    font-weight: 600;
+}
+
+.search-btn img {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+}
+
+.destinations {
+    margin: 50px 55px 40px;
+}
+
+.destinations h2 {
+    font-size: 40px;
+    text-align: center;
+    margin: 0 0 40px;
+}
+
+.destination-cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.destination-card {
+    position: relative;
+    flex: 1;
+    height: 248px;
+    border-radius: 23px;
+    overflow: hidden;
+}
+
+.place-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.destination-info {
+    position: absolute;
+    bottom: 20px;
+    left: 28px;
+    right: 18px;
+    color: white;
+}
+
+.destination-info h3 {
+    font-size: 30px;
+    margin: 0 0 5px;
+}
+
+.destination-info p {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 20px;
+    margin: 0;
+}
+
+.destination-info .location-icon {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+.destination-info span {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    background-color: white;
+    color: #171b35;
+    padding: 9px 17px;
+    border-radius: 25px;
+    font-size: 20px;
+    font-weight: bold;
+}
