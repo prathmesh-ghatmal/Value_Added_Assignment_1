@@ -1,0 +1,252 @@
+ *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+        .navbar{
+            display:flex;
+            align-items: center;
+            justify-content: space-between;
+            height:60px;
+            padding:10px 50px 10px 50px;
+        }
+        .navbar .company{
+            display:flex;
+            gap:20px;
+            align-items: center;
+
+        }
+        .company img{
+            width:30px;
+            height:30px;
+        }
+        .company span{
+            padding-left:15px;
+            align-items: center;
+            font-weight: bold;
+            font-size: 25px;
+        }
+        .page-link{
+            display:flex;
+            gap:32px;
+        }
+        .page-link a{
+            font-size: 20px;
+            text-decoration: none;
+            color:#475569;
+        }
+        .page-link a:hover,
+        .page-link a.active{
+            color:#4f63b6; 
+            text-decoration: underline;   
+        }
+        .navbar .btn button{
+            background-color: blueviolet;
+            color:white;
+            border:none;
+            padding:10px 15px 10px 15px;
+            border-radius: 4px;
+        }
+        .travel-advertisement{
+            background-image:url("Assets/07.png");
+            /* linear-gradient(to right,rgba(15,23,42,0.8),rgba(15,23,42,0.2)), */
+            background-size: cover;
+            background-position: center;
+            display:flex;
+            align-items:center;
+            height:55vh;
+            padding: 0 5%;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+        .travel-advertisement .info h2{
+            color: white;
+            font-weight: bold;
+            font-size: 70px;
+        }
+        .travel-advertisement .info p{
+            color: white;
+            padding-top: 10px;
+            font-size: 20px;
+            font-weight:normal;
+            padding-bottom: 20px;
+        }
+        .travel-advertisement .info .btn1{
+            color:white;
+            background-color: blueviolet;
+            border: none;
+            border-radius: 8px;
+            padding:15px 25px 15px 25px;
+            font-size: 15px;
+        }
+        .travel-advertisement .info .btn2{
+            border-color: white;
+            color: white;
+            border-radius: 8px;
+            padding:15px 25px 15px 25px;
+            font-size: 15px;
+            margin-left: 10px;
+            background-color :rgba(255,255,255,0.12);
+            
+        }
+
+        /* Search Box */
+
+        .search-box{
+            width:85%;
+            margin:auto;
+            margin-top:-35px;
+            position:relative;
+            background-color:white;
+            padding:20px;
+            border-radius:15px;
+            box-shadow:0px 4px 15px rgba(0,0,0,0.15);
+        }
+
+        .search-row{
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            gap:15px;
+        }
+
+        .search-item{
+            display:flex;
+            align-items:center;
+            gap:15px;
+            flex:1;
+            padding:5px 15px;
+            border-right:1px solid #ddd;
+        }
+
+        .search-item img{
+            width:30px;
+            height:30px;
+            object-fit:contain;
+        }
+
+        .search-text{
+            display:flex;
+            flex-direction:column;
+            gap:5px;
+        }
+
+        .search-text .label{
+            font-size:15px;
+            font-weight:bold;
+        }
+
+        .search-text .placeholder{
+            font-size:13px;
+            color:gray;
+        }
+
+        .search-row button{
+            display:flex;
+            align-items:center;
+            gap:10px;
+            background-color:blueviolet;
+            color:white;
+            border:none;
+            padding:12px 25px;
+            border-radius:8px;
+            cursor:pointer;
+        }
+
+        .search-row button img{
+            width:18px;
+            height:18px;
+        }
+
+        
+        /* Popular Destinations */
+
+        .popular-destination{
+            padding:40px 4%;
+        }
+
+        .popular-destination .container{
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            gap:20px;
+            margin-bottom:30px;
+        }
+
+        .popular-destination .container span{
+            font-size:28px;
+            font-weight:bold;
+            color:#171526;
+        }
+
+        .popular-destination .container::before,
+        .popular-destination .container::after{
+            content:"";
+            width:40px;
+            height:3px;
+            background-color:blueviolet;
+        }
+          /* Destination Cards */
+
+        .cards{
+            display:flex;
+            justify-content:space-between;
+            gap:20px;
+        }
+
+        .card-info{
+            width:33.33%;
+            height:180px;
+            position:relative;
+            border-radius:15px;
+            overflow:hidden;
+        }
+
+        .card-info img{
+            width:100%;
+            height:100%;
+            object-fit:cover;
+        }
+
+
+        .card-details{
+            position:absolute;
+            bottom:15px;
+            left:18px;
+            right:15px;
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            color:white;
+        }
+
+        .card-details h3{
+            font-size:20px;
+            margin-bottom:5px;
+        }
+
+        .card-details p{
+            font-size:14px;
+        }
+
+        .card-details .price{
+            background-color:white;
+            color:black;
+            padding:7px 12px;
+            border-radius:20px;
+            font-size:13px;
+            font-weight:bold;
+        }
+
+        .card-info::after{
+            content:"";
+            position:absolute;
+            bottom:0;
+            left:0;
+            width:100%;
+            height:65%;
+            background:linear-gradient(transparent,rgba(0,0,0,0.7));
+        }
+
+        .card-details{
+            z-index:1;
+        }
