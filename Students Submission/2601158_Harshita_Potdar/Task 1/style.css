@@ -1,0 +1,131 @@
+* { /*Applies styles to all HTML elements*/
+    margin:0;
+    padding:0;
+    box-sizing:border-box; /*Padding and border within the element's total width and height*/
+}
+
+body {
+    font-family:Arial, sans-serif;
+    background-color:#fcfbfe;
+    color:#111;
+    padding:20px 80px;
+}
+
+.nav { /*Selects the navigation bar using its class name*/
+    display:flex;/*Used to place the navbar items in a horizontal row*/
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 0 20px;
+    border-bottom:1px solid #ecebf5;/*Adds a thin light-grey line at the bottom*/
+}
+
+.logo {
+    display:flex;/*Used to place the logo image and website name in one row*/
+    align-items:center;
+    gap:10px;
+}
+
+.logo img {
+    width:40px;
+}
+
+.links {
+    display:flex;
+    gap:35px;
+}
+
+.links a {
+    text-decoration:none;/*Removes the default underline from links*/
+    color:#555;
+    font-size:16px;
+    font-weight: bold;
+}
+
+.links .active {/*Selects the link having both nav-links as its parent class and active as its own class*/
+    color:#6133c7;
+    border-bottom:3px solid #6133c7;
+    padding-bottom: 5px;
+}
+
+.btn {/*Applies the same styles to both buttons*/
+    display:inline-block;
+    padding:12px 26px;
+    background-color: #6133c7;
+    color: white;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:bold;
+    border: 2px solid #6133c7;
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: #6133c7;
+}
+
+.hero {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:40px;
+    margin:40px 0;
+}
+
+.hero-left h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-left h1 span {
+    color: #6133c7;
+}
+
+.hero-left p {
+    color: #666;
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    max-width: 500px;
+}
+
+.btn-group {
+    display: flex;
+    gap: 15px;
+}
+
+.hero-img {
+    width:550px;
+    max-width: 100%;
+}
+
+.cards {/*Selects each individual feature card*/
+    display: flex;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.cards div {
+    flex: 1;
+    background:#fff;
+    padding:35px 20px;
+    border-radius:15px;
+    border:1px solid #e5e5ea;
+    text-align:center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+}
+
+.cards img {
+    width:48px;
+    margin-bottom:15px;
+}
+
+.card h3 {
+    font-size:20px;
+    margin-bottom:8px;
+}
+
+.card p {
+    color:#666;
+    font-size:14px;
+}

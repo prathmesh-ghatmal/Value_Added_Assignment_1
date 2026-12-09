@@ -1,0 +1,203 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    min-height: 100vh;
+    background: #f8f9fd;
+    color: #121528;
+}
+
+aside {
+    width: 260px;
+    padding: 30px 20px;
+    background: #232250;
+    display: flex;
+    flex-direction: column;
+}
+
+aside nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.logo {
+    gap: 12px;
+    color: #fff;
+    margin-bottom: 35px;
+}
+
+.logo img, .row > img, .stat img { /*Combined rule setting a uniform 40px width for the logo icon, course/assignment icons, and stat card icons.*/
+    width: 40px;
+}
+
+aside a {
+    gap: 14px;
+    padding: 12px 16px;
+    color: #b2b7d4;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+aside a img {
+    width: 20px;
+}
+
+aside .active {
+    background: #674acc;
+    color: #fff;
+}
+
+aside .logout {
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    margin-top: auto;
+    padding-top: 18px;
+}
+
+main {
+    flex: 1;
+    padding: 30px 40px;
+}
+
+.logo, aside a, .user, .stat, .row, header, .banner {
+    display: flex;
+    align-items: center;
+}
+
+header, .banner, .stats {
+    margin-bottom: 25px;
+}
+
+header, .banner {
+    justify-content: space-between;
+}
+
+.user, .stat, .row {
+    gap: 15px;
+}
+
+.user, .bar, .badge {
+    font-weight: bold;
+}
+
+.avatar {
+    width: 36px;
+}
+
+.bell {
+    width: 24px;
+}
+
+.banner {
+    background: #ebe9fd;
+    border-radius: 18px;
+    padding: 25px 35px;
+}
+
+.banner h1 {
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+.banner img {
+    max-height: 120px;
+}
+
+.banner p, .stat p, .row p {
+    color: #666;
+    font-size: 14px;
+}
+
+.stats, .grid {
+    display: grid;
+    gap: 20px;
+}
+
+.stats {
+    grid-template-columns: repeat(4, 1fr);/*Divides .stats into 4 equal-width columns.*/
+}
+
+.grid {
+    grid-template-columns: 1fr 1fr;
+}
+
+.stat, .card {
+    padding: 22px;
+    border-radius: 16px;
+}
+
+.stat b {
+    font-size: 22px;
+}
+
+.purple {
+    background: #e9e6fc;
+}
+
+.green {
+    background: #e2f7eb;
+}
+
+.amber {
+    background: #fef4df;
+}
+
+.rose {
+    background: #fee4e8;
+}
+
+.card {
+    background: #fff;
+}
+
+.card h3, .row {
+    margin-bottom: 20px;
+}
+
+.row:last-child {
+    margin-bottom: 0;
+}
+
+.row > div:first-of-type {
+    flex: 1;
+}
+
+.row h4 {
+    font-size: 15px;
+    margin-bottom: 3px;
+}
+
+.bar {
+    width: 120px;
+    text-align: right;
+    font-size: 13px;
+}
+
+.bar > div {
+    background: #ebe9fd;
+    height: 7px;
+    border-radius: 10px;
+    margin-top: 5px;
+    overflow: hidden;
+}
+
+.bar > div::after {
+    content: '';
+    display: block;
+    height: 100%;
+    width: var(--w);
+    background: #674acc;
+}
+
+.badge {
+    padding: 5px 12px;
+    background: #fee2e8;
+    color: #e63956;
+    border-radius: 8px;
+    font-size: 12px;
+}
