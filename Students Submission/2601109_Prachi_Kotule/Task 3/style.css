@@ -1,0 +1,472 @@
+
+/* Basic Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #11152f;
+}
+
+/* Navigation Bar */
+.navbar {
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5.5%;
+    background: white;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo span {
+    font-size: 45px;
+    color: #6638dc;
+}
+
+.logo h2 {
+    font-size: 30px;
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 55px;
+}
+
+.navbar nav a {
+    text-decoration: none;
+    color: #4d5472;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 12px 0;
+}
+
+.navbar nav a:hover,
+.navbar nav a.active {
+    color: #6738db;
+    border-bottom: 3px solid #6738db;
+}
+
+.book-btn,
+.primary-btn,
+.search-btn {
+    border: none;
+    background: #6838df;
+    color: white;
+    padding: 16px 27px;
+    border-radius: 14px;
+    font-size: 19px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.book-btn:hover,
+.primary-btn:hover,
+.search-btn:hover {
+    background: #5125bd;
+}
+
+/* Hero Section */
+.hero {
+    height: 455px;
+    background:
+        linear-gradient(90deg, rgba(14, 27, 57, 0.75), rgba(20, 24, 50, 0.05)),
+        url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e")
+        center 48% / cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    padding: 0 5.5%;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 64px;
+    line-height: 1.08;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 25px;
+    line-height: 1.5;
+    color: #f1f1fa;
+    margin-bottom: 28px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 25px;
+}
+
+.primary-btn {
+    padding: 17px 32px;
+    font-size: 21px;
+}
+
+.secondary-btn {
+    padding: 15px 32px;
+    font-size: 20px;
+    color: white;
+    background: transparent;
+    border: 2px solid white;
+    border-radius: 14px;
+    cursor: pointer;
+}
+
+.secondary-btn:hover {
+    background: white;
+    color: #25234b;
+}
+
+/* Search Section */
+.search-section {
+    position: relative;
+    margin-top: -54px;
+    padding: 0 8%;
+}
+
+.search-box {
+    min-height: 108px;
+    background: white;
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.search-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex: 1;
+    padding: 0 25px;
+    border-right: 2px solid #e4e4ee;
+}
+
+.search-item:nth-child(3) {
+    border-right: none;
+}
+
+.search-icon {
+    font-size: 34px;
+    color: #693ce0;
+}
+
+.search-item h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.search-item p {
+    font-size: 20px;
+    color: #626987;
+}
+
+.search-btn {
+    padding: 16px 30px;
+    font-size: 20px;
+    margin-left: 10px;
+}
+
+/* Popular Destinations */
+.destinations {
+    padding: 55px 3.5% 50px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+    margin-bottom: 42px;
+}
+
+.section-heading h2 {
+    font-size: 40px;
+    color: #11152f;
+}
+
+.section-heading span {
+    width: 55px;
+    height: 3px;
+    background: #713ce5;
+    border-radius: 5px;
+}
+
+/* Destination Cards */
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 26px;
+}
+
+.destination-card {
+    height: 248px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 23px;
+    background-size: cover;
+    background-position: center;
+    transition: transform 0.3s;
+}
+
+.destination-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Destination Images */
+.lonavala {
+    background-image:
+        linear-gradient(transparent 40%, rgba(0,0,0,0.8)),
+        url("https://images.unsplash.com/photo-1472396961693-142e6e269027");
+}
+
+.goa {
+    background-image:
+        linear-gradient(transparent 40%, rgba(0,0,0,0.8)),
+        url("https://images.unsplash.com/photo-1519046904884-53103b34b206");
+}
+
+.manali {
+    background-image:
+        linear-gradient(transparent 40%, rgba(0,0,0,0.8)),
+        url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b");
+}
+
+/* Text on Destination Images */
+.destination-info {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 20px 27px;
+    color: white;
+}
+
+.destination-info h2 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.destination-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.destination-bottom p {
+    font-size: 19px;
+}
+
+.destination-bottom strong {
+    background: white;
+    color: #11152f;
+    padding: 10px 17px;
+    border-radius: 25px;
+    font-size: 19px;
+}
+
+/* About Section */
+.about {
+    padding: 55px 20px;
+    text-align: center;
+    background: #f5f2ff;
+}
+
+.about h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.about p {
+    font-size: 19px;
+    color: #596080;
+}
+
+/* Footer */
+footer {
+    background: #222349;
+    color: white;
+    padding: 35px;
+    text-align: center;
+}
+
+footer h2 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin: 8px;
+    color: #d7d6ed;
+}
+
+/* Tablet Screen */
+@media (max-width: 1000px) {
+
+    .navbar {
+        padding: 0 3%;
+    }
+
+    .navbar nav {
+        gap: 18px;
+    }
+
+    .navbar nav a {
+        font-size: 15px;
+    }
+
+    .logo h2 {
+        font-size: 23px;
+    }
+
+    .hero-content h1 {
+        font-size: 48px;
+    }
+
+    .search-section {
+        padding: 0 3%;
+    }
+
+    .search-box {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .search-item {
+        padding: 10px;
+    }
+
+    .destination-grid {
+        gap: 15px;
+    }
+}
+
+/* Mobile Screen */
+@media (max-width: 650px) {
+
+    .navbar {
+        height: auto;
+        padding: 18px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .logo h2 {
+        font-size: 22px;
+    }
+
+    .logo span {
+        font-size: 35px;
+    }
+
+    .navbar nav {
+        width: 100%;
+        justify-content: space-between;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    .navbar nav a {
+        font-size: 13px;
+    }
+
+    .book-btn {
+        padding: 10px 17px;
+        font-size: 14px;
+    }
+
+    .hero {
+        height: 430px;
+        padding: 25px;
+        background-position: center;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .hero-content p {
+        font-size: 17px;
+    }
+
+    .hero-buttons {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .primary-btn,
+    .secondary-btn {
+        font-size: 15px;
+        padding: 13px 17px;
+    }
+
+    .search-section {
+        margin-top: -25px;
+        padding: 0 15px;
+    }
+
+    .search-box {
+        padding: 15px;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .search-item {
+        border-right: none;
+        border-bottom: 1px solid #eeeeee;
+        padding: 12px;
+    }
+
+    .search-item h3,
+    .search-item p {
+        font-size: 16px;
+    }
+
+    .search-btn {
+        margin: 5px 0;
+    }
+
+    .destinations {
+        padding: 35px 18px;
+    }
+
+    .section-heading {
+        gap: 10px;
+    }
+
+    .section-heading h2 {
+        font-size: 24px;
+    }
+
+    .section-heading span {
+        width: 25px;
+    }
+
+    .destination-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .destination-card {
+        height: 230px;
+    }
+
+    .about h2 {
+        font-size: 25px;
+    }
+
+    .about p {
+        font-size: 16px;
+    }
+}

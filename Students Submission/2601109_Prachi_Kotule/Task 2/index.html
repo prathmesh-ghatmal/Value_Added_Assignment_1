@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <span>🎓</span>
+            <h2>Student<br>Portal</h2>
+        </div>
+
+        <nav>
+            <a href="#" class="active">🏠 Dashboard</a>
+            <a href="#assignments">▤ Assignments</a>
+            <a href="#courses">▣ Courses</a>
+            <a href="#progress">▥ Progress</a>
+            <a href="#profile">♟ Profile</a>
+        </nav>
+
+        <div class="logout">
+            <a href="#">⇥ Logout</a>
+        </div>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main">
+
+        <!-- Top Navbar -->
+        <header class="topbar">
+
+            <h1>Dashboard</h1>
+
+            <div class="user">
+                <span class="bell">♧</span>
+                <div class="avatar">●</div>
+                <span>Prathmesh</span>
+                <span>⌄</span>
+            </div>
+
+        </header>
+
+
+        <div class="content">
+
+            <!-- Welcome Banner -->
+            <section class="welcome">
+
+                <div>
+                    <h2>Welcome Back, Prathmesh! 👋</h2>
+
+                    <p>
+                        Continue your learning journey and complete your
+                        pending assignments.
+                    </p>
+                </div>
+
+                <div class="illustration">
+                    <div class="plant">🪴</div>
+                    <div class="books">📚</div>
+                    <div class="laptop">💻</div>
+                </div>
+
+            </section>
+
+
+            <!-- Statistics Cards -->
+            <section class="stats" id="progress">
+
+                <div class="stat purple">
+                    <span class="stat-icon">📖</span>
+                    <div>
+                        <h2>3</h2>
+                        <p>Courses</p>
+                    </div>
+                </div>
+
+                <div class="stat green">
+                    <span class="stat-icon">☑️</span>
+                    <div>
+                        <h2>12</h2>
+                        <p>Assignments</p>
+                    </div>
+                </div>
+
+                <div class="stat yellow">
+                    <span class="stat-icon">📊</span>
+                    <div>
+                        <h2>78%</h2>
+                        <p>Progress</p>
+                    </div>
+                </div>
+
+                <div class="stat pink">
+                    <span class="stat-icon">📅</span>
+                    <div>
+                        <h2>5</h2>
+                        <p>Due This Week</p>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- Courses and Assignments -->
+            <section class="bottom-section">
+
+                <!-- Courses -->
+                <div class="box" id="courses">
+
+                    <h2>Your Courses</h2>
+
+                    <div class="course">
+                        <div class="course-icon">&lt;/&gt;</div>
+
+                        <div class="course-info">
+                            <h3>Web Development</h3>
+                            <p>HTML, CSS, JavaScript</p>
+                        </div>
+
+                        <div class="percentage">
+                            <strong>80%</strong>
+                            <div class="progress">
+                                <span style="width:80%"></span>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="course">
+                        <div class="course-icon python">🐍</div>
+
+                        <div class="course-info">
+                            <h3>Python Programming</h3>
+                            <p>Basics to Advanced</p>
+                        </div>
+
+                        <div class="percentage">
+                            <strong>70%</strong>
+                            <div class="progress">
+                                <span style="width:70%"></span>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="course last">
+                        <div class="course-icon database">▤</div>
+
+                        <div class="course-info">
+                            <h3>Database Systems</h3>
+                            <p>SQL, Normalization, Queries</p>
+                        </div>
+
+                        <div class="percentage">
+                            <strong>85%</strong>
+                            <div class="progress">
+                                <span style="width:85%"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- Upcoming Assignments -->
+                <div class="box" id="assignments">
+
+                    <h2>Upcoming Assignments</h2>
+
+                    <div class="assignment">
+                        <span class="document">▤</span>
+
+                        <div class="assignment-info">
+                            <h3>Create a Responsive Landing Page</h3>
+                            <p>Due: 20 Nov 2026</p>
+                        </div>
+
+                        <span class="pending">Pending</span>
+                    </div>
+
+
+                    <div class="assignment">
+                        <span class="document">▤</span>
+
+                        <div class="assignment-info">
+                            <h3>Array Problem Set</h3>
+                            <p>Due: 22 Nov 2026</p>
+                        </div>
+
+                        <span class="pending">Pending</span>
+                    </div>
+
+
+                    <div class="assignment last">
+                        <span class="document">▤</span>
+
+                        <div class="assignment-info">
+                            <h3>DBMS SQL Queries</h3>
+                            <p>Due: 25 Nov 2026</p>
+                        </div>
+
+                        <span class="pending">Pending</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+</body>
+</html>
