@@ -4,7 +4,7 @@ body {
     background-color: #fafaff;
 }
 
-.navbar {
+.navibar {
     display: flex;
     justify-content: space-between;
     align-items: center;
