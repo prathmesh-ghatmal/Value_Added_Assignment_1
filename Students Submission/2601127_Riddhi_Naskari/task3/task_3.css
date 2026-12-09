@@ -1,0 +1,281 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #fafaff;
+    color: #181826;
+}
+
+/* navigatio bar*/
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 60px;
+    background-color: #ffffff;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 28px;
+    height: 28px;
+}
+
+.logo h2 {
+    font-size: 20px;
+}
+
+.links {
+    display: flex;
+    gap: 32px;
+}
+
+.links a {
+    text-decoration: none;
+    color: #4a4a68;
+    font-size: 15px;
+    padding-bottom: 5px;
+}
+
+.links a.active-link {
+    color: #653ce6;
+    font-weight: bold;
+    border-bottom: 2px solid #653ce6;
+}
+
+.booknow button {
+    background-color: #653ce6;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+.hero {
+    position: relative;
+    width: 100%;
+    height: 460px;
+    overflow: hidden;
+}
+
+.hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* dark tint so white text is easy to read over the sunset photo */
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(20, 16, 45, 0.72) 0%, rgba(20, 16, 45, 0.25) 100%);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 600px;
+    padding: 85px 60px;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 46px;
+    line-height: 1.15;
+    margin-bottom: 16px;
+}
+
+.hero-content p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #ecebf7;
+    margin-bottom: 26px;
+}
+
+.hero-btns {
+    display: flex;
+    gap: 14px;
+}
+
+.btn-purple {
+    background-color: #653ce6;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-outline {
+    background-color: rgba(255, 255, 255, 0.12);
+    color: white;
+    border: 1.5px solid white;
+    padding: 13px 22px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* search bar */
+.search-wrap {
+    padding: 0 60px;
+    margin-top: -38px; /* pulls the white bar slightly over the bottom of the banner */
+    position: relative;
+    z-index: 3;
+}
+
+.search {
+    background-color: white;
+    border-radius: 16px;
+    padding: 18px 26px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    box-shadow: 0 10px 28px rgba(24, 24, 38, 0.08);
+}
+
+.search-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+}
+
+.search-item img {
+    width: 24px;
+    height: 24px;
+}
+
+.search-item strong {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 2px;
+}
+
+.search-item p {
+    font-size: 13px;
+    color: #6e6d85;
+}
+
+.divider {
+    width: 1px;
+    height: 36px;
+    background-color: #e6e5f0;
+}
+
+.search-btn {
+    background-color: #653ce6;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* popular destinations */
+.destinations-section {
+    padding: 55px 60px 70px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    margin-bottom: 32px;
+}
+
+.section-heading span {
+    width: 45px;
+    height: 2px;
+    background-color: #653ce6;
+}
+
+.section-heading h2 {
+    font-size: 24px;
+}
+
+.destinations {
+    display: flex;
+    gap: 24px;
+}
+
+.dest-card {
+    position: relative;
+    flex: 1;
+    height: 230px;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.dest-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.card-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.05));
+}
+
+.card-text {
+    position: absolute;
+    left: 18px;
+    right: 18px;
+    bottom: 16px;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    color: white;
+}
+
+.card-text h3 {
+    font-size: 20px;
+    margin-bottom: 4px;
+}
+
+.card-text p {
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.pin-icon {
+    width: 14px !important;
+    height: 14px !important;
+}
+
+.price-tag {
+    background-color: white;
+    color: #181826;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 8px;
+}
