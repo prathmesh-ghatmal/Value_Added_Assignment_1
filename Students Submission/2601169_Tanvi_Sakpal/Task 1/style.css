@@ -1,0 +1,241 @@
+/* Basic styling for the whole page */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #14142b;
+  background: #f8f7fd;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Logo section */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+
+.logo span {
+  color: #14142b;
+}
+
+/* Navigation bar */
+nav {
+  min-height: 55px;
+  display: flex;
+  align-items: center;
+  padding: 0 35px;
+  background: white;
+  border-bottom: 1px solid #eee;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  list-style: none;
+  font-size: 15px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.nav-links a {
+  display: block;
+  padding: 15px 0 12px;
+  color: #4e5065;
+}
+
+.nav-links .selected a {
+  color: #7c54cd;
+  font-weight: 600;
+  border-bottom: 2px solid #7c54cd;
+}
+
+/* Common button styling */
+.btn {
+  display: inline-block;
+  padding: 8px 17px;
+  border-radius: 7px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Purple button */
+.btn-primary {
+  background: #7c54cd;
+  color: white;
+}
+
+/* White button with purple border */
+.btn-outline {
+  background: white;
+  color: #7c54cd;
+  border: 1px solid #7c54cd;
+}
+
+/* Main section */
+.mainBlock {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 27px 40px 30px;
+  width: 100%;
+  min-height: 320px;
+  background: white;
+}
+
+.main-text {
+  width: 52%;
+  max-width: 480px;
+}
+
+/* Main heading */
+.mainBlock h1 {
+  font-size: 35px;
+  line-height: 1.08;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.mainBlock h1 span {
+  color: #7c54cd;
+}
+
+/* Description */
+.mainBlock p {
+  color: #555a6e;
+  font-size: 15px;
+  line-height: 1.45;
+  max-width: 390px;
+  margin-bottom: 16px;
+}
+
+/* Main buttons */
+.main-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* Main illustration */
+.main-art {
+  width: 55%;
+  height: 260px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  background: #ede8fb;
+  border-radius: 50%;
+  max-width: 300px;
+  overflow: hidden;
+}
+
+.main-art img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Feature cards section */
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  padding: 22px 29px 25px;
+  background: #f8f7fd;
+}
+
+/* Individual card */
+.card {
+  background: white;
+  border-radius: 8px;
+  padding: 14px 15px;
+  min-height: 150px;
+  text-align: center;
+  border: 1px solid white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Feature icons */
+.card img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+  margin-bottom: 5px;
+}
+
+/* Card heading */
+.card h3 {
+  font-size: 18px;
+  margin-bottom: 3px;
+}
+
+/* Card description */
+.card p {
+  font-size: 11px;
+}
+
+/* Responsive design */
+@media (max-width: 700px) {
+  nav {
+    height: auto;
+    padding: 12px 18px;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .nav-links {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+  }
+
+  .mainBlock {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 20px;
+  }
+
+  .main-text,
+  .main-art {
+    width: 100%;
+  }
+
+  .main-buttons {
+    justify-content: center;
+  }
+
+  .main-art {
+    height: 220px;
+    margin: 10px auto 0;
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+}
