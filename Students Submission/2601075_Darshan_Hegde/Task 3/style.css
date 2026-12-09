@@ -1,0 +1,245 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    width: 100%;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 90px;
+    background-color: white;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo h1 {
+    font-size: 30px;
+    color: rgb(20, 20, 45);
+}
+
+.nav_links {
+    display: flex;
+    align-items: center;
+    gap: 55px;
+    color: rgb(65, 65, 85);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.nav_links p {
+    cursor: pointer;
+}
+
+.nav_links .active {
+    color: rgb(105, 50, 210);
+    border-bottom: 3px solid rgb(105, 50, 210);
+    padding-bottom: 15px;
+}
+
+.book_btn {
+    background-color: rgb(105, 50, 210);
+    color: white;
+    border: none;
+    padding: 15px 28px;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.main_wel {
+    height: 455px;
+    background-image: url("../../../Task 3/Assets/07.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+}
+
+.wel_con {
+    margin-left: 6%;
+    color: white;
+}
+
+.wel_con h1 {
+    font-size: 60px;
+    margin-bottom: 15px;
+}
+
+.wel_con p {
+    font-size: 23px;
+    line-height: 1.5;
+    margin-top: 10px;
+}
+
+.wel_btn {
+    display: flex;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.explore_btn {
+    background-color: rgb(105, 50, 210);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 18px 30px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.contact_btn {
+    background-color: transparent;
+    color: white;
+    border: 2px solid white;
+    border-radius: 12px;
+    padding: 16px 30px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.search_box {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: white;
+    margin-left: 8%;
+    margin-right: 8%;
+    margin-top: -55px;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0px 5px 15px rgb(210, 210, 210);
+    position: relative;
+}
+
+.search_con {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-right: 35px;
+    border-right: 1px solid rgb(220, 220, 220);
+}
+
+.search_con h2 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.search_con input {
+    border: none;
+    outline: none;
+    font-size: 18px;
+    width: 140px;
+}
+
+.search_con input::placeholder {
+    color: rgb(100, 100, 120);
+}
+
+.search_btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: rgb(105, 50, 210);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 16px 30px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.popular {
+    margin-top: 50px;
+    margin-left: 3.5%;
+    margin-right: 3.5%;
+}
+
+.popular_head {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.popular_head h1 {
+    font-size: 40px;
+    color: rgb(20, 20, 45);
+}
+
+.popular_head hr {
+    width: 55px;
+    height: 3px;
+    border: none;
+    background-color: rgb(105, 50, 210);
+    border-radius: 5px;
+}
+
+.destination {
+    display: flex;
+    justify-content: space-around;
+    gap: 25px;
+}
+
+.place {
+    flex: 1;
+    height: 250px;
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.place>img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.place_con {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 15px 25px;
+    color: white;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+}
+
+.place_con h2 {
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.place_bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.place_bottom p {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 18px;
+    margin: 0;
+}
+
+.place_bottom h3 {
+    background-color: white;
+    color: rgb(20, 20, 30);
+    padding: 10px 15px;
+    border-radius: 25px;
+    margin: 0;
+    font-size: 18px;
+}

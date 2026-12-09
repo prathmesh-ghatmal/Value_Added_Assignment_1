@@ -1,0 +1,792 @@
+
+/* ==============================
+   GLOBAL STYLES TASK 2
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Nunito Sans', sans-serif;
+    background: #fafaff;
+    color: #10142f;
+}
+
+.dashboard {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+}
+
+
+/* ==============================
+   SIDEBAR
+============================== */
+
+.sidebar {
+    width: 287px;
+    min-width: 287px;
+    min-height: 100vh;
+    background: linear-gradient(160deg, #222347, #202044);
+    color: white;
+    padding: 20px 13px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    z-index: 2;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    padding: 0 22px;
+    margin-bottom: 53px;
+    min-height: 78px;
+}
+
+.brand img {
+    width: 75px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.brand h2 {
+    font-size: 28px;
+    line-height: 1.13;
+    font-weight: 900;
+    color: #ffffff;
+}
+
+.navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 19px;
+    height: 66px;
+    padding: 0 22px;
+    border-radius: 13px;
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 21px;
+    font-weight: 700;
+    transition: 0.25s ease;
+}
+
+.nav-item img {
+    width: 34px;
+    height: 36px;
+    object-fit: contain;
+}
+
+.nav-item:hover {
+    background: rgba(117, 80, 222, 0.45);
+}
+
+.nav-item.active {
+    background: linear-gradient(120deg, #6549d0, #6949cb);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.sidebar-divider {
+    height: 1px;
+    background: rgba(190, 187, 255, 0.45);
+    margin: 25px 17px 22px;
+}
+
+.logout {
+    margin-top: 0;
+}
+
+
+/* ==============================
+   MAIN CONTENT
+============================== */
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+    background: #fdfdff;
+}
+
+
+/* ==============================
+   HEADER
+============================== */
+
+.top-header {
+    height: 94px;
+    width: 100%;
+    padding: 0 30px 0 34px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 2px solid #e9e9f5;
+    background: #ffffff;
+}
+
+.top-header h1 {
+    font-size: 37px;
+    font-weight: 900;
+    color: #11142f;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+.notification {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.notification img {
+    width: 43px;
+    height: 43px;
+    object-fit: contain;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 22px;
+    font-weight: 800;
+    color: #11142e;
+}
+
+.user-profile img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.dropdown-arrow {
+    width: 11px;
+    height: 11px;
+    border-right: 3px solid #52577d;
+    border-bottom: 3px solid #52577d;
+    transform: rotate(45deg);
+    margin-left: 8px;
+    margin-top: -6px;
+}
+
+
+/* ==============================
+   CONTENT AREA
+============================== */
+
+.content-area {
+    padding: 32px;
+}
+
+
+/* ==============================
+   WELCOME BANNER
+============================== */
+
+.welcome-banner {
+    min-height: 257px;
+    width: 100%;
+    background: linear-gradient(110deg, #eeeaff, #f0edff);
+    border-radius: 17px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 34px 20px 42px;
+    overflow: hidden;
+    margin-bottom: 32px;
+}
+
+.welcome-text {
+    flex: 1;
+    z-index: 1;
+}
+
+.welcome-text h2 {
+    font-size: 42px;
+    font-weight: 900;
+    line-height: 1.3;
+    color: #11142f;
+    margin-bottom: 7px;
+}
+
+.welcome-text h2 span {
+    font-size: 36px;
+}
+
+.welcome-text p {
+    font-size: 25px;
+    line-height: 1.55;
+    color: #525a80;
+    font-weight: 700;
+}
+
+.welcome-image {
+    width: 43%;
+    height: 215px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.welcome-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+/* ==============================
+   STATISTICS CARDS
+============================== */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 29px;
+    margin-bottom: 31px;
+}
+
+.stat-card {
+    height: 124px;
+    border-radius: 17px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 17px 20px;
+    border: 1px solid transparent;
+}
+
+.stat-card > img {
+    width: 82px;
+    height: 82px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.stat-info {
+    min-width: 0;
+}
+
+.stat-info h2 {
+    font-size: 35px;
+    font-weight: 900;
+    line-height: 1.2;
+    color: #10142f;
+}
+
+.stat-info p {
+    font-size: 20px;
+    color: #374064;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+
+/* CARD COLORS */
+
+.purple-card {
+    background: #ebe7ff;
+    border-color: #ded5ff;
+}
+
+.green-card {
+    background: #e3f8eb;
+    border-color: #d0f1df;
+}
+
+.yellow-card {
+    background: #fff5df;
+    border-color: #ffebc2;
+}
+
+.red-card {
+    background: #ffe9ed;
+    border-color: #ffd8e0;
+}
+
+
+/* ==============================
+   BOTTOM CONTENT GRID
+============================== */
+
+.bottom-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 29px;
+    align-items: stretch;
+}
+
+.content-card {
+    background: #ffffff;
+    border: 1.5px solid #e2e3f2;
+    border-radius: 18px;
+    padding: 21px 28px 15px;
+    min-width: 0;
+    box-shadow: 0 3px 6px rgba(36, 35, 95, 0.08);
+}
+
+.section-heading {
+    font-size: 26px;
+    font-weight: 900;
+    color: #10142f;
+    padding-bottom: 13px;
+    border-bottom: 1px solid #eeeeF5;
+    margin-bottom: 0;
+}
+
+
+/* ==============================
+   YOUR COURSES
+============================== */
+
+.course-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.course-item {
+    min-height: 98px;
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    border-bottom: 1px solid #eeeeF5;
+    padding: 12px 5px;
+}
+
+.course-item:last-child {
+    border-bottom: none;
+}
+
+.course-icon {
+    width: 65px;
+    min-width: 65px;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.course-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.course-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.course-details h3 {
+    font-size: 21px;
+    font-weight: 900;
+    color: #10142f;
+    white-space: nowrap;
+}
+
+.course-details p {
+    font-size: 18px;
+    color: #535b82;
+    font-weight: 600;
+    margin-top: 2px;
+    white-space: nowrap;
+}
+
+.course-progress {
+    width: 175px;
+    min-width: 125px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 7px;
+}
+
+.course-progress span {
+    font-size: 21px;
+    font-weight: 800;
+    color: #10142f;
+}
+
+.progress-track {
+    width: 100%;
+    height: 13px;
+    background: #e6e6f2;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #6035d4, #6742d6);
+    border-radius: 20px;
+}
+
+.width-80 {
+    width: 80%;
+}
+
+.width-70 {
+    width: 70%;
+}
+
+.width-85 {
+    width: 85%;
+}
+
+
+/* ==============================
+   UPCOMING ASSIGNMENTS
+============================== */
+
+.assignment-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.assignment-item {
+    min-height: 90px;
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    border-bottom: 1px solid #e4e4f1;
+    padding: 11px 0;
+}
+
+.assignment-item:last-child {
+    border-bottom: none;
+}
+
+.assignment-icon {
+    width: 55px;
+    min-width: 55px;
+    height: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.assignment-icon img {
+    width: 43px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.assignment-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.assignment-details h3 {
+    font-size: 20px;
+    font-weight: 900;
+    color: #10142f;
+    white-space: nowrap;
+}
+
+.assignment-details p {
+    font-size: 18px;
+    color: #535b82;
+    font-weight: 600;
+    margin-top: 2px;
+}
+
+.status {
+    padding: 7px 13px;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.pending {
+    background: #ffe3e9;
+    color: #e52d47;
+}
+
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 1200px) {
+
+    .sidebar {
+        width: 245px;
+        min-width: 245px;
+    }
+
+    .brand h2 {
+        font-size: 24px;
+    }
+
+    .content-area {
+        padding: 24px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+
+    .bottom-grid {
+        gap: 18px;
+    }
+
+    .course-item {
+        gap: 10px;
+    }
+
+    .course-details h3 {
+        font-size: 17px;
+    }
+
+    .course-details p {
+        font-size: 15px;
+    }
+
+    .course-progress {
+        width: 110px;
+        min-width: 90px;
+    }
+
+    .assignment-details h3 {
+        font-size: 16px;
+    }
+
+    .assignment-details p {
+        font-size: 15px;
+    }
+
+    .status {
+        font-size: 14px;
+    }
+
+    .welcome-text h2 {
+        font-size: 32px;
+    }
+
+    .welcome-text p {
+        font-size: 20px;
+    }
+}
+
+
+@media (max-width: 850px) {
+
+    .sidebar {
+        width: 85px;
+        min-width: 85px;
+        padding: 20px 10px;
+    }
+
+    .brand {
+        justify-content: center;
+        padding: 0;
+    }
+
+    .brand img {
+        width: 55px;
+    }
+
+    .brand h2 {
+        display: none;
+    }
+
+    .nav-item {
+        justify-content: center;
+        padding: 0;
+        gap: 0;
+    }
+
+    .nav-item span {
+        display: none;
+    }
+
+    .nav-item img {
+        width: 35px;
+    }
+
+    .top-header {
+        padding: 0 20px;
+    }
+
+    .top-header h1 {
+        font-size: 28px;
+    }
+
+    .header-right {
+        gap: 20px;
+    }
+
+    .user-profile span:not(.dropdown-arrow) {
+        display: none;
+    }
+
+    .bottom-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .sidebar {
+        width: 68px;
+        min-width: 68px;
+    }
+
+    .content-area {
+        padding: 15px;
+    }
+
+    .top-header {
+        height: 75px;
+        padding: 0 14px;
+    }
+
+    .top-header h1 {
+        font-size: 24px;
+    }
+
+    .user-profile {
+        gap: 5px;
+    }
+
+    .user-profile img {
+        width: 42px;
+        height: 42px;
+    }
+
+    .notification img {
+        width: 34px;
+        height: 34px;
+    }
+
+    .header-right {
+        gap: 12px;
+    }
+
+    .welcome-banner {
+        min-height: auto;
+        padding: 25px 20px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .welcome-text h2 {
+        font-size: 25px;
+    }
+
+    .welcome-text p {
+        font-size: 16px;
+    }
+
+    .desktop-break {
+        display: none;
+    }
+
+    .welcome-image {
+        width: 100%;
+        height: 150px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .stat-card {
+        height: 100px;
+        padding: 10px;
+        gap: 7px;
+    }
+
+    .stat-card > img {
+        width: 48px;
+        height: 48px;
+    }
+
+    .stat-info h2 {
+        font-size: 24px;
+    }
+
+    .stat-info p {
+        font-size: 13px;
+    }
+
+    .content-card {
+        padding: 16px 12px;
+    }
+
+    .section-heading {
+        font-size: 20px;
+    }
+
+    .course-icon {
+        width: 45px;
+        min-width: 45px;
+        height: 45px;
+    }
+
+    .course-details h3 {
+        font-size: 14px;
+    }
+
+    .course-details p {
+        font-size: 12px;
+    }
+
+    .course-progress {
+        width: 65px;
+        min-width: 65px;
+    }
+
+    .course-progress span {
+        font-size: 15px;
+    }
+
+    .progress-track {
+        height: 8px;
+    }
+
+    .assignment-item {
+        gap: 8px;
+    }
+
+    .assignment-icon {
+        width: 35px;
+        min-width: 35px;
+    }
+
+    .assignment-icon img {
+        width: 30px;
+    }
+
+    .assignment-details h3 {
+        font-size: 13px;
+        white-space: normal;
+    }
+
+    .assignment-details p {
+        font-size: 12px;
+    }
+
+    .status {
+        padding: 5px 8px;
+        font-size: 11px;
+    }
+}
