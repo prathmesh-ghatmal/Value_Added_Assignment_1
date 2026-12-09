@@ -215,15 +215,4 @@ p {
   color:black;
 }
 
-/* @media makes the website responsive so that it can change its size according to the sceeen size of the device */
-@media (max-width: 850px) {
-  .hero-section {
-    flex-direction: column;
-  }
-
-  .features-grid {
-    grid-template-columns: 1fr;
-    row-gap: 20px;
-  }
-}
 

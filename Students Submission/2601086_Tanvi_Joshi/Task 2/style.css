@@ -1,4 +1,4 @@
-/* Reset & Base */
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -6,7 +6,7 @@
 }
 
 body {
-  font-family: system-ui, -apple-system, sans-serif;
+  font-family:  sans-serif;
   background-color: rgb(248, 250, 252);
   color: rgb(30, 41, 59);
   display: flex;
@@ -44,7 +44,7 @@ img {
   object-fit: contain;
 }
 
-/* Dark Navy Sidebar */
+/* the left side of the dashboard*/
 .sidebar {
   width: 230px;
   background-color: rgb(35, 37, 69);
@@ -106,7 +106,7 @@ img {
   flex-direction: column;
 }
 
-/* Header */
+
 .header {
   background-color: white;
   padding: 18px 32px;
@@ -166,7 +166,7 @@ img {
   line-height: 1.4;
 }
 
-/* Full-Colored 4-Column Stat Cards (Soft Pastel RGBs) */
+/* center dashboard */
 .stats {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -197,7 +197,7 @@ img {
   font-size: 14px;
 }
 
-/* Bottom 2-Column Panels */
+/* Bottom 2-Column tables both left and right */
 .details {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -253,7 +253,7 @@ img {
   margin-bottom: 8px;
 }
 
-/* Progress Bar Track (Light gray so it shows up on white) */
+/* shows how mjuch progress has been made */
 .bar {
   background-color: rgb(226, 232, 240);
   height: 7px;
@@ -267,7 +267,7 @@ img {
   border-radius: 4px;
 }
 
-/* Assignments List */
+/* Assignments List that are comming*/
 .assignment {
   display: flex;
   justify-content: space-between;
@@ -299,8 +299,8 @@ img {
   margin-bottom: 2px;
 }
 
-/* Soft Pink Badge */
-.badge {
+/* Soft red task status */
+.task {
   background-color: rgb(253, 232, 239);
   color: rgb(225, 29, 72);
   padding: 6px 14px;
