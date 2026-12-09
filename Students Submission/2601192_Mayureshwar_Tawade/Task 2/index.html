@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task-2</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- main wrapper around literally everything so i can put sidebar + right side next to each other -->
+    <div class="big-wrap">
+      <!--  sidebar menu -->
+      <aside class="side-thing">
+        <div class="logo-box">
+          <img src="assets/17.png" alt="Study logo" class="logo-pic" />
+          <span class="logo-words">Study Portal</span>
+        </div>
+
+        <nav class="menu-list" aria-label="Sidebar links">
+          <!-- active link gets purple bg -->
+          <a href="#" class="menu-item active-tab">
+            <img src="assets/13.png" alt="" class="menu-icon" />
+            <span>Dashboard</span>
+          </a>
+          <a href="#courses" class="menu-item">
+            <img src="assets/11.png" alt="" class="menu-icon" />
+            <span>My Courses</span>
+          </a>
+          <a href="#assignments" class="menu-item">
+            <img src="assets/12.png" alt="" class="menu-icon" />
+            <span>Assignments</span>
+          </a>
+          <a href="#progress" class="menu-item">
+            <img src="assets/10.png" alt="" class="menu-icon" />
+            <span>Progress</span>
+          </a>
+          <a href="#progress" class="menu-item">
+            <img src="assets/08.png" alt="" class="menu-icon" />
+            <span>Logout</span>
+          </a>
+        </nav>
+      </aside>
+
+      <!-- right side: top bar + actual page stuff -->
+      <div class="right-side-stuff">
+        <header class="top-strip">
+          <h1 class="page-heading">Dashboard</h1>
+
+          <div class="top-right-icons">
+            <!-- bell icon with red dot baked into png lol -->
+            <button type="button" class="icon-btn" aria-label="Notifications">
+              <img src="assets/16.png" alt="Notifications" class="bell-pic" />
+            </button>
+
+            <div class="user-pill">
+              <img
+                src="assets/15.png"
+                alt="Student avatar"
+                class="avatar-pic"
+              />
+              <span class="user-name">Mayur Tawade</span>
+            </div>
+          </div>
+        </header>
+
+        <main class="main-pad">
+          <!-- big welcome banner at the top -->
+          <section class="hello-banner">
+            <div class="hello-left">
+              <h2 class="hello-title">Welcome back, Mayur</h2>
+              <p class="hello-text">
+                Keep up the great work! You have completed 3 of 4 modules this
+                week and have 2 upcoming assignments.
+              </p>
+            </div>
+
+            <div class="hello-right">
+              <img
+                src="assets/18.png"
+                alt="Laptop with books and plant"
+                class="banner-pic"
+              />
+            </div>
+          </section>
+
+          <!-- 4 stat cards in a row -->
+          <section class="four-boxes" aria-label="Quick stats">
+            <div class="stat-card">
+              <img src="assets/04.png" alt="" class="card-badge" />
+              <div class="stat-num">4</div>
+              <div class="stat-label">Courses</div>
+            </div>
+
+            <div class="stat-card">
+              <img src="assets/03.png" alt="" class="card-badge" />
+              <div class="stat-num">12</div>
+              <div class="stat-label">Assignments</div>
+            </div>
+
+            <div class="stat-card">
+              <img src="assets/02.png" alt="" class="card-badge" />
+              <div class="stat-num">80%</div>
+              <div class="stat-label">Progress</div>
+            </div>
+            <div class="stat-card">
+              <img src="assets/01.png" alt="" class="card-badge" />
+              <div class="stat-num">2</div>
+              <div class="stat-label">Due This Week</div>
+            </div>
+          </section>
+
+          <!-- bottom two big sections: courses on left, deadines on right -->
+          <section class="two-cols">
+            <div class="panel-box" id="courses">
+              <div class="panel-top">
+                <h2 class="panel-title">Active Courses</h2>
+                <a href="#all-courses" class="small-link">View All</a>
+              </div>
+
+              <div class="course-stack">
+                <!-- course 1 -->
+                <div class="course-row">
+                  <img
+                    src="assets/07.png"
+                    alt="Web dev icon"
+                    class="course-thumb"
+                  />
+                  <div class="course-middle">
+                    <div class="course-name">Web Development Fundamentals</div>
+                    <div class="course-sub">
+                      HTML, CSS ,Javascript
+                    </div>
+                    <!-- simple css progress bar -->
+                    <div class="bar-track">
+                      <div class="bar-fill w-80"></div>
+                    </div>
+                  </div>
+                  <span class="pct-text">80%</span>
+                </div>
+
+                <!-- course 2 -->
+                <div class="course-row">
+                  <img
+                    src="assets/06.png"
+                    alt="Python icon"
+                    class="course-thumb"
+                  />
+                  <div class="course-middle">
+                    <div class="course-name">Python Programming</div>
+                    <div class="course-sub">
+                     Basic to Advance
+                    </div>
+                    <div class="bar-track">
+                      <div class="bar-fill w-75"></div>
+                    </div>
+                  </div>
+                  <span class="pct-text">70%</span>
+                </div>
+
+                <!-- course 3 -->
+                <div class="course-row">
+                  <img
+                    src="assets/05.png"
+                    alt="Database icon"
+                    class="course-thumb"
+                  />
+                  <div class="course-middle">
+                    <div class="course-name">Database Basics</div>
+                    <div class="course-sub">
+                      Sql,Normalization,Queries
+                    </div>
+                    <div class="bar-track">
+                      <div class="bar-fill w-85"></div>
+                    </div>
+                  </div>
+                  <span class="pct-text">85%</span>
+                </div>
+              </div>
+            </div>
+            <!-- upcoming assignments section -->
+            <div class="panel-box" id="assignments">
+              <div class="panel-top">
+                <h2 class="panel-title">Upcoming Assignments</h2>
+              </div>
+
+              <div class="deadline-stack">
+                <div class="due-card">
+                  <div class="due-head">
+                    <span class="due-title"
+                      >CSS Flexbox &amp; Grid Practice</span
+                    >
+                    <span class="tag-pill tag-red">pending</span>
+                  </div>
+                  <p class="due-course">Due:09 Dec 2026</p>
+                </div>
+
+                <div class="due-card">
+                  <div class="due-head">
+                    <span class="due-title"
+                      >Python Loops &amp; Functions Sheet</span
+                    >
+                    <span class="tag-pill tag-red">pending</span>
+                  </div>
+                  <p class="due-course">Due:16 Oct 2026</p>
+                </div>
+
+                <div class="due-card">
+                  <div class="due-head">
+                    <span class="due-title">ER Diagram Mini Task</span>
+                    <span class="tag-pill tag-red">pending</span>
+                  </div>
+                  <p class="due-course">Due:20 Nov 2026</p>
+                </div>
+              </div>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>
