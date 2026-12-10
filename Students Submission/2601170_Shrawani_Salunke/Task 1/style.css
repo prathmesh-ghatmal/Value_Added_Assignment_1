@@ -1,0 +1,438 @@
+
+/* =====================================================
+   1. GENERAL STYLING
+   ===================================================== */
+
+/* Universal selector applies these properties to all HTML elements */
+* {
+    margin: 0;                 /* Removes default outer spacing */
+    padding: 0;                /* Removes default inner spacing */
+    box-sizing: border-box;    /* Includes padding and border in element dimensions */
+}
+
+/* Styles the complete webpage body */
+body {
+    font-family: Arial, sans-serif; /* Sets the text font */
+    background-color: #ffffff;      /* Sets white background */
+    color: #111827;                 /* Sets default text color */
+}
+
+
+/* =====================================================
+   2. NAVBAR STYLING
+   ===================================================== */
+
+/* Creates a horizontal navigation bar */
+.navbar {
+    display: flex;                 /* Arranges logo, links and button in one row */
+    align-items: center;           /* Vertically centers all navbar elements */
+    justify-content: space-between; /* Distributes elements with equal space */
+    padding: 25px 5%;              /* Adds vertical and horizontal spacing */
+    gap: 20px;                     /* Adds space between navbar items */
+}
+
+/* Aligns the logo image and website name horizontally */
+.logo {
+    display: flex;             /* Places image and text in a row */
+    align-items: center;       /* Vertically aligns image and text */
+    gap: 12px;                 /* Adds space between logo and website name */
+    font-size: 30px;           /* Sets website name size */
+    font-weight: bold;         /* Makes website name bold */
+}
+
+/* Controls the size and appearance of the logo image */
+.logo img {
+    width: 50px;               /* Sets image width */
+    height: 50px;              /* Sets image height */
+    object-fit: contain;       /* Maintains image proportions without cropping */
+}
+
+/* Styles an icon if an icon is used inside the logo */
+.logo i {
+    color: #862abe;            /* Applies purple color to the icon */
+    font-size: 32px;           /* Sets icon size */
+}
+
+/* Arranges navigation links horizontally */
+nav {
+    display: flex;             /* Places navigation links in a row */
+    gap: 35px;                  /* Adds spacing between navigation links */
+}
+
+/* Styles individual navigation links */
+nav a {
+    text-decoration: none;     /* Removes default underline */
+    color: #333333;            /* Sets link text color */
+    font-size: 18px;           /* Sets navigation text size */
+    padding-bottom: 12px;      /* Creates space below the link */
+    font-weight: 500;          /* Gives links medium font thickness */
+    transition: 0.3s ease;     /* Makes hover effects smooth */
+}
+
+/* Applies styling when a link is hovered over or is currently active */
+nav a:hover,
+nav a.active {
+    color: #3730a3;            /* Changes link text to purple */
+    border-bottom: 3px solid #3730a3; /* Adds an underline below the link */
+}
+
+/* Common styling for all buttons */
+button {
+    cursor: pointer;           /* Changes cursor to pointer on hover */
+    font-size: 16px;            /* Sets button text size */
+    border-radius: 10px;        /* Rounds button corners */
+    padding: 14px 25px;         /* Adds space inside the button */
+    border: none;               /* Removes default button border */
+}
+
+/* Styles the Get Started button in the navbar */
+.get-started {
+    background-color: #5f04c1;  /* Sets purple button background */
+    color: white;               /* Makes button text white */
+    font-size: 17px;            /* Sets button text size */
+    font-weight: bold;          /* Makes button text bold */
+    padding: 16px 28px;         /* Controls button height and width */
+    transition: 0.3s ease;      /* Creates a smooth hover transition */
+}
+
+/* Changes button background when the user hovers over it */
+.get-started:hover {
+    background-color: #5f04c1;
+}
+
+
+/* =====================================================
+   3. HERO SECTION STYLING
+   ===================================================== */
+
+/* Styles the main introductory section of the webpage */
+.hero {
+    display: flex;              /* Places text and image side by side */
+    align-items: center;        /* Vertically centers both sections */
+    justify-content: space-between; /* Creates space between text and image */
+    gap: 40px;                  /* Adds space between the two sections */
+    padding: 60px 5%;           /* Adds spacing around the hero section */
+    min-height: 520px;          /* Ensures minimum section height */
+
+    /* Creates a smooth background color transition */
+    background: linear-gradient(
+        120deg,
+        #ffffff,
+        #f8faff
+    );
+}
+
+/* Controls the width of the left-side text content */
+.hero-content {
+    width: 50%;                 /* Assigns half the available width */
+}
+
+/* Styles the main heading of the hero section */
+.hero-content h1 {
+    font-size: 58px;            /* Sets large heading size */
+    line-height: 1.2;           /* Controls spacing between heading lines */
+    font-weight: 800;           /* Makes heading extra bold */
+    margin-bottom: 25px;        /* Adds space below the heading */
+    letter-spacing: -1px;       /* Slightly reduces spacing between letters */
+}
+
+/* Highlights the Job Ready text separately */
+.hero-content h1 span {
+    color: #5f04c1;             /* Applies purple color to highlighted text */
+}
+
+/* Styles the paragraph below the main heading */
+.hero-content p {
+    font-size: 20px;            /* Sets paragraph text size */
+    color: #555555;             /* Applies grey text color */
+    line-height: 1.8;           /* Improves readability with line spacing */
+    margin-bottom: 30px;        /* Adds space below the paragraph */
+}
+
+
+/* =====================================================
+   4. HERO BUTTONS STYLING
+   ===================================================== */
+
+/* Arranges both hero buttons horizontally */
+.hero-buttons {
+    display: flex;              /* Places buttons in one row */
+    gap: 20px;                  /* Adds space between buttons */
+    flex-wrap: wrap;            /* Moves buttons to another line if needed */
+}
+
+/* Styles the primary Start Practicing button */
+.start-btn {
+    background-color: #5f04c1;  /* Sets purple background */
+    color: white;               /* Sets button text to white */
+}
+
+/* Adds spacing between button text and arrow icon */
+.start-btn i {
+    margin-left: 10px;          /* Moves arrow away from button text */
+}
+
+/* Adds hover effects to the primary button */
+.start-btn:hover {
+    background-color: #5f04c1;
+    transform: translateY(-3px); /* Moves button slightly upward */
+    box-shadow: 0 6px 15px rgba(55, 48, 163, 0.25); /* Adds shadow effect */
+}
+
+/* Styles the secondary View Problems button */
+.view-btn {
+    font-size: 18px;            /* Sets button text size */
+    font-weight: bold;          /* Makes text bold */
+    padding: 16px 30px;         /* Adds internal spacing */
+    transition: all 0.3s ease;  /* Smoothly animates hover changes */
+    background-color: white;   /* Sets white background */
+    color: #5f04c1;              /* Sets purple text */
+    border: 2px solid #c7c7e8;  /* Adds a light purple border */
+}
+
+/* Changes the appearance of the secondary button on hover */
+.view-btn:hover {
+    background-color: #eeeeff;  /* Changes background to light purple */
+    transform: translateY(-3px); /* Moves button slightly upward */
+}
+
+
+/* =====================================================
+   5. HERO IMAGE STYLING
+   ===================================================== */
+
+/* Creates a container for the student illustration */
+.hero-image {
+    width: 48%;                 /* Sets image container width */
+    min-height: 400px;          /* Maintains minimum container height */
+    position: relative;         /* Allows positioning of child elements */
+    background-color: #f5f7ff;  /* Adds light background behind image */
+    border-radius: 30px;        /* Rounds the container corners */
+    display: flex;              /* Uses flexbox to arrange image */
+    justify-content: center;    /* Horizontally centers the image */
+    align-items: center;        /* Vertically centers the image */
+    padding: 20px;               /* Adds space around the image */
+    overflow: hidden;           /* Hides anything extending outside container */
+}
+
+/* Controls the student illustration inside the hero container */
+.student-img {
+    display: block;             /* Removes extra inline image spacing */
+    width: 100%;                /* Allows image to use available width */
+    max-width: 450px;           /* Prevents image from becoming too wide */
+    max-height: 380px;          /* Limits maximum image height */
+    height: auto;               /* Maintains original image proportions */
+    object-fit: contain;        /* Displays the complete image without cropping */
+    margin: auto;               /* Centers image inside its container */
+}
+
+
+/* =====================================================
+   6. FEATURES SECTION STYLING
+   ===================================================== */
+
+/* Arranges all three feature cards in a horizontal row */
+.features {
+    display: flex;              /* Places feature cards side by side */
+    justify-content: space-between; /* Distributes cards across the section */
+    align-items: stretch;       /* Makes cards stretch to equal height */
+    gap: 25px;                  /* Adds spacing between cards */
+    padding: 40px 5%;           /* Adds space around the features section */
+}
+
+/* Creates the common design for all feature cards */
+.feature-card {
+    flex: 1;                    /* Allows all cards to share available width */
+    min-width: 0;               /* Prevents cards from exceeding their layout */
+    text-align: center;         /* Centers text and content */
+    padding: 30px 20px;         /* Adds internal spacing */
+    background-color: white;   /* Sets white card background */
+    border: 1px solid #eeeeee;  /* Adds a light border */
+    border-radius: 15px;        /* Rounds card corners */
+    box-shadow: 0 5px 15px #f1f1f1; /* Adds a subtle shadow */
+    overflow: hidden;           /* Prevents content from overflowing */
+    transition: transform 0.3s ease; /* Smoothly animates card movement */
+}
+
+/* Moves the feature card slightly upward when hovered */
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+
+/* =====================================================
+   7. FEATURE IMAGES AND TEXT
+   ===================================================== */
+
+/* Controls the images displayed inside feature cards */
+.feature-card img {
+    display: block;             /* Displays image as a block element */
+    width: 100%;                /* Allows image to use available width */
+    max-width: 180px;           /* Limits maximum image width */
+    height: 150px;              /* Sets fixed image height */
+    object-fit: contain;        /* Prevents image cropping */
+    margin: 0 auto 20px;        /* Centers image and adds bottom spacing */
+}
+
+/* Styles the heading of each feature card */
+.feature-card h2 {
+    font-size: 25px;            /* Sets heading size */
+    font-weight: bold;          /* Makes heading bold */
+    margin-bottom: 15px;        /* Adds space below heading */
+}
+
+/* Styles the description text inside feature cards */
+.feature-card p {
+    font-size: 17px;            /* Sets paragraph text size */
+    color: #666666;             /* Applies grey text color */
+    line-height: 1.7;           /* Improves readability */
+}
+
+
+/* =====================================================
+   8. RESPONSIVE DESIGN - TABLET
+   ===================================================== */
+
+/* Applies these styles when screen width is 992px or smaller */
+@media screen and (max-width: 992px) {
+
+    /* Reduces navbar spacing on tablet screens */
+    .navbar {
+        padding: 20px 4%;
+    }
+
+    /* Reduces spacing between navigation links */
+    nav {
+        gap: 18px;
+    }
+
+    /* Reduces heading size to fit smaller screens */
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    /* Reduces spacing between hero text and image */
+    .hero {
+        gap: 25px;
+    }
+
+    /* Reduces spacing between feature cards */
+    .features {
+        gap: 15px;
+    }
+
+    /* Reduces internal card spacing */
+    .feature-card {
+        padding: 25px 12px;
+    }
+}
+
+
+/* =====================================================
+   9. RESPONSIVE DESIGN - MOBILE
+   ===================================================== */
+
+/* Applies these styles when screen width is 768px or smaller */
+@media screen and (max-width: 768px) {
+
+    /* Stacks navbar elements vertically */
+    .navbar {
+        flex-direction: column; /* Changes horizontal layout to vertical */
+        gap: 20px;               /* Adds space between navbar elements */
+    }
+
+    /* Allows navigation links to wrap onto multiple lines */
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    /* Stacks hero text and image vertically */
+    .hero {
+        flex-direction: column;
+        padding: 40px 5%;
+        gap: 30px;
+    }
+
+    /* Makes hero text occupy the full available width */
+    .hero-content {
+        width: 100%;
+    }
+
+    /* Reduces main heading size for mobile screens */
+    .hero-content h1 {
+        font-size: 35px;
+    }
+
+    /* Reduces paragraph text size */
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    /* Makes hero image container occupy full width */
+    .hero-image {
+        width: 100%;
+        min-height: 350px;
+    }
+
+    /* Reduces maximum student image height */
+    .student-img {
+        max-height: 320px;
+    }
+
+    /* Stacks feature cards vertically instead of horizontally */
+    .features {
+        flex-direction: column;
+        padding: 30px 5%;
+    }
+
+    /* Makes each feature card occupy full available width */
+    .feature-card {
+        width: 100%;
+    }
+
+    /* Allows slightly larger feature images on mobile */
+    .feature-card img {
+        max-width: 200px;
+    }
+}
+
+
+/* =====================================================
+   10. RESPONSIVE DESIGN - SMALL MOBILE
+   ===================================================== */
+
+/* Applies these styles on screens 480px or smaller */
+@media screen and (max-width: 480px) {
+
+    /* Reduces website logo text size */
+    .logo {
+        font-size: 22px;
+    }
+
+    /* Further reduces main heading size */
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    /* Stacks hero buttons vertically */
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    /* Makes both buttons occupy full available width */
+    .hero-buttons button {
+        width: 100%;
+    }
+
+    /* Reduces hero image container height */
+    .hero-image {
+        min-height: 280px;
+    }
+
+    /* Reduces student illustration height */
+    .student-img {
+        max-height: 250px;
+    }
+}
