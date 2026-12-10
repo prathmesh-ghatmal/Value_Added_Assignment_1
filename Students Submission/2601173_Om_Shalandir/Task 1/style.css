@@ -1,0 +1,247 @@
+
+/* General Page Styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #171722;
+    background-color: white;
+}
+
+/* Navigation Bar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 6%;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 60px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.logo h2 {
+    font-size: 28px;
+    margin: 0;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+.menu a {
+    color: #555566;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.menu .selected {
+    color: blueviolet;
+    border-bottom: 4px solid blueviolet;
+    padding-bottom: 25px;
+}
+
+.get-started {
+    background-color: blueviolet;
+    color: white;
+    border: none;
+    border-radius: 14px;
+    padding: 17px 25px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* Main Content */
+
+.main-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 55px 6%;
+    min-height: 610px;
+}
+
+.intro {
+    width: 52%;
+}
+
+.intro h1 {
+    font-size: 60px;
+    line-height: 1.15;
+    margin: 0 0 20px;
+    font-weight: bold;
+}
+
+.intro h1 span {
+    color: blueviolet;
+}
+
+.intro p {
+    color: #626276;
+    font-size: 25px;
+    line-height: 1.5;
+    margin-bottom: 35px;
+}
+
+.illustration {
+    width: 48%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.illustration img {
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Main Buttons */
+
+.buttons {
+    display: flex;
+    gap: 30px;
+}
+
+.start-btn {
+    background-color: blueviolet;
+    color: white;
+    border: none;
+    border-radius: 14px;
+    padding: 17px 30px;
+    font-size: 21px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.view-btn {
+    background-color: white;
+    color: blueviolet;
+    border: 2px solid blueviolet;
+    border-radius: 14px;
+    padding: 15px 30px;
+    font-size: 21px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Features Section */
+
+.features {
+    display: flex;
+    justify-content: space-around;
+    gap: 25px;
+    padding: 50px 4%;
+    background-color: #f7f5ff;
+}
+
+.feature-box {
+    flex: 1;
+    background-color: white;
+    border: 1px solid #e8e3f5;
+    border-radius: 17px;
+    padding: 25px 15px;
+    text-align: center;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.07);
+}
+
+.feature-box img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.feature-box h2 {
+    font-size: 28px;
+    margin: 10px 0;
+}
+
+.feature-box p {
+    font-size: 21px;
+    color: #333333;
+    margin: 10px 0;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .menu {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 25px;
+    }
+
+    .menu .selected {
+        padding-bottom: 8px;
+    }
+
+    .main-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .intro,
+    .illustration {
+        width: 100%;
+    }
+
+    .features {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 550px) {
+
+    .intro h1 {
+        font-size: 38px;
+    }
+
+    .intro p {
+        font-size: 17px;
+    }
+
+    .intro p br {
+        display: none;
+    }
+
+    .buttons {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .menu {
+        gap: 12px;
+    }
+
+    .menu a {
+        font-size: 14px;
+    }
+
+    .feature-box h2 {
+        font-size: 23px;
+    }
+}
