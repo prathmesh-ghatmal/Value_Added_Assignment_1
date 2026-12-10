@@ -1,0 +1,310 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family:  sans-serif;
+  background-color: rgb(248, 250, 252);
+  color: rgb(30, 41, 59);
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Strict Image Sizing */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.stat-card img {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+}
+
+.avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.banner-img {
+  height: 130px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* the left side of the dashboard*/
+.sidebar {
+  width: 230px;
+  background-color: rgb(35, 37, 69);
+  color: white;
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+  padding: 0 12px;
+  margin-bottom: 32px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo img {
+  width: 32px;
+  height: 32px;
+}
+
+.nav-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: rgb(203, 213, 225);
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.sidebar a.active {
+  background-color: rgb(110, 72, 229);
+  color: white;
+  font-weight: 600;
+}
+
+.sidebar a:hover:not(.active) {
+  background-color: rgb(48, 51, 92);
+  color: white;
+}
+
+/* Main Area */
+.main-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+
+.header {
+  background-color: white;
+  padding: 18px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgb(241, 245, 249);
+}
+
+.header h1 {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Main Content */
+.content {
+  padding: 28px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Light Lavender Welcome Banner */
+.banner {
+  background-color: rgb(236, 234, 255);
+  color: rgb(30, 41, 59);
+  padding: 24px 36px;
+  border-radius: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.banner h2 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.banner p {
+  color: rgb(71, 85, 105);
+  font-size: 15px;
+  max-width: 480px;
+  line-height: 1.4;
+}
+
+/* center dashboard */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.stat-card {
+  padding: 22px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.stat-card.purple { background-color: rgb(236, 234, 255); }
+.stat-card.green  { background-color: rgb(228, 247, 236); }
+.stat-card.yellow { background-color: rgb(254, 246, 223); }
+.stat-card.pink   { background-color: rgb(253, 232, 239); }
+
+.stat-card h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: rgb(15, 23, 42);
+}
+
+.stat-card p {
+  color: rgb(71, 85, 105);
+  font-size: 14px;
+}
+
+/* Bottom 2-Column tables both left and right */
+.details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.panel {
+  background-color: white;
+  padding: 24px;
+  border-radius: 16px;
+  border: 1px solid rgb(226, 232, 240);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
+}
+
+.panel h3 {
+  font-size: 17px;
+  margin-bottom: 20px;
+}
+
+/* Courses List */
+.course {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.course:last-child {
+  margin-bottom: 0;
+}
+
+.course img {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  object-fit: contain;
+}
+
+.course-info {
+  flex: 1;
+}
+
+.course-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 15px;
+  margin-bottom: 2px;
+}
+
+.sub {
+  color: rgb(100, 116, 139);
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+/* shows how mjuch progress has been made */
+.bar {
+  background-color: rgb(226, 232, 240);
+  height: 7px;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.fill {
+  background-color: rgb(110, 72, 229);
+  height: 100%;
+  border-radius: 4px;
+}
+
+/* Assignments List that are comming*/
+.assignment {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid rgb(241, 245, 249);
+}
+
+.assignment:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.assignment-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.assignment-left img {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+}
+
+.assignment-left strong {
+  font-size: 14px;
+  display: block;
+  margin-bottom: 2px;
+}
+
+/* Soft red task status */
+.task {
+  background-color: rgb(253, 232, 239);
+  color: rgb(225, 29, 72);
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+}
