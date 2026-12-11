@@ -1,0 +1,282 @@
+/* Reset default browser spacing so we have full control over margins and padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Smooth scrolling when clicking navigation links like #about or #leaderboard */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", Arial, sans-serif;
+  background-color: #ffffff;
+  color: #111827;
+}
+
+/* Remove default underlines from all anchor links */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ================= NAVBAR STYLING ================= */
+
+.navbar {
+  width: 100%;
+  height: 100px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #eeeaf8;
+}
+
+/* Centers navbar content and places logo, links, and button evenly across the bar */
+.nav-container {
+  width: 88%;
+  max-width: 1360px;
+  height: 100%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 28px;
+  font-weight: 800;
+  color: #111c4e;
+}
+
+.logo img {
+  width: 58px;
+  height: 50px;
+  object-fit: contain;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 44px;
+}
+
+.nav-links a {
+  font-size: 20px;
+  font-weight: 600;
+  color: #47516b;
+  padding-bottom: 8px;
+}
+
+.nav-links a:hover {
+  color: #5425d8;
+}
+
+/* Highlights the active 'Home' link with purple text and a bottom underline bar */
+.nav-links a.active {
+  color: #5425d8;
+  border-bottom: 4px solid #5929e4;
+}
+
+.nav-button {
+  padding: 16px 26px;
+  background-color: #5b28d4;
+  color: #ffffff;
+  font-size: 19px;
+  font-weight: 600;
+  border-radius: 14px;
+}
+
+.nav-button:hover {
+  background-color: #4c1fb8;
+}
+
+/* ================= HERO SECTION ================= */
+
+/* Uses Flexbox to place the text block on the left and illustration on the right */
+.hero {
+  width: 88%;
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 60px 0 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.hero-content {
+  width: 50%;
+}
+
+.hero-content h1 {
+  font-size: 56px;
+  line-height: 1.15;
+  font-weight: 800;
+  color: #111827;
+  margin-bottom: 22px;
+}
+
+/* Highlights 'Job Ready' in the primary brand purple */
+.hero-content h1 span {
+  color: #5828d8;
+}
+
+.hero-content p {
+  font-size: 22px;
+  line-height: 1.5;
+  color: #606b8c;
+  margin-bottom: 34px;
+}
+
+/* Places the two hero buttons side by side */
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.primary-button,
+.secondary-button {
+  padding: 16px 32px;
+  font-size: 20px;
+  font-weight: 600;
+  border-radius: 14px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.primary-button {
+  background-color: #5b28d4;
+  color: #ffffff;
+  border: 2px solid #5b28d4;
+}
+
+.primary-button:hover {
+  background-color: #4c1fb8;
+}
+
+.arrow {
+  margin-left: 12px;
+  font-size: 24px;
+}
+
+.secondary-button {
+  background-color: #ffffff;
+  color: #5425d8;
+  border: 2px solid #713cff;
+}
+
+.secondary-button:hover {
+  background-color: #f6f2ff;
+}
+
+.hero-image {
+  width: 50%;
+  text-align: center;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 650px;
+  height: auto;
+}
+
+/* ================= FEATURES SECTION ================= */
+
+.features {
+  width: 100%;
+  padding: 50px 6%;
+  background-color: #f8f6ff;
+  border-top: 1px solid #f0ebff;
+}
+
+/* Uses CSS Grid to arrange the 3 feature cards in 3 equal columns */
+.feature-container {
+  max-width: 1360px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.feature-card {
+  padding: 30px 20px;
+  background-color: #ffffff;
+  border: 1px solid #e5e1f2;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 5px 12px rgba(34, 24, 80, 0.06);
+}
+
+.feature-icon {
+  width: 75px;
+  height: 75px;
+  margin: 0 auto 14px;
+}
+
+.feature-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.feature-card h2 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 10px;
+}
+
+.feature-card p {
+  font-size: 19px;
+  color: #41434d;
+}
+
+/* ================= RESPONSIVE DESIGN (TABLET & MOBILE) ================= */
+
+/* Stacks elements vertically on smaller screens so nothing overflows */
+@media (max-width: 900px) {
+  .navbar {
+    height: auto;
+    padding: 20px 0;
+  }
+
+  .nav-container {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .nav-links {
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 0;
+  }
+
+  .hero-content,
+  .hero-image {
+    width: 100%;
+  }
+
+  .hero-content h1 {
+    font-size: 38px;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  /* Turns 3-column grid into 1 single column on mobile */
+  .feature-container {
+    grid-template-columns: 1fr;
+  }
+}
