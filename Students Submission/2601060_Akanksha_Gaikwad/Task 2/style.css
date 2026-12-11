@@ -1,0 +1,134 @@
+body{
+margin: 0;
+font-family: Arial;
+background: #f2f2f2;
+display: flex;
+}
+
+.sidebar{
+width: 220px;
+min-height: 100vh;
+background: #1e1b4b;
+color: white;
+padding: 20px;
+}
+.sidebar h2{
+font-size: 20px;
+display: flex;
+align-items: center;
+gap: 10px;
+}
+.sidebar h2 img{
+width: 30px;
+}
+.sidebar p{
+display: flex;
+align-items: center;
+gap: 10px;
+}
+.sidebar p img{
+width: 20px;
+}
+
+.main{
+padding: 20px;
+flex: 1;
+}
+
+.heading{
+display: flex;
+justify-content: space-between;
+background: white;
+padding: 10px 20px;
+border-radius: 10px;
+}
+
+.welcome{
+background: #ede9fe;
+padding: 20px;
+border-radius: 10px;
+margin-top: 15px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+.welcome img{
+width: 200px;
+}
+
+.cards{
+display: flex;
+gap: 10px;
+margin-top: 15px;
+}
+.card{
+display: flex;
+gap: 10px;
+padding: 15px;
+flex: 1;
+border-radius: 10px;
+align-items: center;
+}
+.card img{
+width: 35px;
+height: 35px;
+}
+.c1{ background: #eef2ff; }
+.c2{ background: #e6f9ed; }
+.c3{ background: #fff4e0; }
+.c4{ background: #ffeef0; }
+
+.bottom{
+display: flex;
+gap: 15px;
+margin-top: 15px;
+}
+.box{
+background: white;
+padding: 20px;
+border-radius: 10px;
+flex: 1;
+}
+.box img{
+width: 30px;
+height: 30px;
+}
+
+.course{
+margin-top: 20px;
+}
+.course p{
+display: flex;
+align-items: center;
+gap: 10px;
+margin: 0;
+}
+.course p b{
+flex: 1;
+}
+progress{
+width: 100%;
+margin-top: 8px;
+}
+
+.assign{
+display: flex;
+align-items: center;
+gap: 10px;
+margin-top: 20px;
+}
+.assign p{
+flex: 1;
+display: flex;
+align-items: center;
+gap: 10px;
+margin: 0;
+}
+.pending{
+color: red;
+background: #ffeef0;
+padding: 4px 12px;
+border-radius: 20px;
+font-size: 12px;
+white-space: nowrap;
+}
