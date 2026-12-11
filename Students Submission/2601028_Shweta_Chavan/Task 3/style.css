@@ -1,0 +1,286 @@
+/* Basic page settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #11152f;
+    background: #fbfbff;
+}
+
+/* Top navigation bar */
+.navbar {
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5.5%;
+    background: white;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+}
+
+.logo img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.logo h2 {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 58px;
+}
+
+.navbar nav a {
+    color: #505574;
+    text-decoration: none;
+    font-size: 21px;
+    padding: 12px 0;
+}
+
+.navbar nav a.active {
+    color: #6737e8;
+    border-bottom: 4px solid #6737e8;
+}
+
+.book-button,
+.primary-button,
+.search-button {
+    color: white;
+    background: linear-gradient(110deg, #713ce9, #6035d7);
+    text-decoration: none;
+    border-radius: 15px;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.book-button {
+    padding: 15px 28px;
+}
+
+/* Main banner */
+.hero {
+    height: 456px;
+    background-image: url("images/background.png");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.hero-content {
+    padding: 50px 5.5%;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 64px;
+    line-height: 1.08;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 27px;
+    line-height: 1.45;
+    color: #f0efff;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-top: 28px;
+}
+
+.primary-button {
+    padding: 17px 30px;
+}
+
+.primary-button span {
+    margin-left: 10px;
+    font-size: 25px;
+}
+
+.outline-button {
+    color: white;
+    text-decoration: none;
+    border: 2px solid white;
+    border-radius: 16px;
+    padding: 16px 32px;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+/* Search information box */
+.search-box {
+    width: 84.5%;
+    min-height: 108px;
+    margin: -54px auto 0;
+    padding: 18px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    position: relative;
+    background: white;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px rgba(28, 26, 70, 0.14);
+}
+
+.search-item {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 23px;
+    min-height: 55px;
+    padding: 0 18px;
+    border-right: 2px solid #e2e2ed;
+}
+
+.search-item:nth-child(3) {
+    border-right: none;
+}
+
+.search-item > img {
+    width: 38px;
+    height: 42px;
+    object-fit: contain;
+}
+
+.search-item h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.search-item p {
+    color: #5a6285;
+    font-size: 20px;
+}
+
+.search-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 16px 28px;
+    white-space: nowrap;
+}
+
+.search-button img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+/* Popular destinations section */
+.destinations-section {
+    padding: 53px 3.6% 50px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 28px;
+    margin-bottom: 42px;
+}
+
+.section-heading h2 {
+    font-size: 40px;
+}
+
+.section-heading span {
+    width: 55px;
+    height: 3px;
+    border-radius: 5px;
+    background: #713ce9;
+}
+
+.destination-cards {
+    display: flex;
+    gap: 26px;
+}
+
+.destination-card {
+    flex: 1;
+    height: 248px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 23px;
+}
+
+.destination-card > img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+/* Dark shade behind the text on each destination image */
+.destination-card::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 58%;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.72));
+}
+
+.card-details {
+    position: absolute;
+    z-index: 1;
+    left: 28px;
+    right: 18px;
+    bottom: 20px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    color: white;
+}
+
+.card-details h3 {
+    font-size: 31px;
+    margin-bottom: 6px;
+}
+
+.card-details p {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 20px;
+}
+
+.card-details p img {
+    width: 20px;
+    height: 24px;
+    object-fit: contain;
+}
+
+.price {
+    color: #11152f;
+    background: white;
+    padding: 9px 17px;
+    border-radius: 25px;
+    font-size: 20px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* Tablet screen */
+
+
+/* Mobile screen */
+
