@@ -1,0 +1,280 @@
+body {
+    margin: 0;
+}
+
+.sidebar {
+    height: 730px;
+    width: 200px;
+    background-color: rgb(68, 0, 128);
+    color: white;
+    flex-shrink: 0;
+    
+}
+.logo {
+    display: flex;
+    align-items: center;
+}
+.Dashboard {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+}
+
+#img1 {
+    height: 30px;
+    width: 30px;
+    margin-left: 14px;
+    margin-right: 8px;
+    margin-top: 3px;
+    vertical-align: middle;
+}
+
+.dash {
+    background-color: purple;
+    height: 50px;
+    width: 180px;
+    margin-left: 4px;
+    border-radius: 8px;
+    margin-top: 25px;
+}
+.header {
+    height: 50px;
+    border: 2px solid black;
+    flex: 1;
+    align-content: center;
+}
+ a {
+    vertical-align: middle;
+    font-size: 18px;
+ }
+#line {
+    border: none;
+    border-top: 1px solid darkgrey;
+    width: 150px;
+    margin: 12px;
+}
+#bell {
+    margin-left: 950px;
+}
+
+#t1 {
+    font-weight: bold;
+    font-size: 20px;
+    margin-left: 10px;
+}
+.content {
+    border: 2px solid black;
+    margin-top: 17px;
+    height: 230px;
+    width: 1240px;
+    border-radius: 9px;
+    margin-left: 30px;
+    background-color: #E5CFFB;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 25px;
+}
+.info {
+    margin-left: 25px;
+}
+.right-side {
+    flex: 1;
+}
+
+#h1 {
+    font-weight: bold;
+    font-size: 45px;
+    margin: 0;
+}
+p {
+    font-size: 19px;
+    margin: 0;
+}
+
+#img2 {
+    height: 250px;
+    width: auto;
+}
+.image {
+   display: block;
+}
+
+#img10 {
+    height: 70px;
+    width: 70px;
+    margin-top: 8px;
+    margin-left: 25px;
+    margin-right: 20px;
+}
+
+.course {
+    border: 2px solid black;
+    height: 100px;
+    width: 300px;
+    display: flex;
+    align-items: center; 
+    box-sizing: border-box;
+    border-radius: 10px;
+    background-color: #D4C4F7;
+
+}
+.ass {
+    border: 2px solid black;
+    height: 100px;
+    width: 300px;
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+    border-radius: 10px;
+    background-color: #BFEBD0;
+
+}
+.prog {
+    border: 2px solid black;
+    height: 100px;
+    width: 300px;
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+    border-radius: 10px;
+    background-color: #FFE5A3;
+
+}
+.calendar {
+    border: 2px solid black;
+    height: 100px;
+    width: 300px;
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+    border-radius: 10px;
+    background-color: #FBC6D0;
+}
+
+.Bottom-Part {
+    width: 1270px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 16px;
+    margin-left: 25px;
+}
+.Last-Part {
+    display: flex;
+}
+.report {
+    height: 250px;
+    width: 620px;
+    border: 2px solid darkgrey;
+    margin-top: 14px;
+    margin-left: 25px;
+    border-radius: 12px;
+    padding: 0 15px;
+    box-sizing: border-box;
+}
+
+.upcoming {
+    height: 250px;
+    width: 620px;
+    border: 2px solid darkgrey;
+    margin-top: 14px;
+    margin-left: 25px;
+    border-radius: 12px;
+    padding: 0 15px;
+}
+h3 {
+    border-bottom: 1px solid darkgrey;
+    padding-bottom: 8px;
+    margin: 12px 0 6px 0;
+}
+
+h4 {
+    border-bottom: 1px solid darkgrey;
+    padding-bottom: 8px;
+    margin: 12px 0 6px 0;
+    font-size: 20px;
+}
+
+.Notes {
+    display: flex;
+    margin-left: 20px;
+    padding: 7px 0;
+    align-items: center;
+    gap: 15px;
+}
+.Notes p {
+    margin-left: 12px;
+}
+
+#img11 {
+    height: 30px;
+    width: 30px;
+}
+
+#img12 {
+    height: 30px;
+    width: 30px;
+}
+#p3 {
+    font-weight: bold;
+}
+
+.web {
+    display: flex;
+    margin-left: 25px;
+    align-items: center;
+    gap: 15px;
+    padding: 8px 0;
+}
+.py {
+    display: flex;
+    margin-left: 25px;
+    align-items: center;
+    gap: 15px;
+    margin-top: 0;
+    padding: 8px 0;
+}
+.data {
+    display: flex;
+    margin-left: 25px;
+    align-items: center;
+    gap: 15px;
+    padding: 8px 0;
+
+}
+.web p,.py p,.data p{
+    flex: 1;
+    margin-left: 15px;
+    gap: 5px;
+}
+#pending {
+   background-color: #FBC6D0;
+   height: 25px;
+   width: 85px;
+   border-radius: 8px;
+   margin: 0 0 0 auto;
+   font-size: 18px;
+   color: red; 
+}
+#title {
+    font-weight: bold;
+}
+span {
+    color: rgba(128, 128, 128, 0.858);
+}
+.percent-box {
+    width: 150px;
+}
+
+.percent-box span {
+    display: block;
+    text-align: right;
+    font-size: 14px;
+    color: black;
+}
+
+progress {
+    width: 100%;
+    height: 14px;
+    accent-color: purple;
+}
