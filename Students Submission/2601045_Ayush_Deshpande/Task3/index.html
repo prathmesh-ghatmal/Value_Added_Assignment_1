@@ -1,0 +1,273 @@
+#Task 3 index.html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Skilli Travel</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+
+        <div class="logo">
+            <img src="C:\Users\Ayush Deshpande\Value_Added_Assignment_1\Task 3\Assets\04.png" alt="Airplane4">
+            <h2>Skilli Travel</h2>
+        </div>
+
+        <nav class="nav-links">
+            <a href="#" class="active">Home</a>
+            <a href="#destinations">Destinations</a>
+            <a href="#packages">Packages</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <a href="#packages" class="book-btn">Book Now</a>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    
+<section class="hero">
+
+    <img src="C:\Users\Ayush Deshpande\Value_Added_Assignment_1\Task 3\Assets\07.png" alt="Travel Background" class="hero-bg">
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+
+        <h1>
+            Explore the World<br>
+            with Skilli Travel
+        </h1>
+
+        <p>
+            Discover amazing destinations, curated travel<br>
+            packages, and unforgettable experiences.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#destinations" class="primary-btn">
+                Explore Packages <span>→</span>
+            </a>
+
+            <a href="#contact" class="secondary-btn">
+                Contact Us
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+    <!-- SEARCH PANEL -->
+    <section class="search-wrapper">
+
+        <div class="search-panel">
+
+
+            <!-- DESTINATION -->
+            <div class="search-field">
+
+                <div class="search-icon">
+                    <img src="C:\Users\Ayush Deshpande\Value_Added_Assignment_1\Task 3\Assets\03.png" alt="Destination3">
+                </div>
+
+                <div class="field-content">
+                    <h3>Destination</h3>
+
+                    <select aria-label="Choose destination">
+                        <option value="">Where to go?</option>
+                        <option>Lonavala</option>
+                        <option>Goa</option>
+                        <option>Manali</option>
+                    </select>
+                </div>
+
+            </div>
+
+
+            <!-- TRAVEL DATE -->
+            <div class="search-field">
+
+                <div class="search-icon">
+                    <img src="C:\Users\Ayush Deshpande\Value_Added_Assignment_1\Task 3\Assets\02.png" alt="Calendar2">
+                </div>
+
+                <div class="field-content">
+                    <h3>Travel Date</h3>
+
+                    <input type="date" aria-label="Travel date">
+
+                </div>
+
+            </div>
+
+
+            <!-- TRAVELERS -->
+            <div class="search-field">
+
+                <div class="search-icon">
+                    <img src="C:\Users\Ayush Deshpande\Value_Added_Assignment_1\Task 3\Assets\01.png" alt="Travelers1">
+                </div>
+
+                <div class="field-content">
+                    <h3>Travelers</h3>
+
+                    <select aria-label="Number of travelers">
+                        <option>1 Traveler</option>
+                        <option>2 Travelers</option>
+                        <option>3 Travelers</option>
+                        <option>4 Travelers</option>
+                        <option>5+ Travelers</option>
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- SEARCH BUTTON -->
+            <button class="search-btn">
+
+                <img src="C:\Users\Ayush Deshpande\Value_Added_Assignment_1\Task 3\Assets\05.png" alt="Search5">
+
+                Search
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- POPULAR DESTINATIONS -->
+    <section class="destinations-section" id="destinations">
+
+        <div class="section-title">
+
+            <span></span>
+
+            <h2>Popular Destinations</h2>
+
+            <span></span>
+
+        </div>
+
+
+        <div class="destination-grid">
+
+
+            <!-- LONAVALA -->
+            <div class="destination-card">
+
+                <img class="destination-image"
+                    src="C:\Users\Ayush Deshpande\Value_Added_Assignment_1\Task 3\Assets\08.png"
+                    alt="Lonavala8">
+
+                <div class="destination-overlay"></div>
+
+                <div class="destination-info">
+
+                    <div class="destination-details">
+
+                        <h3>Lonavala</h3>
+
+                        <p>
+                            <img src="C:\Users\Ayush Deshpande\Value_Added_Assignment_1\Task 3\Assets\06.png" alt="Location6">
+                            Maharashtra
+                        </p>
+
+                    </div>
+
+                    <span class="price">₹4,999</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- GOA -->
+            <div class="destination-card">
+
+                <img class="destination-image"
+                    src="C:\Users\Ayush Deshpande\Value_Added_Assignment_1\Task 3\Assets\10.png"
+                    alt="Goa10">
+
+                <div class="destination-overlay"></div>
+
+                <div class="destination-info">
+
+                    <div class="destination-details">
+
+                        <h3>Goa</h3>
+
+                        <p>
+                            <img src="C:\Users\Ayush Deshpande\Value_Added_Assignment_1\Task 3\Assets\06.png" alt="Location6">
+                            India
+                        </p>
+
+                    </div>
+
+                    <span class="price">₹8,999</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- MANALI -->
+            <div class="destination-card">
+
+                <img class="destination-image"
+                    src="C:\Users\Ayush Deshpande\Value_Added_Assignment_1\Task 3\Assets\09.png"
+                    alt="Manali9">
+
+                <div class="destination-overlay"></div>
+
+                <div class="destination-info">
+
+                    <div class="destination-details">
+
+                        <h3>Manali</h3>
+
+                        <p>
+                            <img src="C:\Users\Ayush Deshpande\Value_Added_Assignment_1\Task 3\Assets\06.png" alt="Location6">
+                            Himachal Pradesh
+                        </p>
+
+                    </div>
+
+                    <span class="price">₹12,999</span>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+</body>
+
+</html>
