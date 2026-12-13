@@ -1,0 +1,178 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+
+body {
+  font-family: Arial;
+  background-color: #ffffff;
+  color: #111827;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* ---------- navigation bar ---------- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 60px;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 24px;
+  font-weight: bold;
+  color: #2e1065;
+}
+
+.logo img {
+  width: 36px;
+}
+
+nav a {
+  margin: 0 16px;
+  text-decoration: none;
+  color: #4b5563;
+  font-size: 16px;
+  padding-bottom: 6px;
+}
+
+nav a.active {
+  color: #5b2fc9;
+  border-bottom: 3px solid #5b2fc9;
+}
+
+
+/* buttons */
+.btn {
+  padding: 11px 24px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background-color: #5b2fc9;
+  color: white;
+  border: 2px solid #5b2fc9;
+}
+
+.btn-outline {
+  background-color: white;
+  color: #5b2fc9;
+  border: 2px solid #5b2fc9;
+}
+
+/* css for hero section  */
+.hero {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 60px;
+}
+
+.hero-text {
+  width: 50%;
+}
+
+.hero-text h1 {
+  font-size: clamp(30px, 6.5vh, 50px);
+  line-height: 1.2;
+}
+
+.hero-text h1 span {
+  color: #5b2fc9;
+}
+
+.hero-text p {
+  font-size: 17px;
+  color: #6b7280;
+  margin: 16px 0 24px;
+  line-height: 1.5;
+}
+
+.hero-buttons .btn {
+  margin-right: 14px;
+}
+
+.hero-buttons .btn-outline {
+  margin-left: 3px;
+}
+
+
+.hero-image {
+  width: 46%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 6px;
+  margin-right: -6px;
+}
+
+.hero-image img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+/* css for features section  */
+.features {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 26px;
+  padding: 20px 60px 24px;
+  background-color: #f8f7ff;
+}
+
+.card {
+  width: 30%;
+  background-color: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 16px 20px;
+  text-align: center;
+}
+
+.card .icon {
+  height: 40px;
+  margin-bottom: 8px;
+}
+
+.card h3 {
+  font-size: 20px;
+  margin-bottom: 4px;
+}
+
+.card p {
+  font-size: 15px;
+  color: #4b5563;
+}
+
+
+/* for pointer hovering */
+nav a {
+  cursor: pointer;
+}
+
+nav a:hover {
+  color: #5b2fc9;
+}
