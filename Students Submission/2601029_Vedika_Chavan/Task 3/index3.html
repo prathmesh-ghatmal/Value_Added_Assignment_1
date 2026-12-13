@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skilli Travel</title>
+  <link rel="stylesheet" href="style3.css"> <!-- linked our css file here -->
+</head>
+<body>
+
+  <!-- top navbar -->
+  <header class="navbar">
+    <div class="logo"> <!-- kept logo and website name together -->
+      <img src="Assets/04.png" alt="logo">
+      <span>Skilli Travel</span>
+    </div>
+
+    <nav class="menu"> <!-- used nav for all the menu links -->
+      <a href="#" class="active">Home</a> <!-- made home active -->
+      <a href="#">Destinations</a>
+      <a href="#">Packages</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+
+    <a href="#" class="btn-book">Book Now</a> <!-- added book now button in navbar -->
+  </header>
+
+  <!-- hero banner with background photo -->
+  <section class="hero"> <!-- main banner of our travel website -->
+    <div class="hero-content"> <!-- kept heading, paragraph and buttons here -->
+      <h1>Explore the World<br>with Skilli Travel</h1>
+      <p>Discover amazing destinations, curated travel<br>packages, and unforgettable experiences.</p>
+      <!--  <img src="Assets/07.png" alt="backgroundphoto">-->
+      <div class="hero-buttons"> <!-- both buttons are kept together -->
+        <a href="#" class="btn-purple">Explore Packages &rarr;</a>
+        <a href="#" class="btn-glass">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- overlapping search bar -->
+  <div class="search-bar"> <!-- used this bar to show travel search details -->
+    <div class="search-item"> <!-- first item is for destination -->
+      <img src="Assets/03.png" alt="location">
+      <div>
+        <h4>Destination</h4>
+        <p>Where to go?</p>
+      </div>
+    </div>
+
+    <div class="divider"></div> <!-- used divider to separate search items -->
+
+    <div class="search-item"> <!-- second item is for travel date -->
+      <img src="Assets/02.png" alt="date">
+      <div>
+        <h4>Travel Date</h4>
+        <p>Select date</p>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="search-item"> <!-- third item shows number of travelers -->
+      <img src="Assets/01.png" alt="travelers">
+      <div>
+        <h4>Travelers</h4>
+        <p>1 Traveler</p>
+      </div>
+    </div>
+
+    <button class="btn-search"> <!-- used button for search option -->
+      <img src="Assets/05.png" alt="search"> Search
+    </button>
+  </div>
+
+  <!-- popular destinations section -->
+  <section class="destinations"> <!-- kept all destination cards in this section -->
+    <div class="section-title"> <!-- heading with lines on both sides -->
+      <span class="line"></span>
+      <h2>Popular Destinations</h2>
+      <span class="line"></span>
+    </div>
+
+    <div class="cards-grid"> <!-- used grid to keep all three cards together -->
+
+      <!-- card 1: lonavala -->
+      <div class="dest-card lonavala">
+        <div class="card-bottom"> <!-- destination name and price are shown here -->
+          <div>
+            <h3>Lonavala</h3>
+            <p><img src="Assets/06.png" alt=""> Maharashtra</p>
+          </div>
+          <span class="price">&#8377;4,999</span>
+        </div>
+      </div>
+
+      <!-- card 2: goa -->
+      <div class="dest-card goa">
+        <div class="card-bottom">
+          <div>
+            <h3>Goa</h3>
+            <p><img src="Assets/06.png" alt=""> India</p>
+          </div>
+          <span class="price">&#8377;8,999</span>
+        </div>
+      </div>
+
+      <!-- card 3: manali -->
+      <div class="dest-card manali">
+        <div class="card-bottom">
+          <div>
+            <h3>Manali</h3>
+            <p><img src="Assets/06.png" alt=""> Himachal Pradesh</p>
+          </div>
+          <span class="price">&#8377;12,999</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</body>
+</html>
