@@ -31,17 +31,18 @@ nav a {
     text-decoration: none;
     color: black;
     font-size: 17px;
-    margin: 12px;
+    margin: 40px;
 }
 
 /*Highlight Home */
 .active {
-    color: purple;
+    color: rgb(94, 13, 235);
+    text-decoration: underline;
 }
 
 /*Style the Get Started button */
 .top-button {
-    background-color: purple;
+    background-color: rgb(94, 13, 235);
     color: white;
     padding: 12px 20px;
     text-decoration: none;
@@ -69,7 +70,7 @@ nav a {
 
 /*Highlight Job Ready */
 .content-text span {
-    color: purple;
+    color: rgb(94, 13, 235);
 }
 
 /*Paragraph */
@@ -90,7 +91,7 @@ nav a {
 
 /*Style the first button */
 .primary-button {
-    background-color: purple;
+    background-color: rgb(94, 13, 235);
     color: white;
     padding: 12px 20px;
     text-decoration: none;
@@ -100,10 +101,10 @@ nav a {
 
 /*Style the second button */
 .secondary-button {
-    color: purple;
+    color: rgb(94, 13, 235);
     padding: 12px 20px;
     text-decoration: none;
-    border: 1px solid purple;
+    border: 1px solid rgb(94, 13, 235);
     border-radius: 8px;
 }
 
