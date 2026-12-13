@@ -88,7 +88,7 @@
     background-color: #5728bd;
 }
 
-/* Responsive Design */
+
 @media (max-width: 900px) {
     .navbar {
         padding: 0 3%;
@@ -503,6 +503,7 @@
 
 
 
+
 .destinations-section {
     width: 100%;
     padding: 55px 3.5% 60px;
@@ -519,13 +520,11 @@
     margin-bottom: 42px;
 }
 
-
 .section-heading h2 {
     font-size: 40px;
     font-weight: 800;
     color: #17172d;
 }
-
 
 .section-heading span {
     width: 55px;
@@ -600,6 +599,7 @@
     margin-bottom: 7px;
 }
 
+
 .destination-details p {
     font-size: 17px;
     display: flex;
@@ -611,7 +611,6 @@
 .destination-details p i {
     font-size: 18px;
 }
-
 
 .destination-price {
     background-color: #ffffff;
