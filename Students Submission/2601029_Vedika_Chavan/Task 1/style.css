@@ -1,0 +1,199 @@
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box; /* gets applied to complete page */
+    font-family: Arial;
+}
+
+/* navbar is used to create the top navigation bar */
+.navbar {
+    width: 100%;
+    height: 50px;
+    background-color: white;
+    display: flex; /* turns element into a flex container */
+    align-items: center; /* aligns items vertically in center */
+    justify-content: space-between; /* gives space between each item */
+    padding-left: 50px; /* adds space from left side */
+    padding-right: 50px; /* adds space from right side */
+    border-bottom: 1px solid lightgray;
+}
+
+/* used to arrange logo and text together */
+.logo {
+    display: flex; /* arranges items in a row */
+    align-items: center; /* aligns logo and text in center */
+    gap: 1px; /* leaves gap between the logo and text */
+}
+
+/* setting size for logos here */
+.logo img {
+    width: 90px;
+    height: 60px;
+}
+
+.logo h2 {
+    font-size: 32px;
+    color: #151936;
+}
+
+/* pages class is used to arrange all navigation links */
+.pages {
+    display: flex; /* displays all links in a row */
+    gap: 50px; /* gives gap between each page name */
+}
+
+/* styling the links inside pages class */
+.pages a {
+    text-decoration: none; /* removes underline */
+    color: #414761;
+    font-size: 21px;
+    border-bottom: 5px solid transparent;
+    padding-bottom: 25px; /* gives space at bottom */
+    padding-top: 25px; /* gives space at top */
+}
+
+/* hover effect is applied when mouse moves on links */
+.pages a:hover {
+    color: #5925d5;
+    border-bottom: 10px solid #5925d5;
+}
+
+/* used to style the button in navbar */
+.button a {
+    text-decoration: none;
+    background-color: #5925d5;
+    color: white;
+    padding: 15px 25px; /* adds space inside button */
+    border-radius: 15px; /* makes button corners round */
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* home-page is used to create the main section of webpage */
+.home-page {
+    width: 100%;
+    height: 550px;
+    background-color: white;
+    display: flex; /* arranges text and image in a row */
+    align-items: center; /* aligns the content in center */
+    justify-content: space-between; /* gives space between text and image */
+    padding-right: 50px;
+    padding-left: 50px;
+    border-bottom: 1px solid lightgray;
+}
+
+/* prac-page contains the main heading and paragraph */
+.prac-page {
+    width: 50%;
+}
+
+.prac-page h1 {
+    font-size: 60px;
+    color: black;
+}
+
+/* span is used to give different colour to selected text */
+.prac-page span {
+    color: #5925d5;
+}
+
+.prac-page p {
+    font-size: 20px;
+    color: grey;
+    margin-top: 20px; /* gives space above paragraph */
+}
+
+/* used to arrange both buttons in a row */
+.main-buttons {
+    display: flex; /* displays buttons in a row */
+    gap: 38px; /* gives space between buttons */
+    margin-top: 30px; /* adds space above buttons */
+}
+
+/* common styling for both buttons */
+.main-buttons button {
+    font-size: 20px;
+    font-weight: bold;
+    padding: 17px; /* gives space inside button */
+    border-radius: 10px; /* makes corners round */
+    cursor: pointer; /* changes cursor to hand symbol */
+}
+
+/* styling for start button */
+.start {
+    background-color: #5925d5;
+    color: white;
+    border: none; /* removes default border */
+}
+
+/* styling for view button */
+.view {
+    background-color: white;
+    color: #5925d5;
+    border-color: #5925d5;
+}
+
+/* prac-img is used to display the main image */
+.prac-img {
+    width: 50%;
+    height: 450px;
+    display: flex; /* makes image container flexible */
+    justify-content: center; /* aligns image horizontally in center */
+    align-items: center; /* aligns image vertically in center */
+}
+
+.prac-img img {
+    width: 100%;
+    height: 500px;
+    object-fit: contain; /* displays full img without stretching and cropping */
+}
+
+/* cards class is used to arrange all feature cards */
+.cards {
+    width: 110%;
+    height: 300px;
+    display: flex; /* arranges all cards in a row */
+    justify-content: center; /* aligns cards horizontally in center */
+    align-items: center; /* aligns cards vertically in center */
+    padding: 30px 50px;
+    gap: 40px; /* here gap will give space between each cards */
+    background-color: rgb(239, 231, 239);
+}
+
+/* features class is used to design individual cards */
+.features {
+    width: 35%;
+    height: 200px;
+    background-color: white;
+    padding: 30px; /* will give space between the card */
+    border-radius: 20px; /* makes card corners round */
+    border-color: grey;
+    display: flex; /* turns card into flex container */
+    flex-direction: column; /* arranges items one below another */
+    align-items: center; /* aligns items in center */
+    justify-content: center; /* aligns content vertically in center */
+    text-align: center; /* aligns text in center */
+}
+
+/* styling heading inside each card */
+.features h2 {
+    font-size: 20px;
+    color: black;
+    margin-bottom: 15px; /* gives space below heading */
+}
+
+/* styling paragraph inside each card */
+.features p {
+    font-size: 12px;
+    color: grey;
+}
+
+/* setting size for images inside cards */
+.features img {
+    width: 30px;
+    height: 50px;
+    display: block; /* displays image as block element */
+    object-fit: contain; /* displays complete image */
+    margin-bottom: 15px; /* gives space below image */
+}
