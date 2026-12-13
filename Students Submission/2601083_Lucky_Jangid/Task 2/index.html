@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="main">
+            <div class="part1"> <!--making two partion one for menu and other for the whole window-->
+                    <div class="logoandname"> <!--using divs for each menus as (block element)-->
+                            <img  id="hat" src="17.png" alt="">
+                            <span id="studentportal"> Student <br> Portal </span>
+                    </div>
+                    <div class="menu"> 
+                        <div class="inmenu  active"><!--used two class in a same div-->
+                            <img src="13.png" style="width: 25px;" alt="">
+                            <span class="menuname dashboardcolor">Dashboard</span> 
+                        </div><!--menuname for each option-->
+                        <div class="inmenu">
+                            <img  src="12.png" style="width: 30px;" alt="">
+                            <span class="menuname">Assignments</span>
+                        </div>
+                        <div class="inmenu">
+                            <img  src="04.png" style="width: 30px;" alt="">
+                            <span class="menuname"> Courses</span>
+                        </div>
+                        <div class="inmenu">
+                            <img src="10.png" style="width: 30px;" alt="">
+                            <span class="menuname"> Progress</span>
+                        </div>
+                        <div class="inmenu">
+                            <img  src="09.png"style="width: 30px;" alt="">
+                            <span class="menuname" > Profile</span>
+                        </div>
+                        <hr>
+                        <div class="inmenu">
+                            <img  src="08.png" style="width: 30px;" alt="">
+                            <span class="menuname">Logout</span>
+                        </div>
+                    </div>
+            </div>
+
+            <!--using flexbox as display-->
+            <div class="part2">
+                <!--There section 1.header , 2.welcome message div 3.data div 4.main content div-->
+                <div class="headerdiv"> <!--The upper header -->
+                    <div class="one">
+                        <h2 id="dashboard">Dashboard</h2>
+                        
+                        <img id="notificationimg" src="16.png" alt="">
+                    </div>
+                    <div class="two">
+                             <img id="profileimg" src="15.png" alt="">
+                             <span id="name">Lucky</span>
+                            <span id="arrow">^</span>
+                    </div>
+                </div>
+                <hr>
+                <div class="welcomediv">
+                        <div class="welcomedivpart1" style="display: inline;">
+                            <p id="welcomemsg1">Welcome Back, Lucky!</p>
+                            <h4 id="welcomemsg2">Continue your learning journey and complete your <br> pending 
+                             assignments</h4>
+                        </div>
+                        <img  id="mainimg" src="18.png" alt="">
+
+                        
+                </div>
+
+                <div class="datadiv">
+
+                    <div id="datadiv1" class="datadivs">
+                        <img src="11.png" alt="" style="width:60px;">
+                        <div class="card">
+                            <h3 style="font-size: 25px;">3</h3>
+                            <p>Courses</p>
+                        </div>
+                    </div>
+
+                    <div id="datadiv2" class="datadivs">
+                        <img src="03.png" alt="" style="width:60px;">
+                        <div class="card">
+                            <h3  style="font-size: 25px;">12</h3>
+                            <p>Assignments</p>
+                        </div>
+                    </div>
+
+                    <div id="datadiv3" class="datadivs">
+                        <img src="02.png" alt="" style="width:60px;">
+                        <div class="card">
+                            <h3  style="font-size: 25px;">78%</h3>
+                            <p>Progress</p>
+                        </div>
+                    </div>
+                    <div id="datadiv4" class="datadivs">
+                        <img src="01.png" alt="" style="width:60px;">
+                        <div class="card">
+                            <h3  style="font-size: 25px;">5</h3>
+                            <p>Due This week</p>
+                        </div>
+                </div>
+                </div>
+                <div class="maincontentinfo">
+                    <div class="progress">
+                        <p id="progressparaone">Your Courses</p>
+                        <div class="progress1">
+                            <!--outer main div-->
+                            <div class="progressouter1"><!--here two divs that are in a div using 
+                                display as flex--> 
+                                <img src="07.png" alt="" style="width: 50px;">
+                                <div class="progressinner">
+                                    <p style="font-weight: bolder; font-size: 20px;padding-bottom: 5px;">Webdevelopemnt</p>
+                                    <span style="font-size: 15px; color: gray; padding: 5px;">HTML,CSS,Javascript</span>
+                                </div> 
+                            </div>
+                            <div class="progressouter2">
+                                <p>80%</p>
+                                <img src="19.png" alt="" style="width: 60px;">
+                            </div>
+
+                        </div>
+                        <div class="progress2">
+                            <div class="progressouter1">
+                                <img src="07.png" alt="" style="width: 50px;">
+                                <div class="progressinner"> <!--inline styling-->
+                                    <p style="font-weight: bolder; font-size: 20px;padding-bottom: 5px;">Python Programming</p>
+                                    <span style="font-size: 15px; color: gray; padding: 5px;">Basic to Advanced</span>
+                                </div>
+                            </div>
+                            <div class="progressouter2">
+                                <p>70%</p>
+                                <img src="19.png" alt="" style="width: 60px;">
+                            </div>
+                        </div>
+                        <div class="progress3">
+                            <div class="progressouter1">
+                                <img src="07.png" alt="" style="width: 50px;">
+                                <div class="progressinner">
+                                    <p style="font-weight: bolder; font-size: 20px;padding-bottom: 5px;">Database System</p>
+                                    <span style="font-size: 15px; color: gray; padding: 5px;">SQL,Normalization ,Queries</span>
+                                </div>
+                            </div>
+                            <div class="progressouter2">
+                                <p>80%</p>
+                                <img src="19.png" alt="" style="width: 60px;">
+                            </div>
+                        </div>
+
+                    </div>
+
+                     <div id="undone">
+                        <p id="undoneparafirst">Upcomming Assignments</p>
+                        <div class="undone1">
+                            <img src="14.png" alt="" style="width: 25px;">
+                            <div>
+                            <p class="undonepara">Create a Responsive Landing Page</p>
+                            <p>Due:20 Nov 2026</p>
+                            </div>
+                            <span class="pending-badge">Pending</span>
+                        </div>
+                        <hr>
+                        <div class="undone1">
+                            <img src="14.png" alt=""  style="width: 25px;">
+                            <div>
+                            <p class="undonepara">Array Problem set</p>
+                            <p>Due:22 Nov 2026</p>
+                            </div>
+                          <span class="pending-badge">Pending</span>
+                        </div>
+                        <hr>
+                        <div class="undone1">
+                            <img src="14.png" alt=""  style="width: 25px;"> 
+                            <div>
+                            <p class="undonepara">DBMS SQL Queries</p>
+                            <p>Due:25 Nov 2026</p>
+                            </div>
+                            <span class="pending-badge">Pending</span>
+                        </div>
+                    </div>
+            </div>
+
+        </div>
+
+    </div>
+</body>
+</html>
