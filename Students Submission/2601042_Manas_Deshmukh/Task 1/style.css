@@ -1,0 +1,184 @@
+/* Basic page styling: removed default margin and set a clean font */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #141726;
+}
+
+/* Top navigation bar arranged in one row using flex */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+/* Aligns logo icon and brand text side by side */
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+/* Fixed size for the small logo image */
+.logo img {
+    width: 70px;
+    height: 50px;
+}
+
+/* Gap between logo image and title text */
+.logo h2 {
+    margin-left: 10px;
+}
+
+/* Removed underline and added spacing between nav links */
+nav a {
+    text-decoration: none;
+    color: #444444;
+    margin: 0 15px;
+}
+
+/* Purple CTA button on the right side of the header */
+.start {
+    background-color: #6b38d8;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+/* Hero section: places text and image side by side */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 60px;
+}
+
+/* Left column takes half the width on desktop */
+.content {
+    width: 50%;
+}
+
+/* Larger main heading so it stands out first */
+.content h1 {
+    font-size: 45px;
+}
+
+/* Highlights "Job Ready" in the brand's purple shade */
+.content span {
+    color: #6b38d8;
+}
+
+/* Subheading text color and bottom gap before buttons */
+.content p {
+    color: #555555;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+/* Primary filled button with padding and rounded corners */
+.button {
+    background-color: #6b38d8;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+/* Secondary outlined button next to the main button */
+.button2 {
+    color: #6b38d8;
+    border: 1px solid #6b38d8;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-left: 10px;
+}
+
+/* Right column for the hero illustration */
+.image {
+    width: 50%;
+}
+
+/* Makes the hero image fit inside its container */
+.image img {
+    width: 100%;
+}
+
+/* Features section with soft purple background and 3 cards in a row */
+.features {
+    display: flex;
+    justify-content: space-around;
+    background-color: #f6f3fc;
+    padding: 40px;
+}
+
+/* Individual feature card styling */
+.box {
+    background-color: white;
+    text-align: center;
+    padding: 25px;
+    width: 28%;
+    border: 1px solid #eeeeee;
+    border-radius: 10px;
+}
+
+/* Icon size inside each feature card */
+.box img {
+    width: 45px;
+    height: 45px;
+}
+
+/* Feature card title size */
+.box h3 {
+    font-size: 18px;
+}
+
+/* Feature card description styling */
+.box p {
+    color: #555555;
+    font-size: 14px;
+}
+
+/* Mobile layout adjustments for screens 600px wide or smaller */
+@media (max-width: 600px) {
+    header {
+        padding: 15px;
+    }
+
+    /* Hides desktop nav links on small screens */
+    nav {
+        display: none;
+    }
+
+    /* Stacks hero text and image vertically on mobile */
+    .hero {
+        flex-direction: column;
+        padding: 30px;
+    }
+
+    .content {
+        width: 100%;
+    }
+
+    /* Smaller heading font so it fits mobile screens cleanly */
+    .content h1 {
+        font-size: 32px;
+    }
+
+    .image {
+        width: 100%;
+    }
+
+    /* Stacks feature cards vertically on mobile */
+    .features {
+        flex-direction: column;
+    }
+
+    /* Full-width feel with spacing between stacked cards */
+    .box {
+        width: auto;
+        margin-bottom: 15px;
+    }
+}
