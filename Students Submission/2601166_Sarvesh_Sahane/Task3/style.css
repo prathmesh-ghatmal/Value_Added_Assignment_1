@@ -1,0 +1,269 @@
+/* This removes the default spacing from the page */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* This sets the basic font and background */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+}
+
+/* This styles the navbar */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 5.5%;
+    background-color: white;
+}
+
+/* This keeps the logo and name together */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.logo h2 {
+    font-size: 28px;
+    color: #11142c;
+}
+
+/* This keeps the navigation links in one row */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 55px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #505575;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px 0;
+}
+
+/* This highlights the active link */
+.nav-links a.active {
+    color: #6846d3;
+    border-bottom: 3px solid #6846d3;
+}
+
+/* This styles the book now button */
+.book-btn {
+    text-decoration: none;
+    color: white;
+    background-color: #6846d3;
+    padding: 15px 28px;
+    border-radius: 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* This styles the hero banner */
+.hero {
+    min-height: 460px;
+    background-image: linear-gradient(rgba(20, 25, 60, 0.35), rgba(20, 25, 60, 0.35)), url("/Task 3/Assets/07.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 60px 5.5%;
+    color: white;
+}
+
+/* This keeps the hero text in place */
+.hero-content {
+    max-width: 600px;
+}
+
+.hero-content h1 {
+    font-size: 60px;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 22px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* This keeps both hero buttons together */
+.hero-buttons {
+    display: flex;
+    gap: 25px;
+}
+
+/* This styles the explore button */
+.explore-btn {
+    text-decoration: none;
+    color: white;
+    background-color: #6846d3;
+    padding: 18px 30px;
+    border-radius: 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* This styles the contact button */
+.contact-btn {
+    text-decoration: none;
+    color: white;
+    border: 2px solid white;
+    padding: 16px 30px;
+    border-radius: 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* This places the search bar over the hero section */
+.search-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: white;
+    max-width: 1300px;
+    margin: -55px auto 0;
+    padding: 25px 35px;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px rgba(30, 30, 80, 0.12);
+    position: relative;
+    gap: 25px;
+}
+
+/* This styles each search item */
+.search-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex: 1;
+    padding: 0 20px;
+    border-right: 1px solid #dcdcec;
+}
+
+/* This keeps the search images the same size */
+.search-icon img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+/* This styles the search details */
+.search-info h3 {
+    font-size: 18px;
+    color: #11142c;
+    margin-bottom: 8px;
+}
+
+.search-info p {
+    font-size: 17px;
+    color: #555a80;
+}
+
+/* This styles the search button */
+.search-button a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: white;
+    background-color: #6846d3;
+    padding: 17px 30px;
+    border-radius: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+/* This styles the destinations section */
+.destinations {
+    padding: 50px 3.5%;
+}
+
+/* This styles the section heading with lines */
+.section-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    text-align: center;
+    font-size: 32px;
+    color: #11142c;
+    margin-bottom: 40px;
+}
+
+/* This adds the purple lines beside the heading */
+.section-title::before,
+.section-title::after {
+    content: "";
+    width: 55px;
+    height: 3px;
+    background-color: #630194;
+    border-radius: 5px;
+}
+/* This places the destination cards in a row */
+.destination-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* This styles each destination card */
+.destination-card {
+    height: 250px;
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+/* This styles the destination images */
+.destination-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* This adds a dark overlay on the cards */
+.destination-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    color: white;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+}
+
+/* This styles the destination names */
+.destination-info h3 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+/* This styles the location */
+.destination-info p {
+    font-size: 16px;
+}
+
+/* This places the price at the bottom right */
+.price {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    background-color: white;
+    color: #11142c;
+    padding: 10px 15px;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 16px;
+}

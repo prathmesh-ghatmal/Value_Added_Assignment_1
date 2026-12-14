@@ -1,0 +1,377 @@
+
+/* This removes the default spacing from the page */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fc;
+}
+
+/* This keeps the sidebar and content next to each other */
+.dashboard {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* This is the sidebar */
+.sidebar {
+    width: 280px;
+    min-height: 100vh;
+    background-color: #22204f;
+    color: white;
+    padding: 25px 15px;
+    flex-shrink: 0;
+}
+
+/* This keeps the main area beside the sidebar */
+.main-content {
+    flex: 1;
+    min-width: 0;
+    background-color: #fcfcff;
+    padding: 0;
+}
+
+/* This styles the logo at the top of the sidebar */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px 15px 40px;
+}
+
+.logo img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.logo h2 {
+    font-size: 24px;
+    line-height: 1.3;
+}
+
+/* This keeps the menu links in a column */
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.menu a,
+.logout a {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 16px 20px;
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    border-radius: 12px;
+}
+
+/* This keeps the menu images the same size */
+.menu a img,
+.logout a img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+/* This highlights the selected menu item */
+.menu a.active {
+    background-color: #6846d3;
+}
+
+.menu a:hover {
+    background-color: #51409e;
+}
+
+/* This keeps logout at the bottom */
+.logout {
+    margin-top: 50px;
+    padding-top: 25px;
+    border-top: 1px solid #615d99;
+}
+
+/* This keeps the navbar at the top of the content area */
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 30px;
+    border-bottom: 1px solid #e5e5f2;
+    width: 100%;
+}
+
+.topbar h1 {
+    font-size: 32px;
+    color: #11142c;
+}
+
+/* This keeps the notification and profile on the right */
+.topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+/* This styles the notification image */
+.notification img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+/* This keeps the profile details in one row */
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+/* This styles the profile image */
+.user-info img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+/* This styles the dropdown */
+.user-info p {
+    font-size: 18px;
+    margin-left: 5px;
+}
+
+/* This adds spacing to the sections below the navbar */
+.welcome,
+.summary-cards,
+.dashboard-bottom {
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+/* This is the welcome section */
+.welcome {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #eee9ff;
+    border-radius: 20px;
+    padding: 30px 40px;
+    margin-top: 30px;
+    min-height: 250px;
+}
+
+.welcome-text {
+    max-width: 600px;
+}
+
+.welcome-text h2 {
+    font-size: 34px;
+    color: #11142c;
+    margin-bottom: 12px;
+}
+
+.welcome-text p {
+    font-size: 21px;
+    line-height: 1.6;
+    color: #555a80;
+}
+
+/* This keeps the illustration inside the banner */
+.welcome-image img {
+    width: 100%;
+    max-width: 400px;
+    height: 220px;
+    object-fit: contain;
+}
+
+/* This places all four cards in one row */
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.summary-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 25px;
+    border-radius: 18px;
+    min-height: 125px;
+}
+
+/* This keeps the card images the same size */
+.summary-card img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.card-info h3 {
+    font-size: 30px;
+    margin-bottom: 5px;
+    color: #11142c;
+}
+
+.card-info p {
+    font-size: 18px;
+    color: #42476b;
+}
+
+/* This gives each card a different background */
+.purple {
+    background-color: #e9e4ff;
+    border: 1px solid #ddd3ff;
+}
+
+.green {
+    background-color: #e0f7eb;
+    border: 1px solid #d0f0df;
+}
+
+.yellow {
+    background-color: #fff4dc;
+    border: 1px solid #ffebc4;
+}
+
+.pink {
+    background-color: #ffe7ed;
+    border: 1px solid #ffd7e2;
+}
+
+/* This creates the area for the sections below the cards */
+.dashboard-bottom {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin: 30px;
+}
+
+/* This styles the course panel */
+.panel {
+    background-color: white;
+    border: 1px solid #e2e3f2;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 3px 8px rgba(30, 30, 80, 0.05);
+}
+
+.panel h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #11142c;
+}
+
+/* This keeps the course details in one row */
+.course {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px 0;
+    border-top: 1px solid #eeeef5;
+}
+
+/* This styles the course images */
+.course > img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.course-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.course-info h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.course-info p {
+    color: #555a80;
+    font-size: 15px;
+}
+
+/* This shows the course completion percentage */
+.course-progress {
+    width: 140px;
+    text-align: right;
+    flex-shrink: 0;
+}
+
+.course-progress span {
+    display: block;
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* This is the background of the progress bar */
+.progress-bar {
+    height: 10px;
+    background-color: #e6e6f1;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+/* This shows how much of the course is completed */
+.progress-fill {
+    height: 100%;
+    background-color: #6846d3;
+    border-radius: 20px;
+}
+/* This keeps each assignment in one row */
+.assignment {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px 0;
+    border-top: 1px solid #eeeef5;
+}
+
+/* This styles the assignment images */
+.assignment img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+/* This keeps the assignment details in the middle */
+.assignment-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.assignment-info h3 {
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.assignment-info p {
+    color: #555a80;
+    font-size: 14px;
+}
+
+/* This styles the assignment status and red pending status*/
+.status {
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    background-color: #ffcccc; 
+    color: #ff0000; 
+}
+
+
