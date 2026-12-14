@@ -1,0 +1,297 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #12102b;
+  background-color: #fbfaff;
+}
+
+a {
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+}
+
+.page {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 300px;
+  background-color: #231a5c;
+  padding: 20px 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 0 10px 35px;
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+.logo img {
+  width: 55px;
+}
+
+.side-menu a,
+.logout a {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 18px;
+  margin-bottom: 8px;
+  color: #dcd8f5;
+  font-size: 18px;
+  border-radius: 10px;
+}
+
+.side-menu a img,
+.logout a img {
+  width: 26px;
+  height: 26px;
+}
+
+.side-menu a:hover,
+.logout a:hover {
+  background-color: #33297a;
+}
+
+.side-menu a.active {
+  background-color: #5b2fc9;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.logout {
+  margin-top: 25px;
+  padding-top: 25px;
+  border-top: 1px solid #3d3380;
+}
+
+/* Main area */
+.main {
+  flex: 1;
+}
+
+
+.titlebar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 30px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.titlebar h1 {
+  font-size: 32px;
+}
+
+.options {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.bell {
+  width: 30px;
+  margin-right: 20px;
+}
+
+.icon {
+  width: 50px;
+  height: 45px;
+  border-radius: 50%;
+}
+
+.user-name {
+  font-size: 18px;
+}
+
+.arrow {
+  font-size: 18px;
+}
+
+.content {
+  padding: 30px;
+}
+
+.welcome {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: #ece8fb;
+  border-radius: 18px;
+}
+
+.welcome-text h2 {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.welcome-text p {
+  font-size: 20px;
+  line-height: 1.5;
+  color: #55587a;
+  max-width: 600px;
+}
+
+.welcome img {
+  height: 170px;
+}
+
+.tabs {
+  display: flex;
+  gap: 28px;
+  margin: 20px 0;
+}
+
+.tab {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.tab img {
+  width: 60px;
+}
+
+.tab h3 {
+  font-size: 32px;
+}
+
+.tab p {
+  font-size: 16px;
+  color: #444444;
+}
+
+.purple-bg { background-color: #ebe7fb; }
+.green-bg  { background-color: #e5f7ec; }
+.yellow-bg { background-color: #fff4d9; }
+.red-bg    { background-color: #fde6ea; }
+
+.panels {
+  display: flex;
+  gap: 28px;
+}
+
+.panel {
+  flex: 1;
+  padding: 20px;
+  background-color: #ffffff;
+  border: 1px solid #e8e5f5;
+  border-radius: 15px;
+}
+
+.panel-title {
+  font-size: 22px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.course {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 16px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.course:last-child,
+.assignment:last-child {
+  border-bottom: none;
+}
+
+.course img {
+  width: 55px;
+}
+
+.course-info {
+  flex: 1;
+}
+
+.course-info h4 {
+  font-size: 18px;
+}
+
+.course-info p {
+  font-size: 14px;
+  color: #5d607f;
+  margin-top: 4px;
+}
+
+.course-progress {
+  width: 40%;
+  text-align: right;
+}
+
+.percent {
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.bar {
+  height: 10px;
+  margin-top: 8px;
+  background-color: #e6e6ee;
+  border-radius: 10px;
+}
+
+.fill {
+  height: 100%;
+  background-color: #5b2fc9;
+  border-radius: 10px;
+}
+
+/* Assignment rows */
+.assignment {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 16px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.assignment img {
+  width: 35px;
+}
+
+.assignment-info {
+  flex: 1;
+}
+
+.assignment-info h4 {
+  font-size: 17px;
+}
+
+.assignment-info p {
+  font-size: 15px;
+  color: #5d607f;
+  margin-top: 6px;
+}
+
+.badge {
+  padding: 8px 16px;
+  font-size: 14px;
+  color: #e0334c;
+  background-color: #fde0e5;
+  border-radius: 8px;
+}
+
