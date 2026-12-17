@@ -1,0 +1,163 @@
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial;
+    color: #171927;
+}
+
+/* navigation */
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    border-bottom: 1px solid #eeeeF5;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 60px;
+    height: 50px;
+}
+
+.logo h2 {
+    font-size: 25px;
+}
+
+.links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.links li {
+    font-size: 18px;
+    color: #454a60;
+}
+
+.active {
+    color: purple;
+}
+
+button {
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 18px;
+}
+
+.btn {
+    background: #5827cb;
+    color: white;
+    border: none;
+}
+
+/* main */
+.main {
+    display: flex;
+    align-items: center;
+    padding: 50px;
+    gap: 30px;
+}
+
+.text {
+    width: 50%;
+}
+
+.text h1 {
+    font-size: 50px;
+}
+
+.text span {
+    color: rgb(0, 0, 128);
+}
+
+.text p {
+    font-size: 20px;
+    color: gray;
+    margin-top: 20px;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.start {
+    background: rgb(19, 0, 128);
+    color: white;
+    border: none;
+}
+
+.view {
+    background: white;
+    color: rgb(23, 0, 128);
+    border: 1px solid rgb(0, 11, 128);
+}
+
+.image {
+    width: 50%;
+}
+
+.image img {
+    width: 100%;
+}
+
+/* cards */
+.cards {
+    display: flex;
+    gap: 20px;
+    padding: 40px;
+    background: #f8f5ff;
+}
+
+.card {
+    width: 33%;
+    background: white;
+    text-align: center;
+    padding: 25px;
+    border: 1px solid lightgray;
+}
+
+.card img {
+    width: 60px;
+    height: 60px;
+}
+
+.card h2 {
+    font-size: 24px;
+    margin: 10px;
+}
+
+.card p {
+    font-size: 18px;
+    color: gray;
+}
+
+/* mobile */
+@media (max-width: 700px) {
+    .nav,
+    .main,
+    .cards {
+        flex-direction: column;
+    }
+
+    .links {
+        flex-wrap: wrap;
+    }
+
+    .text,
+    .image,
+    .card {
+        width: 100%;
+    }
+}
