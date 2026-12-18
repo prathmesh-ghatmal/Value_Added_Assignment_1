@@ -1,0 +1,381 @@
+
+/* Styling for the whole page */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #17172d;
+    background: #fafaff;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* NAVIGATION BAR */
+.navbar {
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 35px;
+    background: white;
+    border-bottom: 1px solid #eee;
+}
+
+/* Website logo */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.brand img {
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
+}
+
+/* Navigation links */
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.menu a {
+    color: #55556b;
+    font-size: 14px;
+    padding: 10px 0;
+}
+
+.menu .selected {
+    color: #7c54cd;
+    font-weight: 600;
+    border-bottom: 2px solid #7c54cd;
+}
+
+/* Book Now button */
+.book-btn {
+    background: #7c54cd;
+    color: white;
+    padding: 9px 18px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* MAIN BANNER */
+.main {
+    min-height: 340px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 35px 50px;
+    overflow: hidden;
+    background: #eee9fb;
+}
+
+/* Main background image */
+.main-bg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    object-fit: cover;
+}
+
+/* Main text */
+.main-text {
+    position: relative;
+    z-index: 1;
+    width: 55%;
+    max-width: 520px;
+}
+
+.main h1 {
+    font-size: 36px;
+    line-height: 1.2;
+    margin-bottom: 12px;
+    color: #17172d;
+}
+
+.main p {
+    color: #55556b;
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+/* Main buttons */
+.main-buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.btn-primary {
+    display: inline-block;
+    background: #7c54cd;
+    color: white;
+    padding: 11px 18px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.btn-outline {
+    display: inline-block;
+    background: white;
+    color: #7c54cd;
+    border: 1px solid #7c54cd;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* SEARCH BOX */
+.search-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    max-width: 850px;
+    margin: -25px auto 30px;
+    padding: 15px 20px;
+    position: relative;
+    background: white;
+    border-radius: 9px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.10);
+}
+
+/* Individual search items */
+.search-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+    border-right: 1px solid #eee;
+    padding-right: 12px;
+}
+
+.search-item img {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+}
+
+.search-item h4 {
+    font-size: 13px;
+    margin-bottom: 4px;
+}
+
+.search-item p {
+    font-size: 11px;
+    color: #77778c;
+}
+
+/* Search button */
+.search-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    border: none;
+    background: #7c54cd;
+    color: white;
+    padding: 11px 18px;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.search-btn img {
+    width: 16px;
+    height: 16px;
+    object-fit: contain;
+}
+
+/* POPULAR DESTINATIONS */
+.destinations {
+    padding: 20px 35px 35px;
+}
+
+/* Section heading */
+.section-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    font-size: 23px;
+    margin-bottom: 25px;
+}
+
+.line {
+    width: 35px;
+    height: 2px;
+    background: #7c54cd;
+}
+
+/* Destination cards */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* Individual destination card */
+.card {
+    height: 230px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    background: #eee9fb;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Destination image */
+.card-bg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Destination details */
+.card-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px 13px 12px;
+    color: white;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.75));
+}
+
+.card-info h3 {
+    font-size: 19px;
+    margin-bottom: 5px;
+}
+
+.card-info p {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 12px;
+}
+
+.card-info p img {
+    width: 13px;
+    height: 13px;
+    object-fit: contain;
+}
+
+/* Destination price */
+.price {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: white;
+    color: #7c54cd;
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Responsive design */
+@media screen and (max-width: 750px) {
+    .navbar {
+        padding: 0 15px;
+    }
+
+    .menu {
+        gap: 12px;
+    }
+
+    .menu a {
+        font-size: 12px;
+    }
+
+    .main {
+        padding: 30px;
+    }
+
+    .main h1 {
+        font-size: 29px;
+    }
+
+    .search-box {
+        margin: 15px;
+        flex-wrap: wrap;
+    }
+
+    .search-item {
+        min-width: 40%;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .navbar {
+        height: auto;
+        padding: 15px;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .menu {
+        width: 100%;
+        justify-content: space-between;
+        order: 3;
+    }
+
+    .main {
+        min-height: 300px;
+        padding: 25px;
+    }
+
+    .main-text {
+        width: 100%;
+    }
+
+    .main h1 {
+        font-size: 25px;
+    }
+
+    .main p {
+        font-size: 13px;
+    }
+
+    .search-box {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .search-item {
+        border-right: none;
+        border-bottom: 1px solid #eee;
+        padding: 8px 0;
+    }
+
+    .search-btn {
+        width: 100%;
+    }
+
+    .destinations {
+        padding: 20px 15px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
