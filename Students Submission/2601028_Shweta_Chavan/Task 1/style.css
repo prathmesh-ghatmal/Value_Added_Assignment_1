@@ -1,0 +1,185 @@
+/* Basic page settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #111522;
+    background-color: white;
+}
+
+/* Navigation bar */
+.navbar {
+    height: 100px;
+    padding: 0 5.7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #eeeeF5;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.logo img {
+    width: 62px;
+    height: 62px;
+}
+
+.logo h2 {
+    font-size: 32px;
+    color: #171a35;
+}
+
+.menu {
+    display: flex;
+    gap: 44px;
+}
+
+.menu a {
+    color: #4d5570;
+    text-decoration: none;
+    font-size: 21px;
+    padding: 14px 10px 25px;
+}
+
+.menu .active {
+    color: #5d25d5;
+    font-weight: bold;
+    border-bottom: 4px solid #6733e6;
+}
+
+.get-started,
+.start-button {
+    color: white;
+    background: linear-gradient(110deg, #713be8, #5926c9);
+    text-decoration: none;
+    border-radius: 14px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.get-started {
+    padding: 16px 25px;
+}
+
+/* Hero section */
+.hero {
+    min-height: 608px;
+    padding: 45px 5.7% 55px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.hero-text {
+    width: 48%;
+}
+
+.hero-text h1 {
+    font-size: 60px;
+    line-height: 1.17;
+    margin-bottom: 20px;
+}
+
+.hero-text h1 span {
+    color: #5d2bd2;
+}
+
+.hero-text p {
+    color: #626d8c;
+    font-size: 26px;
+    line-height: 1.48;
+}
+
+.buttons {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 38px;
+}
+
+.start-button {
+    padding: 18px 28px;
+}
+
+.start-button span {
+    margin-left: 12px;
+    font-size: 22px;
+}
+
+.view-button {
+    padding: 16px 30px;
+    color: #5424c9;
+    background-color: white;
+    border: 2px solid #713be8;
+    border-radius: 14px;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.hero-image {
+    width: 50%;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+}
+
+/* Feature cards */
+.features {
+    min-height: 316px;
+    padding: 50px 3.8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    background-color: #f8f6ff;
+}
+
+.card {
+    flex: 1;
+    min-height: 218px;
+    padding: 25px 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: white;
+    border: 1px solid #e5e2f2;
+    border-radius: 20px;
+    box-shadow: 0 4px 9px rgba(35, 25, 90, 0.08);
+}
+
+.card img {
+    width: 70px;
+    height: 70px;
+    margin-bottom: 8px;
+}
+
+.card h2 {
+    font-size: 29px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #424550;
+    font-size: 21px;
+}
+
+
+
+
