@@ -1,0 +1,160 @@
+/* Body styling */
+body {
+    font-family: Arial, Helvetica, sans-serif; /* all content is used this font family*/
+    background-color: #ffffff; /* set background color of body */
+    color: #17172f; /* set text color */
+}
+header {
+    height: 70px; /*set height */
+    padding: 15px; /* set padding */
+    display: flex; /* Arranges items in a flexible row */
+    align-items: center; /* items to the center*/
+    justify-content: space-between; /* Distributes items with maximum space between them */
+    border-bottom: 1px solid #eeeeF5;
+}
+.img_msg {
+    display: flex; /* Arranges items in a flexible row */
+    align-items: center; /* items to the center*/
+    color: #171739;  /* set text color */
+    font-weight: bold; /* set text in bold */
+    font-size: 15px;  /* set text size */
+}
+img {
+    width: 50px; /* set image width */
+    height: 50px; /* set image height */
+    object-fit: contain; /* fit image without cropping */
+}
+ul {
+    display: flex;
+    align-items: center;
+    gap: 45px; /* gap between two items */
+    list-style: none;
+}
+li {
+    color: #50536a;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    height: 70px;
+}
+li.active {
+    color: #5c2bd5;
+    border-bottom: 4px solid #5c2bd5; /* add solid line at the bottom */
+}
+li:not(.active):hover {
+    color: #6132d8;
+    border-bottom: 4px solid #5c2bd5;
+}
+
+/* Get Started button */
+.get-started {
+    background-color: #5c2bd5; /* set background color */
+    color: white;
+    padding: 14px 25px;
+    border-radius: 12px; /* set Rounds the corners of the element */
+    font-size: 20px;
+}
+
+/* Get Started hover */
+.get-started:hover {
+    background-color: #4218a9;
+}
+
+
+/* ================= main page section ================= */
+
+.page {
+    height: 500px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-left: 70px;
+}
+
+/* Left side content */
+.page-content {
+    flex: 1;
+}
+
+/* Main heading */
+.page-content h1 {
+    font-weight: bold;
+    font-size: 60px;
+    line-height: 1.1;
+
+}
+.page-content h1 span {
+    color: #5c2bd5;
+}
+
+/* page description */
+.page-content p {
+    font-size: 25px;
+    line-height: 1.5;
+    color: #69718f;
+    width: 540px;
+    margin-bottom: 30px;
+}
+.btn1 {
+    background-color: #6030d9;
+    color: white;
+    padding: 20px 50px;
+    border-radius: 13px;
+    font-size: 20px;
+    font-weight: bold;
+}
+.btn2 {
+    background-color: white;
+    color: #5c2bd5;
+    border: 2px solid #7547f2;
+    padding: 20px 50px;
+    border-radius: 13px;
+    font-size: 20px;
+    font-weight: bold;
+    margin-left: 10px; 
+}
+.image img {
+    width: 800px;
+    height: 500px;
+    object-fit: contain;
+    margin-right: 50px;
+}
+.box {
+    background-color: #f7f4ff;
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.box1 {
+    background-color: white;
+    flex: 1;
+    height: 160px;
+    padding: 15px 15px;
+    text-align: center;
+    border: 1px solid #e9e5f4;
+    border-radius: 18px;
+    box-shadow: 0 4px 10px #28145a14;
+    line-height: 0.8;
+}
+
+.box1 img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    margin-bottom: 8px;
+}
+
+.box1 h2 {
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.box1 p {
+    font-size: 17px;
+    color: #555555;
+}
+
