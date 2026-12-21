@@ -1,0 +1,164 @@
+body { /* styling for teh whole webpage */
+    font-family: Arial, Helvetica, sans-serif; /* font */
+    color: #222222; /* text colour */
+    background-color: white; /* background colour  */
+    margin: 0; /* for removing the default outside spacing */
+}
+
+
+/* Navigation Bar */
+
+.navbar { /* styling for the the navigation bar */
+    display: flex; /* navbar elements are seen in one row with display */
+    justify-content: space-between; /* Creates the space between the logo, links and button */
+    padding: 10px 50px; /* Adds spacing inside the navbar */
+    align-items: center; /* This aligns all the elements vertically */
+    
+}
+
+.logo { /* styling for the logo section */
+    display: flex; /* placig the logo and name side by side */
+    align-items: center; /* to align the logo and name vertically */
+    gap: 10px; /* adds space between the logo and website name */
+    font-size: 22px; /* Changes the size of the website name */
+    font-weight: bold; /* makes the name of the website bold */
+    color: #29205c; /* gives a dark purple colour to the website name */
+}
+
+.logo img { /* to style the logo image */
+    width: 38px; /* to set the width of the logo */
+    height: 38px; /* to set the height of the logo */
+}
+
+.nav-links { /* Styles the navigation links section */
+    display: flex; /* Places all the navigation links in one row */
+    gap: 35px; /* Adds space between the nagigation links */
+}
+
+.nav-links a { /* s=tyles individual navigation links */
+    text-decoration: none; /* Removes the underline from links */
+    color: #454354; /* Sets the colour of the link as purple */
+    font-size: 14px; /* Sets the size of the text */
+    font-weight: 500; /* Makes the link text slightly bold */
+}
+
+.nav-links a:hover { /* Changes the links when the mouse is placed over them on hover */
+    color: #6735c5; /* Changes the link colour to purple */
+}
+
+.get-started { /* Styles the Get Started button */
+    background-color: #6031bd; /* Gives the Get Started button a purple background */
+    color: white; /* Makes the button text white */
+    border: none; /* Removes the default button border */
+    padding: 12px 22px; /* adds space inside the button */
+    border-radius: 10px; /* makes the button corners rounded */
+    font-size: 14px; /* Sets the button text size */
+    cursor: pointer; /* Changes the mouse pointer when hovering on it*/
+}
+
+
+/* Hero Section */
+
+.hero { /* Styles the main introductory section of the page */
+    display: flex; /* Places the text and image side by side */
+    justify-content: space-between; /* creates space between both sections */
+    align-items: center; /* Aligns the text and image vertically */
+    padding: 55px 50px; /* Adds a spacing around the hero section */
+    min-height: 270px; /* sets the minimum height for the section */
+}
+
+.hero-text { /* Styles the text part of the hero section */
+    width: 50%; /* Gives the text section half of the available width */
+}
+
+.hero-text h1 { /* Styles the main heading */
+    font-size: 38px; /* Sets the heading size */
+    line-height: 1.15; /* Controls the spacing between heading lines */
+    color: #171725; /* Gives the heading a dark colour */
+    margin-bottom: 12px; /* Adds space below the heading */
+}
+
+.hero-text h1 span { /* Styles the highlighted words in the heading */
+    color: #6031bd; /* Changes the highlighted words to purple */
+}
+
+.hero-text p { /* Styles the description below the heading */
+    font-size: 16px; /* Sets the paragraph text size */
+    color: #696979; /* Gives the paragraph a grey colour */
+    line-height: 1.5; /* Adds spacing between paragraph lines */
+    margin-bottom: 25px; /* Adds space below the paragraph */
+}
+
+.h-buttons { /* Styles the section containing both hero buttons */
+    display: flex; /* Places both buttons side by side */
+    gap: 18px; /* Adds space between the buttons */
+}
+
+.practice { /* Styles the Start Practicing button */
+    background-color: #6031bd; /* Sets the button background to purple */
+    color: white; /* Makes the button text white */
+    border: 1px solid #6031bd; /* Adds a purple border */
+    padding: 12px 24px; /* Adds space inside the button */
+    border-radius: 10px; /* Rounds the corners of the button */
+    font-size: 15px; /* Sets the text size */
+    cursor: pointer; /* Changes the mouse pointer on hover */
+}
+
+.problems { /* Styles the View Problems button */
+    background-color: white; /* Gives the button a white background */
+    color: #6031bd; /* Makes the button text purple */
+    border: 1px solid #6031bd; /* Adds a purple outline */
+    padding: 12px 24px; /* Adds space inside the button */
+    border-radius: 10px; /* Rounds the corners of the button */
+    font-size: 15px; /* Sets the text size */
+    cursor: pointer; /* Changes the mouse pointer on hover */
+}
+
+.hero-image { /* Styles the hero image section */
+    width: 48%; /* Gives the image section almost half of the width */
+    text-align: center; /* Aligns the image in the centre */
+}
+
+.hero-image img { /* Styles the main illustration */
+    width: 100%; /* Makes the image fill its container */
+    max-width: 450px; /* Prevents the image from becoming too large */
+}
+
+
+/* Features Section */
+
+.features { /* Styles the section containing all three cards */
+    display: flex; /* Places the cards side by side */
+    justify-content: space-around; /* Distributes the cards evenly */
+    gap: 20px; /* Adds space between the cards */
+    padding: 30px 35px; /* Adds space around the cards */
+    background-color: #f7f5ff; /* Gives the section a very light purple background */
+}
+
+.feature-card { /* Styles each individual feature card */
+    background-color: white; /* Gives each card a white background */
+    width: 33%; /* Gives each card approximately one-third of the section width */
+    padding: 20px; /* Adds space inside each card */
+    text-align: center; /* Aligns the card content in the centre */
+    border: 1px solid #eeeeee; /* Adds a light border around the card */
+    border-radius: 12px; /* Rounds the card corners */
+    box-shadow: 0px 2px 5px #e8e5f0; /* Adds a light shadow below the cards */
+}
+
+.feature-card img { /* Styles the images inside the feature cards */
+    width: 55px; /* Sets the image width */
+    height: 55px; /* Sets the image height */
+    object-fit: contain; /* Keeps the complete image visible without stretching it */
+}
+
+.feature-card h3 { /* Styles the headings inside the cards */
+    font-size: 19px; /* Sets the heading text size */
+    margin: 8px 0; /* Adds spacing above and below the heading */
+    color: #171725; /* Sets the heading colour */
+}
+
+.feature-card p { /* Styles the descriptions inside the cards */
+    font-size: 14px; /* Sets the paragraph text size */
+    color: #656575; /* Gives the description a grey colour */
+    margin-bottom: 5px; /* Adds a little space below the description */
+}
