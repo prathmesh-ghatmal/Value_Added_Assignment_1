@@ -1,0 +1,113 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #ece9fa;
+}
+
+.navbar {
+  background-color: white;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid lightgray;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.logo img {
+  width: 28px;
+  margin-right: 8px;
+}
+
+.links a {
+  text-decoration: none;
+  color: black;
+  margin: 0 12px;
+}
+
+.links .home-link {
+  color: #5d3fd3;
+  text-decoration: underline;
+}
+
+.purple-btn {
+  background-color: #5d3fd3;
+  color: white;
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+.white-btn {
+  background-color: white;
+  color: #5d3fd3;
+  text-decoration: none;
+  padding: 9px 18px;
+  border-radius: 6px;
+  border: 2px solid #5d3fd3;
+  margin-left: 10px;
+  display: inline-block;
+}
+
+.hero {
+  background-color: #fbfbfe;
+  padding: 50px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.left {
+  width: 450px;
+}
+
+.left h1 {
+  font-size: 46px;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.left span {
+  color: #5d3fd3;
+}
+
+.left p {
+  color: gray;
+  font-size: 16px;
+  margin-bottom: 25px;
+}
+
+.right img {
+  width: 430px;
+}
+
+.bottom {
+  padding: 45px 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.box {
+  background-color: white;
+  width: 290px;
+  padding: 30px 20px;
+  margin: 0 12px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.box img {
+  width: 50px;
+}
+
+.box p {
+  color: gray;
+  font-size: 14px;
+}
